@@ -1,0 +1,193 @@
+/* Couleurs : une seule liste de rôles, déclinée en clair et en sombre. */
+:root {
+  color-scheme: light;
+  --fond: #f9f9f9;
+  --surface: #ffffff;
+  --encre: #191919;
+  --encre-2: #666666;
+  --grille: #e7e7e7;
+  --axe: #c2c2c2;
+  --accent: #2f6b4b;
+  --accent-encre: #ffffff;
+  --serie: #257de0;
+  --gain: #257de0;
+  --nul: #b5b5b5;
+  --perte: #ec4647;
+  --courbe-blancs: #ffffff;
+  --courbe-noirs: #55524e;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --fond: #0f0f0f; --surface: #191919; --encre: #efefef; --encre-2: #a3a3a3;
+    --grille: #303030; --axe: #474747; --accent: #8fc7a6; --accent-encre: #10241a;
+    --serie: #338ced; --gain: #338ced; --nul: #6b6b6b; --perte: #eb6263;
+    --courbe-blancs: #d6d3ce; --courbe-noirs: #35332f;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --fond: #0f0f0f; --surface: #191919; --encre: #efefef; --encre-2: #a3a3a3;
+  --grille: #303030; --axe: #474747; --accent: #8fc7a6; --accent-encre: #10241a;
+  --serie: #338ced; --gain: #338ced; --nul: #6b6b6b; --perte: #eb6263;
+  --courbe-blancs: #d6d3ce; --courbe-noirs: #35332f;
+}
+
+/* Catégories de coups : identiques dans les deux modes, toujours avec un symbole. */
+:root {
+  --meilleur: #0a8f1e; --excellent: #00806f; --bon: #6f6f6f;
+  --imprecision: #fbb315; --erreur: #f18a59; --gaffe: #dc3c3d;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--fond); color: var(--encre);
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+.cadre { width: 100%; max-width: 1120px; margin-inline: auto; padding-inline: 16px; }
+a { color: var(--accent); }
+h1 { font-size: 1.6rem; line-height: 1.2; margin: 28px 0 4px; text-wrap: balance; }
+h2 { font-size: 1.1rem; margin: 0 0 4px; }
+p { margin: 0 0 12px; }
+.note { color: var(--encre-2); font-size: .9rem; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+main:focus { outline: none; }
+[hidden] { display: none !important; }
+
+/* En-tête */
+.entete { background: var(--surface); border-bottom: 1px solid var(--grille); }
+.entete-contenu { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; padding-block: 10px 0; }
+.marque { font-weight: 700; color: var(--encre); text-decoration: none; margin-right: auto; }
+.marque span { font-weight: 400; color: var(--encre-2); margin-left: 6px; }
+nav { width: 100%; display: flex; gap: 20px; overflow-x: auto; }
+nav a { color: var(--encre-2); text-decoration: none; padding: 8px 0 10px; white-space: nowrap; border-bottom: 3px solid transparent; }
+nav a:hover { color: var(--encre); }
+nav a[aria-current] { color: var(--encre); font-weight: 600; border-color: var(--accent); }
+.pied { margin-top: 48px; padding-block: 16px 32px; border-top: 1px solid var(--grille); color: var(--encre-2); font-size: .85rem; }
+.pied p { margin-bottom: 4px; }
+
+/* Commandes */
+.bouton, select, input {
+  font: inherit; color: var(--encre); background: var(--surface);
+  border: 1px solid var(--axe); border-radius: 6px; padding: 7px 12px; min-height: 40px;
+}
+.bouton { cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; }
+.bouton:hover:not(:disabled) { border-color: var(--encre-2); }
+.bouton:disabled { opacity: .45; cursor: default; }
+.bouton.discret { border-color: transparent; background: none; color: var(--encre-2); font-size: .9rem; }
+.choix { display: flex; flex-wrap: wrap; gap: 6px; margin: 16px 0; }
+.choix .bouton[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-encre); }
+.filtres { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0; }
+.filtres label { display: grid; gap: 2px; font-size: .85rem; color: var(--encre-2); }
+
+/* Blocs */
+.bloc { background: var(--surface); border: 1px solid var(--grille); border-radius: 8px; padding: 18px; margin-bottom: 16px; }
+.avis { border-left: 3px solid var(--accent); padding: 4px 12px; margin: 16px 0; }
+.chiffres { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 18px 24px; margin: 12px 0 0; }
+.chiffres dt { color: var(--encre-2); font-size: .9rem; }
+.chiffres dd { margin: 0; font-size: 1.75rem; font-weight: 600; line-height: 1.2; }
+.chiffres small { display: block; font-size: .85rem; font-weight: 400; color: var(--encre-2); }
+.duo { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 16px; }
+.duo .bloc { margin: 0; min-width: 0; }
+
+/* Barre victoires / nulles / défaites */
+.segments { display: flex; gap: 2px; height: 28px; margin: 10px 0 8px; }
+.segments i { display: block; border-radius: 4px; min-width: 3px; }
+.segments.fine { height: 8px; margin: 0; min-width: 90px; }
+.segments.fine i { border-radius: 2px; }
+.f-victoire { background: var(--gain); } .f-nulle { background: var(--nul); } .f-defaite { background: var(--perte); }
+.legende { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: .9rem; color: var(--encre-2); }
+.legende i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; }
+.legende b { color: var(--encre); }
+
+/* Graphiques SVG */
+.graphique { position: relative; }
+.graphique svg { display: block; width: 100%; overflow: visible; }
+.graphique text { font-size: 12px; fill: var(--encre-2); font-variant-numeric: tabular-nums; }
+.bulle {
+  position: absolute; z-index: 5; pointer-events: none; white-space: nowrap; top: 0;
+  background: var(--encre); color: var(--surface); border-radius: 5px; padding: 4px 8px; font-size: .82rem;
+}
+.barres { display: grid; grid-template-columns: max-content 1fr max-content; gap: 12px; align-items: center; margin: 12px 0; }
+.barres .piste { height: 18px; background: color-mix(in srgb, var(--serie) 14%, transparent); border-radius: 0 4px 4px 0; }
+.barres .piste i { display: block; height: 100%; background: var(--serie); border-radius: 0 4px 4px 0; }
+.barres b { font-variant-numeric: tabular-nums; }
+
+/* Tableaux */
+.tableau { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: .94rem; }
+th { text-align: left; font-weight: 500; color: var(--encre-2); font-size: .85rem; }
+th, td { padding: 9px 10px 9px 0; border-bottom: 1px solid var(--grille); vertical-align: middle; }
+tr:last-child td { border-bottom: 0; }
+th.num, .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.liste { overflow-wrap: anywhere; }
+.liste tbody tr:hover { background: color-mix(in srgb, var(--accent) 7%, transparent); }
+.resultat { white-space: nowrap; }
+.resultat::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 8px; background: var(--c); }
+.r-victoire { --c: var(--gain); } .r-nulle { --c: var(--nul); } .r-defaite { --c: var(--perte); }
+
+/* Symbole de classement d'un coup */
+.sym {
+  display: inline-grid; place-items: center; min-width: 22px; height: 22px; padding: 0 3px; border-radius: 11px;
+  font-size: .74rem; font-weight: 700; line-height: 1; color: #fff; background: var(--bon); flex: none;
+}
+.s-meilleur { background: var(--meilleur); } .s-excellent { background: var(--excellent); }
+.s-imprecision { background: var(--imprecision); color: #0b0b0b; }
+.s-erreur { background: var(--erreur); color: #0b0b0b; } .s-gaffe { background: var(--gaffe); }
+
+/* Échiquier */
+.partie { display: grid; grid-template-columns: minmax(0, 560px) minmax(0, 1fr); gap: 20px; align-items: start; margin-top: 16px; }
+.avec-barre { display: grid; grid-template-columns: 14px minmax(0, 1fr); gap: 8px; }
+.barre-eval { background: var(--courbe-noirs); border: 1px solid var(--axe); border-radius: 3px; position: relative; overflow: hidden; }
+.barre-eval i { position: absolute; inset: auto 0 0; background: var(--courbe-blancs); transition: height .2s; }
+.barre-eval.retournee i { inset: 0 0 auto; }
+.echiquier { width: 100%; aspect-ratio: 1; }
+.joueur { display: flex; justify-content: space-between; gap: 10px; padding: 6px 0 6px 22px; font-size: .94rem; }
+.joueur b { overflow-wrap: anywhere; }
+.pendule { font-variant-numeric: tabular-nums; color: var(--encre-2); }
+.navigation { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; padding-left: 22px; }
+.navigation .fleche { flex: 1; min-width: 48px; font-size: 1.1rem; }
+.explication { min-height: 132px; }
+.explication p:last-child { margin: 0; }
+.titre-coup { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-weight: 600; }
+.titre-coup .score { margin-left: auto; font-weight: 400; color: var(--encre-2); font-variant-numeric: tabular-nums; }
+.coups { display: grid; grid-template-columns: 2.6em 1fr 1fr; gap: 1px 4px; max-height: 320px; overflow-y: auto; position: relative; align-items: center; }
+.coups > span { color: var(--encre-2); font-variant-numeric: tabular-nums; }
+.coups button {
+  font: inherit; color: inherit; background: none; border: 0; border-radius: 5px; text-align: left; cursor: pointer;
+  padding: 5px 6px; display: flex; justify-content: space-between; align-items: center; min-height: 34px;
+}
+.coups button:hover { background: var(--grille); }
+.coups button[aria-current] { background: color-mix(in srgb, var(--accent) 24%, transparent); font-weight: 600; }
+.comptes .sym { margin-right: 8px; }
+.courbe { cursor: pointer; touch-action: pan-y; margin-top: 10px; }
+.numeros { display: flex; flex-wrap: wrap; gap: 6px; }
+.numeros .bouton { min-width: 44px; padding: 4px; font-variant-numeric: tabular-nums; }
+.numeros .bouton.reussi { border-color: var(--meilleur); box-shadow: inset 0 -3px var(--meilleur); }
+.numeros .bouton[aria-current] { background: var(--accent); color: var(--accent-encre); }
+
+@media (max-width: 860px) {
+  .partie { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 640px) {
+  h1 { font-size: 1.35rem; margin-top: 20px; }
+  .bloc { padding: 14px; }
+  .chiffres { grid-template-columns: 1fr 1fr; }
+  .filtres label { flex: 1 1 130px; }
+  .filtres select, .filtres input { width: 100%; }
+  .secondaire { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* Coordonnées de l'échiquier un peu plus lisibles que par défaut */
+.cg-wrap coords { font-size: 10px; font-weight: 600; opacity: 1; }
+.cg-wrap coords.files { left: 0; text-align: right; padding-right: 3px; }
+.cg-wrap coords.ranks { top: 1px; left: 3px; }
+.cg-wrap coords.ranks coord { transform: none; }
+
+@media (max-width: 640px) {
+  .entete-contenu { column-gap: 8px; }
+  .entete .bouton.discret { padding-inline: 0; }
+  nav { flex-wrap: wrap; gap: 0 18px; overflow: visible; }
+  nav a { padding-block: 6px 5px; }
+}

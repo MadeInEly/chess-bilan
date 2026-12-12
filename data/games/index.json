@@ -1,0 +1,4674 @@
+{
+ "mois_complets": [
+  "2023-02",
+  "2023-03",
+  "2024-02",
+  "2024-05",
+  "2024-09",
+  "2024-10",
+  "2024-11",
+  "2025-03",
+  "2025-04",
+  "2025-05",
+  "2026-09",
+  "2026-10",
+  "2026-11"
+ ],
+ "parties": {
+  "71252135288": {
+   "fichier": "2023-02/71252135288.pgn",
+   "url": "https://www.chess.com/game/live/71252135288",
+   "cadence": "rapid",
+   "classee": false,
+   "fin": 1677513034
+  },
+  "71252589788": {
+   "fichier": "2023-02/71252589788.pgn",
+   "url": "https://www.chess.com/game/live/71252589788",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677513408
+  },
+  "71252603553": {
+   "fichier": "2023-02/71252603553.pgn",
+   "url": "https://www.chess.com/game/live/71252603553",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677513701
+  },
+  "71252799197": {
+   "fichier": "2023-02/71252799197.pgn",
+   "url": "https://www.chess.com/game/live/71252799197",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677514269
+  },
+  "71253391952": {
+   "fichier": "2023-02/71253391952.pgn",
+   "url": "https://www.chess.com/game/live/71253391952",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677514321
+  },
+  "71253398531": {
+   "fichier": "2023-02/71253398531.pgn",
+   "url": "https://www.chess.com/game/live/71253398531",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677514925
+  },
+  "71254006731": {
+   "fichier": "2023-02/71254006731.pgn",
+   "url": "https://www.chess.com/game/live/71254006731",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677515297
+  },
+  "71254636751": {
+   "fichier": "2023-02/71254636751.pgn",
+   "url": "https://www.chess.com/game/live/71254636751",
+   "cadence": "rapid",
+   "classee": false,
+   "fin": 1677516518
+  },
+  "71396734383": {
+   "fichier": "2023-03/71396734383.pgn",
+   "url": "https://www.chess.com/game/live/71396734383",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677658287
+  },
+  "71397321223": {
+   "fichier": "2023-03/71397321223.pgn",
+   "url": "https://www.chess.com/game/live/71397321223",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677658846
+  },
+  "71397886709": {
+   "fichier": "2023-03/71397886709.pgn",
+   "url": "https://www.chess.com/game/live/71397886709",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677659336
+  },
+  "71398432375": {
+   "fichier": "2023-03/71398432375.pgn",
+   "url": "https://www.chess.com/game/live/71398432375",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677659897
+  },
+  "71399019593": {
+   "fichier": "2023-03/71399019593.pgn",
+   "url": "https://www.chess.com/game/live/71399019593",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677660858
+  },
+  "71401402431": {
+   "fichier": "2023-03/71401402431.pgn",
+   "url": "https://www.chess.com/game/live/71401402431",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677663077
+  },
+  "71486592451": {
+   "fichier": "2023-03/71486592451.pgn",
+   "url": "https://www.chess.com/game/live/71486592451",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677747867
+  },
+  "71492120495": {
+   "fichier": "2023-03/71492120495.pgn",
+   "url": "https://www.chess.com/game/live/71492120495",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677753214
+  },
+  "71492520877": {
+   "fichier": "2023-03/71492520877.pgn",
+   "url": "https://www.chess.com/game/live/71492520877",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677753963
+  },
+  "71494970461": {
+   "fichier": "2023-03/71494970461.pgn",
+   "url": "https://www.chess.com/game/live/71494970461",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677755954
+  },
+  "71495033533": {
+   "fichier": "2023-03/71495033533.pgn",
+   "url": "https://www.chess.com/game/live/71495033533",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677756358
+  },
+  "71495530143": {
+   "fichier": "2023-03/71495530143.pgn",
+   "url": "https://www.chess.com/game/live/71495530143",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677756650
+  },
+  "71495676667": {
+   "fichier": "2023-03/71495676667.pgn",
+   "url": "https://www.chess.com/game/live/71495676667",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677757234
+  },
+  "71496268061": {
+   "fichier": "2023-03/71496268061.pgn",
+   "url": "https://www.chess.com/game/live/71496268061",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677758078
+  },
+  "71505215819": {
+   "fichier": "2023-03/71505215819.pgn",
+   "url": "https://www.chess.com/game/live/71505215819",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677766405
+  },
+  "71560954195": {
+   "fichier": "2023-03/71560954195.pgn",
+   "url": "https://www.chess.com/game/live/71560954195",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677822511
+  },
+  "71561605039": {
+   "fichier": "2023-03/71561605039.pgn",
+   "url": "https://www.chess.com/game/live/71561605039",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677823224
+  },
+  "71562203653": {
+   "fichier": "2023-03/71562203653.pgn",
+   "url": "https://www.chess.com/game/live/71562203653",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677823782
+  },
+  "71573080619": {
+   "fichier": "2023-03/71573080619.pgn",
+   "url": "https://www.chess.com/game/live/71573080619",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677834604
+  },
+  "71599322737": {
+   "fichier": "2023-03/71599322737.pgn",
+   "url": "https://www.chess.com/game/live/71599322737",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677860493
+  },
+  "71607950873": {
+   "fichier": "2023-03/71607950873.pgn",
+   "url": "https://www.chess.com/game/live/71607950873",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677869991
+  },
+  "71609597371": {
+   "fichier": "2023-03/71609597371.pgn",
+   "url": "https://www.chess.com/game/live/71609597371",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677871454
+  },
+  "71653426517": {
+   "fichier": "2023-03/71653426517.pgn",
+   "url": "https://www.chess.com/game/live/71653426517",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677915089
+  },
+  "71669022873": {
+   "fichier": "2023-03/71669022873.pgn",
+   "url": "https://www.chess.com/game/live/71669022873",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677930077
+  },
+  "71669125105": {
+   "fichier": "2023-03/71669125105.pgn",
+   "url": "https://www.chess.com/game/live/71669125105",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677930619
+  },
+  "71669727369": {
+   "fichier": "2023-03/71669727369.pgn",
+   "url": "https://www.chess.com/game/live/71669727369",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677931263
+  },
+  "71699567143": {
+   "fichier": "2023-03/71699567143.pgn",
+   "url": "https://www.chess.com/game/live/71699567143",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1677961269
+  },
+  "71738675381": {
+   "fichier": "2023-03/71738675381.pgn",
+   "url": "https://www.chess.com/game/live/71738675381",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1678000231
+  },
+  "71739211269": {
+   "fichier": "2023-03/71739211269.pgn",
+   "url": "https://www.chess.com/game/live/71739211269",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1678000351
+  },
+  "71742715581": {
+   "fichier": "2023-03/71742715581.pgn",
+   "url": "https://www.chess.com/game/live/71742715581",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1678004114
+  },
+  "71826219865": {
+   "fichier": "2023-03/71826219865.pgn",
+   "url": "https://www.chess.com/game/live/71826219865",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1678088011
+  },
+  "71859301121": {
+   "fichier": "2023-03/71859301121.pgn",
+   "url": "https://www.chess.com/game/live/71859301121",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1678121192
+  },
+  "71860393437": {
+   "fichier": "2023-03/71860393437.pgn",
+   "url": "https://www.chess.com/game/live/71860393437",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1678121513
+  },
+  "71999001879": {
+   "fichier": "2023-03/71999001879.pgn",
+   "url": "https://www.chess.com/game/live/71999001879",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1678260911
+  },
+  "72010428445": {
+   "fichier": "2023-03/72010428445.pgn",
+   "url": "https://www.chess.com/game/live/72010428445",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1678271710
+  },
+  "72087758199": {
+   "fichier": "2023-03/72087758199.pgn",
+   "url": "https://www.chess.com/game/live/72087758199",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1678349638
+  },
+  "72100451553": {
+   "fichier": "2023-03/72100451553.pgn",
+   "url": "https://www.chess.com/game/live/72100451553",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1678361764
+  },
+  "72101508569": {
+   "fichier": "2023-03/72101508569.pgn",
+   "url": "https://www.chess.com/game/live/72101508569",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1678362802
+  },
+  "72169988551": {
+   "fichier": "2023-03/72169988551.pgn",
+   "url": "https://www.chess.com/game/live/72169988551",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1678431560
+  },
+  "72213829267": {
+   "fichier": "2023-03/72213829267.pgn",
+   "url": "https://www.chess.com/game/live/72213829267",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1678475049
+  },
+  "72216094613": {
+   "fichier": "2023-03/72216094613.pgn",
+   "url": "https://www.chess.com/game/live/72216094613",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1678477127
+  },
+  "72216283303": {
+   "fichier": "2023-03/72216283303.pgn",
+   "url": "https://www.chess.com/game/live/72216283303",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1678477479
+  },
+  "72216688769": {
+   "fichier": "2023-03/72216688769.pgn",
+   "url": "https://www.chess.com/game/live/72216688769",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1678477936
+  },
+  "72217414757": {
+   "fichier": "2023-03/72217414757.pgn",
+   "url": "https://www.chess.com/game/live/72217414757",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1678478548
+  },
+  "72259300801": {
+   "fichier": "2023-03/72259300801.pgn",
+   "url": "https://www.chess.com/game/live/72259300801",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1678520647
+  },
+  "72260598869": {
+   "fichier": "2023-03/72260598869.pgn",
+   "url": "https://www.chess.com/game/live/72260598869",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1678522426
+  },
+  "72282135467": {
+   "fichier": "2023-03/72282135467.pgn",
+   "url": "https://www.chess.com/game/live/72282135467",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1678543374
+  },
+  "72287115073": {
+   "fichier": "2023-03/72287115073.pgn",
+   "url": "https://www.chess.com/game/live/72287115073",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1678548902
+  },
+  "72288146739": {
+   "fichier": "2023-03/72288146739.pgn",
+   "url": "https://www.chess.com/game/live/72288146739",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1678549895
+  },
+  "72305695379": {
+   "fichier": "2023-03/72305695379.pgn",
+   "url": "https://www.chess.com/game/live/72305695379",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1678567375
+  },
+  "72383776869": {
+   "fichier": "2023-03/72383776869.pgn",
+   "url": "https://www.chess.com/game/live/72383776869",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1678645031
+  },
+  "72453364885": {
+   "fichier": "2023-03/72453364885.pgn",
+   "url": "https://www.chess.com/game/live/72453364885",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1678715127
+  },
+  "72687734213": {
+   "fichier": "2023-03/72687734213.pgn",
+   "url": "https://www.chess.com/game/live/72687734213",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1678949225
+  },
+  "72818871077": {
+   "fichier": "2023-03/72818871077.pgn",
+   "url": "https://www.chess.com/game/live/72818871077",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1679080465
+  },
+  "72990884483": {
+   "fichier": "2023-03/72990884483.pgn",
+   "url": "https://www.chess.com/game/live/72990884483",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1679252039
+  },
+  "100943511189": {
+   "fichier": "2024-02/100943511189.pgn",
+   "url": "https://www.chess.com/game/live/100943511189",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1707204426
+  },
+  "100943567699": {
+   "fichier": "2024-02/100943567699.pgn",
+   "url": "https://www.chess.com/game/live/100943567699",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1707205371
+  },
+  "100944710693": {
+   "fichier": "2024-02/100944710693.pgn",
+   "url": "https://www.chess.com/game/live/100944710693",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1707205565
+  },
+  "100944726021": {
+   "fichier": "2024-02/100944726021.pgn",
+   "url": "https://www.chess.com/game/live/100944726021",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1707206500
+  },
+  "108742805369": {
+   "fichier": "2024-05/108742805369.pgn",
+   "url": "https://www.chess.com/game/live/108742805369",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1715004171
+  },
+  "108743400285": {
+   "fichier": "2024-05/108743400285.pgn",
+   "url": "https://www.chess.com/game/live/108743400285",
+   "cadence": "rapid",
+   "classee": false,
+   "fin": 1715005027
+  },
+  "108745157171": {
+   "fichier": "2024-05/108745157171.pgn",
+   "url": "https://www.chess.com/game/live/108745157171",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1715006510
+  },
+  "120824458377": {
+   "fichier": "2024-09/120824458377.pgn",
+   "url": "https://www.chess.com/game/live/120824458377",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1727086283
+  },
+  "120922263323": {
+   "fichier": "2024-09/120922263323.pgn",
+   "url": "https://www.chess.com/game/live/120922263323",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1727183887
+  },
+  "120922842215": {
+   "fichier": "2024-09/120922842215.pgn",
+   "url": "https://www.chess.com/game/live/120922842215",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1727184748
+  },
+  "120923497739": {
+   "fichier": "2024-09/120923497739.pgn",
+   "url": "https://www.chess.com/game/live/120923497739",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1727185054
+  },
+  "120924037509": {
+   "fichier": "2024-09/120924037509.pgn",
+   "url": "https://www.chess.com/game/live/120924037509",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1727185527
+  },
+  "120924625619": {
+   "fichier": "2024-09/120924625619.pgn",
+   "url": "https://www.chess.com/game/live/120924625619",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1727185662
+  },
+  "120924646157": {
+   "fichier": "2024-09/120924646157.pgn",
+   "url": "https://www.chess.com/game/live/120924646157",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1727185920
+  },
+  "120924694637": {
+   "fichier": "2024-09/120924694637.pgn",
+   "url": "https://www.chess.com/game/live/120924694637",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1727185967
+  },
+  "120925185855": {
+   "fichier": "2024-09/120925185855.pgn",
+   "url": "https://www.chess.com/game/live/120925185855",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1727186207
+  },
+  "121503584963": {
+   "fichier": "2024-09/121503584963.pgn",
+   "url": "https://www.chess.com/game/live/121503584963",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1727764911
+  },
+  "121520460875": {
+   "fichier": "2024-10/121520460875.pgn",
+   "url": "https://www.chess.com/game/live/121520460875",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1727781969
+  },
+  "121521013187": {
+   "fichier": "2024-10/121521013187.pgn",
+   "url": "https://www.chess.com/game/live/121521013187",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1727782427
+  },
+  "121523409627": {
+   "fichier": "2024-10/121523409627.pgn",
+   "url": "https://www.chess.com/game/live/121523409627",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1727785054
+  },
+  "119829049950": {
+   "fichier": "2024-10/119829049950.pgn",
+   "url": "https://www.chess.com/game/live/119829049950",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1727787825
+  },
+  "121527018773": {
+   "fichier": "2024-10/121527018773.pgn",
+   "url": "https://www.chess.com/game/live/121527018773",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1727788063
+  },
+  "121527048993": {
+   "fichier": "2024-10/121527048993.pgn",
+   "url": "https://www.chess.com/game/live/121527048993",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1727788244
+  },
+  "121527070557": {
+   "fichier": "2024-10/121527070557.pgn",
+   "url": "https://www.chess.com/game/live/121527070557",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1727788611
+  },
+  "121527643327": {
+   "fichier": "2024-10/121527643327.pgn",
+   "url": "https://www.chess.com/game/live/121527643327",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1727788989
+  },
+  "119965442044": {
+   "fichier": "2024-10/119965442044.pgn",
+   "url": "https://www.chess.com/game/live/119965442044",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1728399264
+  },
+  "122138361777": {
+   "fichier": "2024-10/122138361777.pgn",
+   "url": "https://www.chess.com/game/live/122138361777",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1728399734
+  },
+  "122138941811": {
+   "fichier": "2024-10/122138941811.pgn",
+   "url": "https://www.chess.com/game/live/122138941811",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1728399948
+  },
+  "120022624612": {
+   "fichier": "2024-10/120022624612.pgn",
+   "url": "https://www.chess.com/game/live/120022624612",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1728653260
+  },
+  "122392442049": {
+   "fichier": "2024-10/122392442049.pgn",
+   "url": "https://www.chess.com/game/live/122392442049",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1728653514
+  },
+  "122392486467": {
+   "fichier": "2024-10/122392486467.pgn",
+   "url": "https://www.chess.com/game/live/122392486467",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1728653633
+  },
+  "122392521525": {
+   "fichier": "2024-10/122392521525.pgn",
+   "url": "https://www.chess.com/game/live/122392521525",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1728654398
+  },
+  "122393147295": {
+   "fichier": "2024-10/122393147295.pgn",
+   "url": "https://www.chess.com/game/live/122393147295",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1728654746
+  },
+  "122741670319": {
+   "fichier": "2024-10/122741670319.pgn",
+   "url": "https://www.chess.com/game/live/122741670319",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1729003107
+  },
+  "122742247847": {
+   "fichier": "2024-10/122742247847.pgn",
+   "url": "https://www.chess.com/game/live/122742247847",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1729003944
+  },
+  "122811290123": {
+   "fichier": "2024-10/122811290123.pgn",
+   "url": "https://www.chess.com/game/live/122811290123",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1729073001
+  },
+  "122811892123": {
+   "fichier": "2024-10/122811892123.pgn",
+   "url": "https://www.chess.com/game/live/122811892123",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1729073623
+  },
+  "120133178942": {
+   "fichier": "2024-10/120133178942.pgn",
+   "url": "https://www.chess.com/game/live/120133178942",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1729150298
+  },
+  "120133322308": {
+   "fichier": "2024-10/120133322308.pgn",
+   "url": "https://www.chess.com/game/live/120133322308",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1729151365
+  },
+  "120133504696": {
+   "fichier": "2024-10/120133504696.pgn",
+   "url": "https://www.chess.com/game/live/120133504696",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1729151766
+  },
+  "120133577688": {
+   "fichier": "2024-10/120133577688.pgn",
+   "url": "https://www.chess.com/game/live/120133577688",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1729152122
+  },
+  "120369168436": {
+   "fichier": "2024-10/120369168436.pgn",
+   "url": "https://www.chess.com/game/live/120369168436",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1730192211
+  },
+  "120369198378": {
+   "fichier": "2024-10/120369198378.pgn",
+   "url": "https://www.chess.com/game/live/120369198378",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1730192488
+  },
+  "120600736936": {
+   "fichier": "2024-10/120600736936.pgn",
+   "url": "https://www.chess.com/game/live/120600736936",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1730330043
+  },
+  "120600810834": {
+   "fichier": "2024-10/120600810834.pgn",
+   "url": "https://www.chess.com/game/live/120600810834",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1730330084
+  },
+  "120741451356": {
+   "fichier": "2024-11/120741451356.pgn",
+   "url": "https://www.chess.com/game/live/120741451356",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1730964606
+  },
+  "120741498152": {
+   "fichier": "2024-11/120741498152.pgn",
+   "url": "https://www.chess.com/game/live/120741498152",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1730965007
+  },
+  "134731148139": {
+   "fichier": "2025-03/134731148139.pgn",
+   "url": "https://www.chess.com/game/live/134731148139",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1740993432
+  },
+  "134742553521": {
+   "fichier": "2025-03/134742553521.pgn",
+   "url": "https://www.chess.com/game/live/134742553521",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1741003995
+  },
+  "134743144385": {
+   "fichier": "2025-03/134743144385.pgn",
+   "url": "https://www.chess.com/game/live/134743144385",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1741004221
+  },
+  "123493455028": {
+   "fichier": "2025-03/123493455028.pgn",
+   "url": "https://www.chess.com/game/live/123493455028",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1741004585
+  },
+  "134992143891": {
+   "fichier": "2025-03/134992143891.pgn",
+   "url": "https://www.chess.com/game/live/134992143891",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1741253554
+  },
+  "123599372734": {
+   "fichier": "2025-03/123599372734.pgn",
+   "url": "https://www.chess.com/game/live/123599372734",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1741253821
+  },
+  "136363923838": {
+   "fichier": "2025-03/136363923838.pgn",
+   "url": "https://www.chess.com/game/live/136363923838",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742220305
+  },
+  "136364254704": {
+   "fichier": "2025-03/136364254704.pgn",
+   "url": "https://www.chess.com/game/live/136364254704",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742220636
+  },
+  "136364302510": {
+   "fichier": "2025-03/136364302510.pgn",
+   "url": "https://www.chess.com/game/live/136364302510",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742220734
+  },
+  "136364911822": {
+   "fichier": "2025-03/136364911822.pgn",
+   "url": "https://www.chess.com/game/live/136364911822",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742221816
+  },
+  "136535401811": {
+   "fichier": "2025-03/136535401811.pgn",
+   "url": "https://www.chess.com/game/live/136535401811",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1742222024
+  },
+  "136535991693": {
+   "fichier": "2025-03/136535991693.pgn",
+   "url": "https://www.chess.com/game/live/136535991693",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742222426
+  },
+  "136536004257": {
+   "fichier": "2025-03/136536004257.pgn",
+   "url": "https://www.chess.com/game/live/136536004257",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742222658
+  },
+  "136366947068": {
+   "fichier": "2025-03/136366947068.pgn",
+   "url": "https://www.chess.com/game/live/136366947068",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742225410
+  },
+  "136366999202": {
+   "fichier": "2025-03/136366999202.pgn",
+   "url": "https://www.chess.com/game/live/136366999202",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742225600
+  },
+  "136367084600": {
+   "fichier": "2025-03/136367084600.pgn",
+   "url": "https://www.chess.com/game/live/136367084600",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742225634
+  },
+  "136367089132": {
+   "fichier": "2025-03/136367089132.pgn",
+   "url": "https://www.chess.com/game/live/136367089132",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742225998
+  },
+  "136392786878": {
+   "fichier": "2025-03/136392786878.pgn",
+   "url": "https://www.chess.com/game/live/136392786878",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1742288865
+  },
+  "136502984512": {
+   "fichier": "2025-03/136502984512.pgn",
+   "url": "https://www.chess.com/game/live/136502984512",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1742545325
+  },
+  "136504145458": {
+   "fichier": "2025-03/136504145458.pgn",
+   "url": "https://www.chess.com/game/live/136504145458",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742548102
+  },
+  "136504186232": {
+   "fichier": "2025-03/136504186232.pgn",
+   "url": "https://www.chess.com/game/live/136504186232",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742548463
+  },
+  "136508775382": {
+   "fichier": "2025-03/136508775382.pgn",
+   "url": "https://www.chess.com/game/live/136508775382",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742559066
+  },
+  "136513733304": {
+   "fichier": "2025-03/136513733304.pgn",
+   "url": "https://www.chess.com/game/live/136513733304",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742568581
+  },
+  "136514014454": {
+   "fichier": "2025-03/136514014454.pgn",
+   "url": "https://www.chess.com/game/live/136514014454",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742568923
+  },
+  "136540407578": {
+   "fichier": "2025-03/136540407578.pgn",
+   "url": "https://www.chess.com/game/live/136540407578",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742634233
+  },
+  "136561481160": {
+   "fichier": "2025-03/136561481160.pgn",
+   "url": "https://www.chess.com/game/live/136561481160",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742676923
+  },
+  "136561560488": {
+   "fichier": "2025-03/136561560488.pgn",
+   "url": "https://www.chess.com/game/live/136561560488",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742677229
+  },
+  "136561977276": {
+   "fichier": "2025-03/136561977276.pgn",
+   "url": "https://www.chess.com/game/live/136561977276",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742678221
+  },
+  "136562416074": {
+   "fichier": "2025-03/136562416074.pgn",
+   "url": "https://www.chess.com/game/live/136562416074",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742679215
+  },
+  "136575965194": {
+   "fichier": "2025-03/136575965194.pgn",
+   "url": "https://www.chess.com/game/live/136575965194",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742720261
+  },
+  "136576170034": {
+   "fichier": "2025-03/136576170034.pgn",
+   "url": "https://www.chess.com/game/live/136576170034",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742720755
+  },
+  "136580675430": {
+   "fichier": "2025-03/136580675430.pgn",
+   "url": "https://www.chess.com/game/live/136580675430",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742731331
+  },
+  "136580868636": {
+   "fichier": "2025-03/136580868636.pgn",
+   "url": "https://www.chess.com/game/live/136580868636",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742731554
+  },
+  "136611758414": {
+   "fichier": "2025-03/136611758414.pgn",
+   "url": "https://www.chess.com/game/live/136611758414",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742806637
+  },
+  "136611939202": {
+   "fichier": "2025-03/136611939202.pgn",
+   "url": "https://www.chess.com/game/live/136611939202",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742806792
+  },
+  "136611957198": {
+   "fichier": "2025-03/136611957198.pgn",
+   "url": "https://www.chess.com/game/live/136611957198",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742807161
+  },
+  "136613926958": {
+   "fichier": "2025-03/136613926958.pgn",
+   "url": "https://www.chess.com/game/live/136613926958",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742812203
+  },
+  "136614089956": {
+   "fichier": "2025-03/136614089956.pgn",
+   "url": "https://www.chess.com/game/live/136614089956",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742812275
+  },
+  "136614161488": {
+   "fichier": "2025-03/136614161488.pgn",
+   "url": "https://www.chess.com/game/live/136614161488",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742812688
+  },
+  "136614473456": {
+   "fichier": "2025-03/136614473456.pgn",
+   "url": "https://www.chess.com/game/live/136614473456",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742813447
+  },
+  "137131253865": {
+   "fichier": "2025-03/137131253865.pgn",
+   "url": "https://www.chess.com/game/live/137131253865",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742817709
+  },
+  "137131260765": {
+   "fichier": "2025-03/137131260765.pgn",
+   "url": "https://www.chess.com/game/live/137131260765",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742818190
+  },
+  "136616864412": {
+   "fichier": "2025-03/136616864412.pgn",
+   "url": "https://www.chess.com/game/live/136616864412",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742818427
+  },
+  "136616883990": {
+   "fichier": "2025-03/136616883990.pgn",
+   "url": "https://www.chess.com/game/live/136616883990",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742818762
+  },
+  "136617056388": {
+   "fichier": "2025-03/136617056388.pgn",
+   "url": "https://www.chess.com/game/live/136617056388",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742819117
+  },
+  "136617226764": {
+   "fichier": "2025-03/136617226764.pgn",
+   "url": "https://www.chess.com/game/live/136617226764",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742819236
+  },
+  "136623734990": {
+   "fichier": "2025-03/136623734990.pgn",
+   "url": "https://www.chess.com/game/live/136623734990",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742831646
+  },
+  "136634335084": {
+   "fichier": "2025-03/136634335084.pgn",
+   "url": "https://www.chess.com/game/live/136634335084",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742850264
+  },
+  "136634355618": {
+   "fichier": "2025-03/136634355618.pgn",
+   "url": "https://www.chess.com/game/live/136634355618",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742850599
+  },
+  "136645495634": {
+   "fichier": "2025-03/136645495634.pgn",
+   "url": "https://www.chess.com/game/live/136645495634",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742882953
+  },
+  "136645593072": {
+   "fichier": "2025-03/136645593072.pgn",
+   "url": "https://www.chess.com/game/live/136645593072",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742883163
+  },
+  "136645646310": {
+   "fichier": "2025-03/136645646310.pgn",
+   "url": "https://www.chess.com/game/live/136645646310",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742883334
+  },
+  "136648585350": {
+   "fichier": "2025-03/136648585350.pgn",
+   "url": "https://www.chess.com/game/live/136648585350",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742892464
+  },
+  "136650135322": {
+   "fichier": "2025-03/136650135322.pgn",
+   "url": "https://www.chess.com/game/live/136650135322",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1742896446
+  },
+  "136719573742": {
+   "fichier": "2025-03/136719573742.pgn",
+   "url": "https://www.chess.com/game/live/136719573742",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1743057081
+  },
+  "136721628630": {
+   "fichier": "2025-03/136721628630.pgn",
+   "url": "https://www.chess.com/game/live/136721628630",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1743063272
+  },
+  "136721802276": {
+   "fichier": "2025-03/136721802276.pgn",
+   "url": "https://www.chess.com/game/live/136721802276",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1743063479
+  },
+  "136721870550": {
+   "fichier": "2025-03/136721870550.pgn",
+   "url": "https://www.chess.com/game/live/136721870550",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1743063959
+  },
+  "136722024860": {
+   "fichier": "2025-03/136722024860.pgn",
+   "url": "https://www.chess.com/game/live/136722024860",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1743064328
+  },
+  "136727700854": {
+   "fichier": "2025-03/136727700854.pgn",
+   "url": "https://www.chess.com/game/live/136727700854",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1743077992
+  },
+  "136755866420": {
+   "fichier": "2025-03/136755866420.pgn",
+   "url": "https://www.chess.com/game/live/136755866420",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1743142595
+  },
+  "136756629602": {
+   "fichier": "2025-03/136756629602.pgn",
+   "url": "https://www.chess.com/game/live/136756629602",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1743145010
+  },
+  "136764057626": {
+   "fichier": "2025-03/136764057626.pgn",
+   "url": "https://www.chess.com/game/live/136764057626",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1743163757
+  },
+  "136764174740": {
+   "fichier": "2025-03/136764174740.pgn",
+   "url": "https://www.chess.com/game/live/136764174740",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1743163890
+  },
+  "136764255898": {
+   "fichier": "2025-03/136764255898.pgn",
+   "url": "https://www.chess.com/game/live/136764255898",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1743164077
+  },
+  "136800514268": {
+   "fichier": "2025-03/136800514268.pgn",
+   "url": "https://www.chess.com/game/live/136800514268",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1743251168
+  },
+  "136835125616": {
+   "fichier": "2025-03/136835125616.pgn",
+   "url": "https://www.chess.com/game/live/136835125616",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1743335805
+  },
+  "136835156804": {
+   "fichier": "2025-03/136835156804.pgn",
+   "url": "https://www.chess.com/game/live/136835156804",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1743336148
+  },
+  "137076683920": {
+   "fichier": "2025-04/137076683920.pgn",
+   "url": "https://www.chess.com/game/live/137076683920",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1743920657
+  },
+  "137095010752": {
+   "fichier": "2025-04/137095010752.pgn",
+   "url": "https://www.chess.com/game/live/137095010752",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1743960837
+  },
+  "137095240168": {
+   "fichier": "2025-04/137095240168.pgn",
+   "url": "https://www.chess.com/game/live/137095240168",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1743961010
+  },
+  "137095306182": {
+   "fichier": "2025-04/137095306182.pgn",
+   "url": "https://www.chess.com/game/live/137095306182",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1743961197
+  },
+  "137111321062": {
+   "fichier": "2025-04/137111321062.pgn",
+   "url": "https://www.chess.com/game/live/137111321062",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1744005352
+  },
+  "137111344644": {
+   "fichier": "2025-04/137111344644.pgn",
+   "url": "https://www.chess.com/game/live/137111344644",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1744005625
+  },
+  "137114553184": {
+   "fichier": "2025-04/137114553184.pgn",
+   "url": "https://www.chess.com/game/live/137114553184",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1744015179
+  },
+  "137115852582": {
+   "fichier": "2025-04/137115852582.pgn",
+   "url": "https://www.chess.com/game/live/137115852582",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1744018311
+  },
+  "138345217362": {
+   "fichier": "2025-05/138345217362.pgn",
+   "url": "https://www.chess.com/game/live/138345217362",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1746976023
+  },
+  "138345565042": {
+   "fichier": "2025-05/138345565042.pgn",
+   "url": "https://www.chess.com/game/live/138345565042",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1746976205
+  },
+  "138345603090": {
+   "fichier": "2025-05/138345603090.pgn",
+   "url": "https://www.chess.com/game/live/138345603090",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1746976251
+  },
+  "138345626394": {
+   "fichier": "2025-05/138345626394.pgn",
+   "url": "https://www.chess.com/game/live/138345626394",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1746976471
+  },
+  "138347063882": {
+   "fichier": "2025-05/138347063882.pgn",
+   "url": "https://www.chess.com/game/live/138347063882",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1746979251
+  },
+  "138350513302": {
+   "fichier": "2025-05/138350513302.pgn",
+   "url": "https://www.chess.com/game/live/138350513302",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1746985596
+  },
+  "138365964520": {
+   "fichier": "2025-05/138365964520.pgn",
+   "url": "https://www.chess.com/game/live/138365964520",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747028762
+  },
+  "138386049402": {
+   "fichier": "2025-05/138386049402.pgn",
+   "url": "https://www.chess.com/game/live/138386049402",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747071804
+  },
+  "138386166306": {
+   "fichier": "2025-05/138386166306.pgn",
+   "url": "https://www.chess.com/game/live/138386166306",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747071845
+  },
+  "138386187504": {
+   "fichier": "2025-05/138386187504.pgn",
+   "url": "https://www.chess.com/game/live/138386187504",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747072461
+  },
+  "138401844836": {
+   "fichier": "2025-05/138401844836.pgn",
+   "url": "https://www.chess.com/game/live/138401844836",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747113539
+  },
+  "141445876451": {
+   "fichier": "2025-05/141445876451.pgn",
+   "url": "https://www.chess.com/game/live/141445876451",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747132879
+  },
+  "141446478259": {
+   "fichier": "2025-05/141446478259.pgn",
+   "url": "https://www.chess.com/game/live/141446478259",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747133112
+  },
+  "141456081823": {
+   "fichier": "2025-05/141456081823.pgn",
+   "url": "https://www.chess.com/game/live/141456081823",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747142974
+  },
+  "138422130878": {
+   "fichier": "2025-05/138422130878.pgn",
+   "url": "https://www.chess.com/game/live/138422130878",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747157678
+  },
+  "138422427010": {
+   "fichier": "2025-05/138422427010.pgn",
+   "url": "https://www.chess.com/game/live/138422427010",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747158272
+  },
+  "141515471903": {
+   "fichier": "2025-05/141515471903.pgn",
+   "url": "https://www.chess.com/game/live/141515471903",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747202435
+  },
+  "141516073281": {
+   "fichier": "2025-05/141516073281.pgn",
+   "url": "https://www.chess.com/game/live/141516073281",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747202761
+  },
+  "141520274627": {
+   "fichier": "2025-05/141520274627.pgn",
+   "url": "https://www.chess.com/game/live/141520274627",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747207246
+  },
+  "138444646412": {
+   "fichier": "2025-05/138444646412.pgn",
+   "url": "https://www.chess.com/game/live/138444646412",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747217251
+  },
+  "138474486180": {
+   "fichier": "2025-05/138474486180.pgn",
+   "url": "https://www.chess.com/game/live/138474486180",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747286065
+  },
+  "138474650744": {
+   "fichier": "2025-05/138474650744.pgn",
+   "url": "https://www.chess.com/game/live/138474650744",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747286304
+  },
+  "138474725196": {
+   "fichier": "2025-05/138474725196.pgn",
+   "url": "https://www.chess.com/game/live/138474725196",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747286920
+  },
+  "138490943074": {
+   "fichier": "2025-05/138490943074.pgn",
+   "url": "https://www.chess.com/game/live/138490943074",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747323447
+  },
+  "138516844758": {
+   "fichier": "2025-05/138516844758.pgn",
+   "url": "https://www.chess.com/game/live/138516844758",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747389307
+  },
+  "141706843957": {
+   "fichier": "2025-05/141706843957.pgn",
+   "url": "https://www.chess.com/game/live/141706843957",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1747393928
+  },
+  "138532917972": {
+   "fichier": "2025-05/138532917972.pgn",
+   "url": "https://www.chess.com/game/live/138532917972",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747419698
+  },
+  "138533075864": {
+   "fichier": "2025-05/138533075864.pgn",
+   "url": "https://www.chess.com/game/live/138533075864",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747420093
+  },
+  "138548495870": {
+   "fichier": "2025-05/138548495870.pgn",
+   "url": "https://www.chess.com/game/live/138548495870",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747464243
+  },
+  "138562564306": {
+   "fichier": "2025-05/138562564306.pgn",
+   "url": "https://www.chess.com/game/live/138562564306",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747495868
+  },
+  "138562934860": {
+   "fichier": "2025-05/138562934860.pgn",
+   "url": "https://www.chess.com/game/live/138562934860",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747496709
+  },
+  "138563374280": {
+   "fichier": "2025-05/138563374280.pgn",
+   "url": "https://www.chess.com/game/live/138563374280",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747497255
+  },
+  "138563538816": {
+   "fichier": "2025-05/138563538816.pgn",
+   "url": "https://www.chess.com/game/live/138563538816",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747497364
+  },
+  "138585318678": {
+   "fichier": "2025-05/138585318678.pgn",
+   "url": "https://www.chess.com/game/live/138585318678",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747556431
+  },
+  "138586093956": {
+   "fichier": "2025-05/138586093956.pgn",
+   "url": "https://www.chess.com/game/live/138586093956",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747558302
+  },
+  "138586296906": {
+   "fichier": "2025-05/138586296906.pgn",
+   "url": "https://www.chess.com/game/live/138586296906",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747558448
+  },
+  "138602184872": {
+   "fichier": "2025-05/138602184872.pgn",
+   "url": "https://www.chess.com/game/live/138602184872",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1747590962
+  },
+  "138602279886": {
+   "fichier": "2025-05/138602279886.pgn",
+   "url": "https://www.chess.com/game/live/138602279886",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1747591145
+  },
+  "138602414290": {
+   "fichier": "2025-05/138602414290.pgn",
+   "url": "https://www.chess.com/game/live/138602414290",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1747591388
+  },
+  "141954648795": {
+   "fichier": "2025-05/141954648795.pgn",
+   "url": "https://www.chess.com/game/live/141954648795",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747641831
+  },
+  "138623387622": {
+   "fichier": "2025-05/138623387622.pgn",
+   "url": "https://www.chess.com/game/live/138623387622",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747650569
+  },
+  "141966047607": {
+   "fichier": "2025-05/141966047607.pgn",
+   "url": "https://www.chess.com/game/live/141966047607",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747653135
+  },
+  "138637635280": {
+   "fichier": "2025-05/138637635280.pgn",
+   "url": "https://www.chess.com/game/live/138637635280",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747677332
+  },
+  "138652650524": {
+   "fichier": "2025-05/138652650524.pgn",
+   "url": "https://www.chess.com/game/live/138652650524",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747716142
+  },
+  "138653134334": {
+   "fichier": "2025-05/138653134334.pgn",
+   "url": "https://www.chess.com/game/live/138653134334",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747717288
+  },
+  "138653207770": {
+   "fichier": "2025-05/138653207770.pgn",
+   "url": "https://www.chess.com/game/live/138653207770",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747718008
+  },
+  "138653578460": {
+   "fichier": "2025-05/138653578460.pgn",
+   "url": "https://www.chess.com/game/live/138653578460",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747718921
+  },
+  "142033840871": {
+   "fichier": "2025-05/142033840871.pgn",
+   "url": "https://www.chess.com/game/live/142033840871",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1747720771
+  },
+  "138654649232": {
+   "fichier": "2025-05/138654649232.pgn",
+   "url": "https://www.chess.com/game/live/138654649232",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747722067
+  },
+  "138654779416": {
+   "fichier": "2025-05/138654779416.pgn",
+   "url": "https://www.chess.com/game/live/138654779416",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747722534
+  },
+  "138657374736": {
+   "fichier": "2025-05/138657374736.pgn",
+   "url": "https://www.chess.com/game/live/138657374736",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1747729434
+  },
+  "138674309504": {
+   "fichier": "2025-05/138674309504.pgn",
+   "url": "https://www.chess.com/game/live/138674309504",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747762980
+  },
+  "138689720314": {
+   "fichier": "2025-05/138689720314.pgn",
+   "url": "https://www.chess.com/game/live/138689720314",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747803355
+  },
+  "138689915108": {
+   "fichier": "2025-05/138689915108.pgn",
+   "url": "https://www.chess.com/game/live/138689915108",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747804117
+  },
+  "142120843603": {
+   "fichier": "2025-05/142120843603.pgn",
+   "url": "https://www.chess.com/game/live/142120843603",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1747807477
+  },
+  "138708051262": {
+   "fichier": "2025-05/138708051262.pgn",
+   "url": "https://www.chess.com/game/live/138708051262",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747844231
+  },
+  "138708443336": {
+   "fichier": "2025-05/138708443336.pgn",
+   "url": "https://www.chess.com/game/live/138708443336",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747844554
+  },
+  "138708544590": {
+   "fichier": "2025-05/138708544590.pgn",
+   "url": "https://www.chess.com/game/live/138708544590",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747844852
+  },
+  "138708662988": {
+   "fichier": "2025-05/138708662988.pgn",
+   "url": "https://www.chess.com/game/live/138708662988",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747845191
+  },
+  "138708908948": {
+   "fichier": "2025-05/138708908948.pgn",
+   "url": "https://www.chess.com/game/live/138708908948",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747845363
+  },
+  "138708958320": {
+   "fichier": "2025-05/138708958320.pgn",
+   "url": "https://www.chess.com/game/live/138708958320",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747845969
+  },
+  "138710172910": {
+   "fichier": "2025-05/138710172910.pgn",
+   "url": "https://www.chess.com/game/live/138710172910",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747847575
+  },
+  "138725855968": {
+   "fichier": "2025-05/138725855968.pgn",
+   "url": "https://www.chess.com/game/live/138725855968",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747888542
+  },
+  "138726423984": {
+   "fichier": "2025-05/138726423984.pgn",
+   "url": "https://www.chess.com/game/live/138726423984",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747890430
+  },
+  "138726509436": {
+   "fichier": "2025-05/138726509436.pgn",
+   "url": "https://www.chess.com/game/live/138726509436",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747890892
+  },
+  "138726667684": {
+   "fichier": "2025-05/138726667684.pgn",
+   "url": "https://www.chess.com/game/live/138726667684",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747891623
+  },
+  "138733771278": {
+   "fichier": "2025-05/138733771278.pgn",
+   "url": "https://www.chess.com/game/live/138733771278",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747910465
+  },
+  "138733913376": {
+   "fichier": "2025-05/138733913376.pgn",
+   "url": "https://www.chess.com/game/live/138733913376",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747911081
+  },
+  "daily-815342844": {
+   "fichier": "2025-05/daily-815342844.pgn",
+   "url": "https://www.chess.com/game/daily/815342844",
+   "cadence": "daily",
+   "classee": true,
+   "fin": 1747924626
+  },
+  "138743871974": {
+   "fichier": "2025-05/138743871974.pgn",
+   "url": "https://www.chess.com/game/live/138743871974",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747929780
+  },
+  "138762882652": {
+   "fichier": "2025-05/138762882652.pgn",
+   "url": "https://www.chess.com/game/live/138762882652",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1747977307
+  },
+  "138785438410": {
+   "fichier": "2025-05/138785438410.pgn",
+   "url": "https://www.chess.com/game/live/138785438410",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1748024985
+  },
+  "138785850194": {
+   "fichier": "2025-05/138785850194.pgn",
+   "url": "https://www.chess.com/game/live/138785850194",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1748025569
+  },
+  "138785944402": {
+   "fichier": "2025-05/138785944402.pgn",
+   "url": "https://www.chess.com/game/live/138785944402",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1748025700
+  },
+  "138786032314": {
+   "fichier": "2025-05/138786032314.pgn",
+   "url": "https://www.chess.com/game/live/138786032314",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1748025839
+  },
+  "138801029146": {
+   "fichier": "2025-05/138801029146.pgn",
+   "url": "https://www.chess.com/game/live/138801029146",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1748069367
+  },
+  "138820656198": {
+   "fichier": "2025-05/138820656198.pgn",
+   "url": "https://www.chess.com/game/live/138820656198",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1748111709
+  },
+  "138820993354": {
+   "fichier": "2025-05/138820993354.pgn",
+   "url": "https://www.chess.com/game/live/138820993354",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1748111938
+  },
+  "138836673844": {
+   "fichier": "2025-05/138836673844.pgn",
+   "url": "https://www.chess.com/game/live/138836673844",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1748158708
+  },
+  "138853292450": {
+   "fichier": "2025-05/138853292450.pgn",
+   "url": "https://www.chess.com/game/live/138853292450",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1748193673
+  },
+  "138868949686": {
+   "fichier": "2025-05/138868949686.pgn",
+   "url": "https://www.chess.com/game/live/138868949686",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1748236226
+  },
+  "142561212545": {
+   "fichier": "2025-05/142561212545.pgn",
+   "url": "https://www.chess.com/game/live/142561212545",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1748247976
+  },
+  "142564219291": {
+   "fichier": "2025-05/142564219291.pgn",
+   "url": "https://www.chess.com/game/live/142564219291",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1748251166
+  },
+  "142566615413": {
+   "fichier": "2025-05/142566615413.pgn",
+   "url": "https://www.chess.com/game/live/142566615413",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1748253612
+  },
+  "142579806269": {
+   "fichier": "2025-05/142579806269.pgn",
+   "url": "https://www.chess.com/game/live/142579806269",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1748266107
+  },
+  "142579813293": {
+   "fichier": "2025-05/142579813293.pgn",
+   "url": "https://www.chess.com/game/live/142579813293",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1748266707
+  },
+  "142580417749": {
+   "fichier": "2025-05/142580417749.pgn",
+   "url": "https://www.chess.com/game/live/142580417749",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1748267350
+  },
+  "138904551104": {
+   "fichier": "2025-05/138904551104.pgn",
+   "url": "https://www.chess.com/game/live/138904551104",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1748320598
+  },
+  "138904664368": {
+   "fichier": "2025-05/138904664368.pgn",
+   "url": "https://www.chess.com/game/live/138904664368",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1748321186
+  },
+  "138905194650": {
+   "fichier": "2025-05/138905194650.pgn",
+   "url": "https://www.chess.com/game/live/138905194650",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1748322940
+  },
+  "142638013231": {
+   "fichier": "2025-05/142638013231.pgn",
+   "url": "https://www.chess.com/game/live/142638013231",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1748325234
+  },
+  "142667416667": {
+   "fichier": "2025-05/142667416667.pgn",
+   "url": "https://www.chess.com/game/live/142667416667",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1748354349
+  },
+  "142668019107": {
+   "fichier": "2025-05/142668019107.pgn",
+   "url": "https://www.chess.com/game/live/142668019107",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1748354507
+  },
+  "142668022543": {
+   "fichier": "2025-05/142668022543.pgn",
+   "url": "https://www.chess.com/game/live/142668022543",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1748355016
+  },
+  "138923356518": {
+   "fichier": "2025-05/138923356518.pgn",
+   "url": "https://www.chess.com/game/live/138923356518",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1748363040
+  },
+  "138923670000": {
+   "fichier": "2025-05/138923670000.pgn",
+   "url": "https://www.chess.com/game/live/138923670000",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1748363671
+  },
+  "138942014312": {
+   "fichier": "2025-05/138942014312.pgn",
+   "url": "https://www.chess.com/game/live/138942014312",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1748409397
+  },
+  "138942670686": {
+   "fichier": "2025-05/138942670686.pgn",
+   "url": "https://www.chess.com/game/live/138942670686",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1748411476
+  },
+  "142726209793": {
+   "fichier": "2025-05/142726209793.pgn",
+   "url": "https://www.chess.com/game/live/142726209793",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1748412620
+  },
+  "142731019187": {
+   "fichier": "2025-05/142731019187.pgn",
+   "url": "https://www.chess.com/game/live/142731019187",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1748417855
+  },
+  "138955333476": {
+   "fichier": "2025-05/138955333476.pgn",
+   "url": "https://www.chess.com/game/live/138955333476",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1748440772
+  },
+  "138958315306": {
+   "fichier": "2025-05/138958315306.pgn",
+   "url": "https://www.chess.com/game/live/138958315306",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1748445658
+  },
+  "138980555488": {
+   "fichier": "2025-05/138980555488.pgn",
+   "url": "https://www.chess.com/game/live/138980555488",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1748501292
+  },
+  "138985749950": {
+   "fichier": "2025-05/138985749950.pgn",
+   "url": "https://www.chess.com/game/live/138985749950",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1748514088
+  },
+  "139064915766": {
+   "fichier": "2025-05/139064915766.pgn",
+   "url": "https://www.chess.com/game/live/139064915766",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1748702288
+  },
+  "139065187242": {
+   "fichier": "2025-05/139065187242.pgn",
+   "url": "https://www.chess.com/game/live/139065187242",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1748702665
+  },
+  "139067648160": {
+   "fichier": "2025-05/139067648160.pgn",
+   "url": "https://www.chess.com/game/live/139067648160",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1748707261
+  },
+  "184419599072": {
+   "fichier": "2026-09/184419599072.pgn",
+   "url": "https://www.chess.com/game/live/184419599072",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1790449378
+  },
+  "184419867252": {
+   "fichier": "2026-09/184419867252.pgn",
+   "url": "https://www.chess.com/game/live/184419867252",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1790449704
+  },
+  "184570198918": {
+   "fichier": "2026-09/184570198918.pgn",
+   "url": "https://www.chess.com/game/live/184570198918",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1790709593
+  },
+  "184617831516": {
+   "fichier": "2026-09/184617831516.pgn",
+   "url": "https://www.chess.com/game/live/184617831516",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1790793199
+  },
+  "185123036504": {
+   "fichier": "2026-10/185123036504.pgn",
+   "url": "https://www.chess.com/game/live/185123036504",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1791655899
+  },
+  "185123094020": {
+   "fichier": "2026-10/185123094020.pgn",
+   "url": "https://www.chess.com/game/live/185123094020",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1791656463
+  },
+  "185125325158": {
+   "fichier": "2026-10/185125325158.pgn",
+   "url": "https://www.chess.com/game/live/185125325158",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1791659645
+  },
+  "185331381158": {
+   "fichier": "2026-10/185331381158.pgn",
+   "url": "https://www.chess.com/game/live/185331381158",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1792003029
+  },
+  "185850099608": {
+   "fichier": "2026-10/185850099608.pgn",
+   "url": "https://www.chess.com/game/live/185850099608",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1792826370
+  },
+  "185854947594": {
+   "fichier": "2026-10/185854947594.pgn",
+   "url": "https://www.chess.com/game/live/185854947594",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1792834195
+  },
+  "185855320240": {
+   "fichier": "2026-10/185855320240.pgn",
+   "url": "https://www.chess.com/game/live/185855320240",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1792835094
+  },
+  "186399319750": {
+   "fichier": "2026-11/186399319750.pgn",
+   "url": "https://www.chess.com/game/live/186399319750",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1793627834
+  },
+  "186399795872": {
+   "fichier": "2026-11/186399795872.pgn",
+   "url": "https://www.chess.com/game/live/186399795872",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1793628436
+  },
+  "186403527422": {
+   "fichier": "2026-11/186403527422.pgn",
+   "url": "https://www.chess.com/game/live/186403527422",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1793632303
+  },
+  "186450423736": {
+   "fichier": "2026-11/186450423736.pgn",
+   "url": "https://www.chess.com/game/live/186450423736",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1793699311
+  },
+  "186458823382": {
+   "fichier": "2026-11/186458823382.pgn",
+   "url": "https://www.chess.com/game/live/186458823382",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1793710287
+  },
+  "186459000696": {
+   "fichier": "2026-11/186459000696.pgn",
+   "url": "https://www.chess.com/game/live/186459000696",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1793710549
+  },
+  "186459291190": {
+   "fichier": "2026-11/186459291190.pgn",
+   "url": "https://www.chess.com/game/live/186459291190",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1793711362
+  },
+  "186459999282": {
+   "fichier": "2026-11/186459999282.pgn",
+   "url": "https://www.chess.com/game/live/186459999282",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1793711997
+  },
+  "186461006698": {
+   "fichier": "2026-11/186461006698.pgn",
+   "url": "https://www.chess.com/game/live/186461006698",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1793713069
+  },
+  "186461574648": {
+   "fichier": "2026-11/186461574648.pgn",
+   "url": "https://www.chess.com/game/live/186461574648",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1793713695
+  },
+  "186462183862": {
+   "fichier": "2026-11/186462183862.pgn",
+   "url": "https://www.chess.com/game/live/186462183862",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1793714283
+  },
+  "186462733420": {
+   "fichier": "2026-11/186462733420.pgn",
+   "url": "https://www.chess.com/game/live/186462733420",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1793714813
+  },
+  "186463305578": {
+   "fichier": "2026-11/186463305578.pgn",
+   "url": "https://www.chess.com/game/live/186463305578",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1793715545
+  },
+  "186482718256": {
+   "fichier": "2026-11/186482718256.pgn",
+   "url": "https://www.chess.com/game/live/186482718256",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1793735407
+  },
+  "186507780196": {
+   "fichier": "2026-11/186507780196.pgn",
+   "url": "https://www.chess.com/game/live/186507780196",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1793777457
+  },
+  "186512284066": {
+   "fichier": "2026-11/186512284066.pgn",
+   "url": "https://www.chess.com/game/live/186512284066",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1793784579
+  },
+  "186521617242": {
+   "fichier": "2026-11/186521617242.pgn",
+   "url": "https://www.chess.com/game/live/186521617242",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1793796866
+  },
+  "186521909442": {
+   "fichier": "2026-11/186521909442.pgn",
+   "url": "https://www.chess.com/game/live/186521909442",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1793797394
+  },
+  "186527608882": {
+   "fichier": "2026-11/186527608882.pgn",
+   "url": "https://www.chess.com/game/live/186527608882",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1793803370
+  },
+  "186528374062": {
+   "fichier": "2026-11/186528374062.pgn",
+   "url": "https://www.chess.com/game/live/186528374062",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1793804071
+  },
+  "186540464060": {
+   "fichier": "2026-11/186540464060.pgn",
+   "url": "https://www.chess.com/game/live/186540464060",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1793816500
+  },
+  "186549402716": {
+   "fichier": "2026-11/186549402716.pgn",
+   "url": "https://www.chess.com/game/live/186549402716",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1793825883
+  },
+  "186549701568": {
+   "fichier": "2026-11/186549701568.pgn",
+   "url": "https://www.chess.com/game/live/186549701568",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1793826504
+  },
+  "186576666174": {
+   "fichier": "2026-11/186576666174.pgn",
+   "url": "https://www.chess.com/game/live/186576666174",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1793872365
+  },
+  "186583288340": {
+   "fichier": "2026-11/186583288340.pgn",
+   "url": "https://www.chess.com/game/live/186583288340",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1793880755
+  },
+  "186585323480": {
+   "fichier": "2026-11/186585323480.pgn",
+   "url": "https://www.chess.com/game/live/186585323480",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1793883471
+  },
+  "186590923268": {
+   "fichier": "2026-11/186590923268.pgn",
+   "url": "https://www.chess.com/game/live/186590923268",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1793889401
+  },
+  "186591407322": {
+   "fichier": "2026-11/186591407322.pgn",
+   "url": "https://www.chess.com/game/live/186591407322",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1793889704
+  },
+  "186591910026": {
+   "fichier": "2026-11/186591910026.pgn",
+   "url": "https://www.chess.com/game/live/186591910026",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1793890359
+  },
+  "186608169766": {
+   "fichier": "2026-11/186608169766.pgn",
+   "url": "https://www.chess.com/game/live/186608169766",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1793906649
+  },
+  "186611965672": {
+   "fichier": "2026-11/186611965672.pgn",
+   "url": "https://www.chess.com/game/live/186611965672",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1793910990
+  },
+  "186613416484": {
+   "fichier": "2026-11/186613416484.pgn",
+   "url": "https://www.chess.com/game/live/186613416484",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1793912121
+  },
+  "186636504322": {
+   "fichier": "2026-11/186636504322.pgn",
+   "url": "https://www.chess.com/game/live/186636504322",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1793951417
+  },
+  "186638339992": {
+   "fichier": "2026-11/186638339992.pgn",
+   "url": "https://www.chess.com/game/live/186638339992",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1793954019
+  },
+  "186641298604": {
+   "fichier": "2026-11/186641298604.pgn",
+   "url": "https://www.chess.com/game/live/186641298604",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1793958384
+  },
+  "186641618206": {
+   "fichier": "2026-11/186641618206.pgn",
+   "url": "https://www.chess.com/game/live/186641618206",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1793958668
+  },
+  "186641824762": {
+   "fichier": "2026-11/186641824762.pgn",
+   "url": "https://www.chess.com/game/live/186641824762",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1793958759
+  },
+  "186641880072": {
+   "fichier": "2026-11/186641880072.pgn",
+   "url": "https://www.chess.com/game/live/186641880072",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1793958845
+  },
+  "186641941950": {
+   "fichier": "2026-11/186641941950.pgn",
+   "url": "https://www.chess.com/game/live/186641941950",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1793958975
+  },
+  "186715230142": {
+   "fichier": "2026-11/186715230142.pgn",
+   "url": "https://www.chess.com/game/live/186715230142",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794055121
+  },
+  "186715628204": {
+   "fichier": "2026-11/186715628204.pgn",
+   "url": "https://www.chess.com/game/live/186715628204",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794055757
+  },
+  "186768705772": {
+   "fichier": "2026-11/186768705772.pgn",
+   "url": "https://www.chess.com/game/live/186768705772",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794127434
+  },
+  "186775441582": {
+   "fichier": "2026-11/186775441582.pgn",
+   "url": "https://www.chess.com/game/live/186775441582",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794136612
+  },
+  "186775656694": {
+   "fichier": "2026-11/186775656694.pgn",
+   "url": "https://www.chess.com/game/live/186775656694",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794136909
+  },
+  "186775802850": {
+   "fichier": "2026-11/186775802850.pgn",
+   "url": "https://www.chess.com/game/live/186775802850",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794137518
+  },
+  "186776981946": {
+   "fichier": "2026-11/186776981946.pgn",
+   "url": "https://www.chess.com/game/live/186776981946",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1794138745
+  },
+  "186834645620": {
+   "fichier": "2026-11/186834645620.pgn",
+   "url": "https://www.chess.com/game/live/186834645620",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794217889
+  },
+  "186843276902": {
+   "fichier": "2026-11/186843276902.pgn",
+   "url": "https://www.chess.com/game/live/186843276902",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794228663
+  },
+  "186844109004": {
+   "fichier": "2026-11/186844109004.pgn",
+   "url": "https://www.chess.com/game/live/186844109004",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794229504
+  },
+  "186846918916": {
+   "fichier": "2026-11/186846918916.pgn",
+   "url": "https://www.chess.com/game/live/186846918916",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1794232027
+  },
+  "186847136716": {
+   "fichier": "2026-11/186847136716.pgn",
+   "url": "https://www.chess.com/game/live/186847136716",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794232673
+  },
+  "186848294808": {
+   "fichier": "2026-11/186848294808.pgn",
+   "url": "https://www.chess.com/game/live/186848294808",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794233367
+  },
+  "186848371802": {
+   "fichier": "2026-11/186848371802.pgn",
+   "url": "https://www.chess.com/game/live/186848371802",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794233722
+  },
+  "186850235614": {
+   "fichier": "2026-11/186850235614.pgn",
+   "url": "https://www.chess.com/game/live/186850235614",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794235545
+  },
+  "186850577492": {
+   "fichier": "2026-11/186850577492.pgn",
+   "url": "https://www.chess.com/game/live/186850577492",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794235878
+  },
+  "186850870574": {
+   "fichier": "2026-11/186850870574.pgn",
+   "url": "https://www.chess.com/game/live/186850870574",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794236384
+  },
+  "186851408576": {
+   "fichier": "2026-11/186851408576.pgn",
+   "url": "https://www.chess.com/game/live/186851408576",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794236874
+  },
+  "186851973418": {
+   "fichier": "2026-11/186851973418.pgn",
+   "url": "https://www.chess.com/game/live/186851973418",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794237584
+  },
+  "186852636112": {
+   "fichier": "2026-11/186852636112.pgn",
+   "url": "https://www.chess.com/game/live/186852636112",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794238116
+  },
+  "186854123628": {
+   "fichier": "2026-11/186854123628.pgn",
+   "url": "https://www.chess.com/game/live/186854123628",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794239582
+  },
+  "186910976090": {
+   "fichier": "2026-11/186910976090.pgn",
+   "url": "https://www.chess.com/game/live/186910976090",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794314664
+  },
+  "186911314558": {
+   "fichier": "2026-11/186911314558.pgn",
+   "url": "https://www.chess.com/game/live/186911314558",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794314902
+  },
+  "186911546042": {
+   "fichier": "2026-11/186911546042.pgn",
+   "url": "https://www.chess.com/game/live/186911546042",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794315158
+  },
+  "186911829826": {
+   "fichier": "2026-11/186911829826.pgn",
+   "url": "https://www.chess.com/game/live/186911829826",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794315359
+  },
+  "186916973320": {
+   "fichier": "2026-11/186916973320.pgn",
+   "url": "https://www.chess.com/game/live/186916973320",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794321008
+  },
+  "186917953448": {
+   "fichier": "2026-11/186917953448.pgn",
+   "url": "https://www.chess.com/game/live/186917953448",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794321664
+  },
+  "186918425410": {
+   "fichier": "2026-11/186918425410.pgn",
+   "url": "https://www.chess.com/game/live/186918425410",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794322217
+  },
+  "186918907844": {
+   "fichier": "2026-11/186918907844.pgn",
+   "url": "https://www.chess.com/game/live/186918907844",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794322642
+  },
+  "186976734234": {
+   "fichier": "2026-11/186976734234.pgn",
+   "url": "https://www.chess.com/game/live/186976734234",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794397209
+  },
+  "186976923518": {
+   "fichier": "2026-11/186976923518.pgn",
+   "url": "https://www.chess.com/game/live/186976923518",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794397361
+  },
+  "186976965524": {
+   "fichier": "2026-11/186976965524.pgn",
+   "url": "https://www.chess.com/game/live/186976965524",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794397686
+  },
+  "187040486740": {
+   "fichier": "2026-11/187040486740.pgn",
+   "url": "https://www.chess.com/game/live/187040486740",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794477055
+  },
+  "187050054276": {
+   "fichier": "2026-11/187050054276.pgn",
+   "url": "https://www.chess.com/game/live/187050054276",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794487756
+  },
+  "187050244918": {
+   "fichier": "2026-11/187050244918.pgn",
+   "url": "https://www.chess.com/game/live/187050244918",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794488260
+  },
+  "187120831960": {
+   "fichier": "2026-11/187120831960.pgn",
+   "url": "https://www.chess.com/game/live/187120831960",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794574468
+  },
+  "187123763586": {
+   "fichier": "2026-11/187123763586.pgn",
+   "url": "https://www.chess.com/game/live/187123763586",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794577064
+  },
+  "187124153908": {
+   "fichier": "2026-11/187124153908.pgn",
+   "url": "https://www.chess.com/game/live/187124153908",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794577471
+  },
+  "187175524134": {
+   "fichier": "2026-11/187175524134.pgn",
+   "url": "https://www.chess.com/game/live/187175524134",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794640527
+  },
+  "187175742934": {
+   "fichier": "2026-11/187175742934.pgn",
+   "url": "https://www.chess.com/game/live/187175742934",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794641052
+  },
+  "187178552684": {
+   "fichier": "2026-11/187178552684.pgn",
+   "url": "https://www.chess.com/game/live/187178552684",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794644823
+  },
+  "187178649586": {
+   "fichier": "2026-11/187178649586.pgn",
+   "url": "https://www.chess.com/game/live/187178649586",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794645158
+  },
+  "187179229696": {
+   "fichier": "2026-11/187179229696.pgn",
+   "url": "https://www.chess.com/game/live/187179229696",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794646114
+  },
+  "187179771886": {
+   "fichier": "2026-11/187179771886.pgn",
+   "url": "https://www.chess.com/game/live/187179771886",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794646689
+  },
+  "187180820196": {
+   "fichier": "2026-11/187180820196.pgn",
+   "url": "https://www.chess.com/game/live/187180820196",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794647950
+  },
+  "187180941534": {
+   "fichier": "2026-11/187180941534.pgn",
+   "url": "https://www.chess.com/game/live/187180941534",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794648334
+  },
+  "187182256156": {
+   "fichier": "2026-11/187182256156.pgn",
+   "url": "https://www.chess.com/game/live/187182256156",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794650017
+  },
+  "187183218338": {
+   "fichier": "2026-11/187183218338.pgn",
+   "url": "https://www.chess.com/game/live/187183218338",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1794651088
+  },
+  "187196847938": {
+   "fichier": "2026-11/187196847938.pgn",
+   "url": "https://www.chess.com/game/live/187196847938",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1794665895
+  },
+  "187198218278": {
+   "fichier": "2026-11/187198218278.pgn",
+   "url": "https://www.chess.com/game/live/187198218278",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1794667785
+  },
+  "187204211236": {
+   "fichier": "2026-11/187204211236.pgn",
+   "url": "https://www.chess.com/game/live/187204211236",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1794672904
+  },
+  "187204402918": {
+   "fichier": "2026-11/187204402918.pgn",
+   "url": "https://www.chess.com/game/live/187204402918",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1794673560
+  },
+  "187210372310": {
+   "fichier": "2026-11/187210372310.pgn",
+   "url": "https://www.chess.com/game/live/187210372310",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1794678960
+  },
+  "187211293058": {
+   "fichier": "2026-11/187211293058.pgn",
+   "url": "https://www.chess.com/game/live/187211293058",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1794679531
+  },
+  "187211368702": {
+   "fichier": "2026-11/187211368702.pgn",
+   "url": "https://www.chess.com/game/live/187211368702",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1794680422
+  },
+  "187255367620": {
+   "fichier": "2026-11/187255367620.pgn",
+   "url": "https://www.chess.com/game/live/187255367620",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1794742245
+  },
+  "187256458342": {
+   "fichier": "2026-11/187256458342.pgn",
+   "url": "https://www.chess.com/game/live/187256458342",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794742907
+  },
+  "187256835214": {
+   "fichier": "2026-11/187256835214.pgn",
+   "url": "https://www.chess.com/game/live/187256835214",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794742998
+  },
+  "187257001040": {
+   "fichier": "2026-11/187257001040.pgn",
+   "url": "https://www.chess.com/game/live/187257001040",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794743479
+  },
+  "187257757196": {
+   "fichier": "2026-11/187257757196.pgn",
+   "url": "https://www.chess.com/game/live/187257757196",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794744613
+  },
+  "187258326972": {
+   "fichier": "2026-11/187258326972.pgn",
+   "url": "https://www.chess.com/game/live/187258326972",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794745010
+  },
+  "187263097960": {
+   "fichier": "2026-11/187263097960.pgn",
+   "url": "https://www.chess.com/game/live/187263097960",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1794749605
+  },
+  "187263400596": {
+   "fichier": "2026-11/187263400596.pgn",
+   "url": "https://www.chess.com/game/live/187263400596",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1794750724
+  },
+  "187266983390": {
+   "fichier": "2026-11/187266983390.pgn",
+   "url": "https://www.chess.com/game/live/187266983390",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1794754425
+  },
+  "187275296846": {
+   "fichier": "2026-11/187275296846.pgn",
+   "url": "https://www.chess.com/game/live/187275296846",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1794761362
+  },
+  "187275529094": {
+   "fichier": "2026-11/187275529094.pgn",
+   "url": "https://www.chess.com/game/live/187275529094",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1794761883
+  },
+  "187276060806": {
+   "fichier": "2026-11/187276060806.pgn",
+   "url": "https://www.chess.com/game/live/187276060806",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1794762236
+  },
+  "daily-1058773178": {
+   "fichier": "2026-11/daily-1058773178.pgn",
+   "url": "https://www.chess.com/game/daily/1058773178",
+   "cadence": "daily",
+   "classee": true,
+   "fin": 1794765082
+  },
+  "187294543590": {
+   "fichier": "2026-11/187294543590.pgn",
+   "url": "https://www.chess.com/game/live/187294543590",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794781469
+  },
+  "187294944876": {
+   "fichier": "2026-11/187294944876.pgn",
+   "url": "https://www.chess.com/game/live/187294944876",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794782367
+  },
+  "187311026052": {
+   "fichier": "2026-11/187311026052.pgn",
+   "url": "https://www.chess.com/game/live/187311026052",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1794810121
+  },
+  "187311999520": {
+   "fichier": "2026-11/187311999520.pgn",
+   "url": "https://www.chess.com/game/live/187311999520",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1794812336
+  },
+  "187319488714": {
+   "fichier": "2026-11/187319488714.pgn",
+   "url": "https://www.chess.com/game/live/187319488714",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1794822372
+  },
+  "187319795020": {
+   "fichier": "2026-11/187319795020.pgn",
+   "url": "https://www.chess.com/game/live/187319795020",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1794823051
+  },
+  "187329583418": {
+   "fichier": "2026-11/187329583418.pgn",
+   "url": "https://www.chess.com/game/live/187329583418",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794834113
+  },
+  "187330488734": {
+   "fichier": "2026-11/187330488734.pgn",
+   "url": "https://www.chess.com/game/live/187330488734",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794834850
+  },
+  "187330913856": {
+   "fichier": "2026-11/187330913856.pgn",
+   "url": "https://www.chess.com/game/live/187330913856",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794835240
+  },
+  "187331357664": {
+   "fichier": "2026-11/187331357664.pgn",
+   "url": "https://www.chess.com/game/live/187331357664",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794835715
+  },
+  "187332236672": {
+   "fichier": "2026-11/187332236672.pgn",
+   "url": "https://www.chess.com/game/live/187332236672",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794836680
+  },
+  "187333663740": {
+   "fichier": "2026-11/187333663740.pgn",
+   "url": "https://www.chess.com/game/live/187333663740",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794838025
+  },
+  "187334249252": {
+   "fichier": "2026-11/187334249252.pgn",
+   "url": "https://www.chess.com/game/live/187334249252",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794838556
+  },
+  "187334786392": {
+   "fichier": "2026-11/187334786392.pgn",
+   "url": "https://www.chess.com/game/live/187334786392",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794839091
+  },
+  "187335434478": {
+   "fichier": "2026-11/187335434478.pgn",
+   "url": "https://www.chess.com/game/live/187335434478",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794839399
+  },
+  "187335837888": {
+   "fichier": "2026-11/187335837888.pgn",
+   "url": "https://www.chess.com/game/live/187335837888",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794839698
+  },
+  "187336012618": {
+   "fichier": "2026-11/187336012618.pgn",
+   "url": "https://www.chess.com/game/live/187336012618",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794839898
+  },
+  "187336378946": {
+   "fichier": "2026-11/187336378946.pgn",
+   "url": "https://www.chess.com/game/live/187336378946",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794840617
+  },
+  "187337082632": {
+   "fichier": "2026-11/187337082632.pgn",
+   "url": "https://www.chess.com/game/live/187337082632",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1794840727
+  },
+  "187337137878": {
+   "fichier": "2026-11/187337137878.pgn",
+   "url": "https://www.chess.com/game/live/187337137878",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1794840826
+  },
+  "187337243880": {
+   "fichier": "2026-11/187337243880.pgn",
+   "url": "https://www.chess.com/game/live/187337243880",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1794840861
+  },
+  "187337277294": {
+   "fichier": "2026-11/187337277294.pgn",
+   "url": "https://www.chess.com/game/live/187337277294",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1794840958
+  },
+  "187337468182": {
+   "fichier": "2026-11/187337468182.pgn",
+   "url": "https://www.chess.com/game/live/187337468182",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1794841128
+  },
+  "187337569388": {
+   "fichier": "2026-11/187337569388.pgn",
+   "url": "https://www.chess.com/game/live/187337569388",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1794841193
+  },
+  "187337664380": {
+   "fichier": "2026-11/187337664380.pgn",
+   "url": "https://www.chess.com/game/live/187337664380",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1794841329
+  },
+  "187359034224": {
+   "fichier": "2026-11/187359034224.pgn",
+   "url": "https://www.chess.com/game/live/187359034224",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794861050
+  },
+  "187362876354": {
+   "fichier": "2026-11/187362876354.pgn",
+   "url": "https://www.chess.com/game/live/187362876354",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794864790
+  },
+  "187384028980": {
+   "fichier": "2026-11/187384028980.pgn",
+   "url": "https://www.chess.com/game/live/187384028980",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794898871
+  },
+  "187391024616": {
+   "fichier": "2026-11/187391024616.pgn",
+   "url": "https://www.chess.com/game/live/187391024616",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1794908754
+  },
+  "187400068488": {
+   "fichier": "2026-11/187400068488.pgn",
+   "url": "https://www.chess.com/game/live/187400068488",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1794918668
+  },
+  "187400487608": {
+   "fichier": "2026-11/187400487608.pgn",
+   "url": "https://www.chess.com/game/live/187400487608",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794919006
+  },
+  "187400791290": {
+   "fichier": "2026-11/187400791290.pgn",
+   "url": "https://www.chess.com/game/live/187400791290",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794919423
+  },
+  "187401215618": {
+   "fichier": "2026-11/187401215618.pgn",
+   "url": "https://www.chess.com/game/live/187401215618",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794919909
+  },
+  "187401903898": {
+   "fichier": "2026-11/187401903898.pgn",
+   "url": "https://www.chess.com/game/live/187401903898",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1794920235
+  },
+  "187402082692": {
+   "fichier": "2026-11/187402082692.pgn",
+   "url": "https://www.chess.com/game/live/187402082692",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1794920411
+  },
+  "187402241280": {
+   "fichier": "2026-11/187402241280.pgn",
+   "url": "https://www.chess.com/game/live/187402241280",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1794920552
+  },
+  "187402439148": {
+   "fichier": "2026-11/187402439148.pgn",
+   "url": "https://www.chess.com/game/live/187402439148",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1794920752
+  },
+  "187402963058": {
+   "fichier": "2026-11/187402963058.pgn",
+   "url": "https://www.chess.com/game/live/187402963058",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1794921257
+  },
+  "187403097290": {
+   "fichier": "2026-11/187403097290.pgn",
+   "url": "https://www.chess.com/game/live/187403097290",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1794921322
+  },
+  "187403165882": {
+   "fichier": "2026-11/187403165882.pgn",
+   "url": "https://www.chess.com/game/live/187403165882",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1794921456
+  },
+  "187403309978": {
+   "fichier": "2026-11/187403309978.pgn",
+   "url": "https://www.chess.com/game/live/187403309978",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1794921565
+  },
+  "187407945096": {
+   "fichier": "2026-11/187407945096.pgn",
+   "url": "https://www.chess.com/game/live/187407945096",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794926021
+  },
+  "187408322864": {
+   "fichier": "2026-11/187408322864.pgn",
+   "url": "https://www.chess.com/game/live/187408322864",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794926553
+  },
+  "187408842792": {
+   "fichier": "2026-11/187408842792.pgn",
+   "url": "https://www.chess.com/game/live/187408842792",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794927155
+  },
+  "187409522174": {
+   "fichier": "2026-11/187409522174.pgn",
+   "url": "https://www.chess.com/game/live/187409522174",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794927676
+  },
+  "187410269114": {
+   "fichier": "2026-11/187410269114.pgn",
+   "url": "https://www.chess.com/game/live/187410269114",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794928132
+  },
+  "187412229516": {
+   "fichier": "2026-11/187412229516.pgn",
+   "url": "https://www.chess.com/game/live/187412229516",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794929615
+  },
+  "187412315886": {
+   "fichier": "2026-11/187412315886.pgn",
+   "url": "https://www.chess.com/game/live/187412315886",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794930070
+  },
+  "187457656274": {
+   "fichier": "2026-11/187457656274.pgn",
+   "url": "https://www.chess.com/game/live/187457656274",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794987095
+  },
+  "187464053696": {
+   "fichier": "2026-11/187464053696.pgn",
+   "url": "https://www.chess.com/game/live/187464053696",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1794995143
+  },
+  "187472702004": {
+   "fichier": "2026-11/187472702004.pgn",
+   "url": "https://www.chess.com/game/live/187472702004",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1795005308
+  },
+  "187473474214": {
+   "fichier": "2026-11/187473474214.pgn",
+   "url": "https://www.chess.com/game/live/187473474214",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1795006077
+  },
+  "187474063708": {
+   "fichier": "2026-11/187474063708.pgn",
+   "url": "https://www.chess.com/game/live/187474063708",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1795006514
+  },
+  "187480931912": {
+   "fichier": "2026-11/187480931912.pgn",
+   "url": "https://www.chess.com/game/live/187480931912",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1795012799
+  },
+  "187481176808": {
+   "fichier": "2026-11/187481176808.pgn",
+   "url": "https://www.chess.com/game/live/187481176808",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1795013337
+  },
+  "187481851438": {
+   "fichier": "2026-11/187481851438.pgn",
+   "url": "https://www.chess.com/game/live/187481851438",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1795013866
+  },
+  "187536135662": {
+   "fichier": "2026-11/187536135662.pgn",
+   "url": "https://www.chess.com/game/live/187536135662",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1795081511
+  },
+  "187536565112": {
+   "fichier": "2026-11/187536565112.pgn",
+   "url": "https://www.chess.com/game/live/187536565112",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1795081772
+  },
+  "187536694830": {
+   "fichier": "2026-11/187536694830.pgn",
+   "url": "https://www.chess.com/game/live/187536694830",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1795081913
+  },
+  "187539064296": {
+   "fichier": "2026-11/187539064296.pgn",
+   "url": "https://www.chess.com/game/live/187539064296",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1795084759
+  },
+  "187540234754": {
+   "fichier": "2026-11/187540234754.pgn",
+   "url": "https://www.chess.com/game/live/187540234754",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1795086012
+  },
+  "187552967924": {
+   "fichier": "2026-11/187552967924.pgn",
+   "url": "https://www.chess.com/game/live/187552967924",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1795098926
+  },
+  "187553216542": {
+   "fichier": "2026-11/187553216542.pgn",
+   "url": "https://www.chess.com/game/live/187553216542",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1795099161
+  },
+  "187553621308": {
+   "fichier": "2026-11/187553621308.pgn",
+   "url": "https://www.chess.com/game/live/187553621308",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1795099707
+  },
+  "187554232594": {
+   "fichier": "2026-11/187554232594.pgn",
+   "url": "https://www.chess.com/game/live/187554232594",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1795099975
+  },
+  "187554381802": {
+   "fichier": "2026-11/187554381802.pgn",
+   "url": "https://www.chess.com/game/live/187554381802",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1795100099
+  },
+  "187605426388": {
+   "fichier": "2026-11/187605426388.pgn",
+   "url": "https://www.chess.com/game/live/187605426388",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1795163548
+  },
+  "187608699960": {
+   "fichier": "2026-11/187608699960.pgn",
+   "url": "https://www.chess.com/game/live/187608699960",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1795167980
+  },
+  "187609174204": {
+   "fichier": "2026-11/187609174204.pgn",
+   "url": "https://www.chess.com/game/live/187609174204",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1795168423
+  },
+  "187678255450": {
+   "fichier": "2026-11/187678255450.pgn",
+   "url": "https://www.chess.com/game/live/187678255450",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1795249309
+  },
+  "187678602038": {
+   "fichier": "2026-11/187678602038.pgn",
+   "url": "https://www.chess.com/game/live/187678602038",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1795249879
+  },
+  "187686175778": {
+   "fichier": "2026-11/187686175778.pgn",
+   "url": "https://www.chess.com/game/live/187686175778",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1795259104
+  },
+  "187698623828": {
+   "fichier": "2026-11/187698623828.pgn",
+   "url": "https://www.chess.com/game/live/187698623828",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1795271748
+  },
+  "187698895850": {
+   "fichier": "2026-11/187698895850.pgn",
+   "url": "https://www.chess.com/game/live/187698895850",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795272330
+  },
+  "187700061102": {
+   "fichier": "2026-11/187700061102.pgn",
+   "url": "https://www.chess.com/game/live/187700061102",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795273010
+  },
+  "187709366478": {
+   "fichier": "2026-11/187709366478.pgn",
+   "url": "https://www.chess.com/game/live/187709366478",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795281726
+  },
+  "187710689924": {
+   "fichier": "2026-11/187710689924.pgn",
+   "url": "https://www.chess.com/game/live/187710689924",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795282989
+  },
+  "187749753306": {
+   "fichier": "2026-11/187749753306.pgn",
+   "url": "https://www.chess.com/game/live/187749753306",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795336747
+  },
+  "187750342912": {
+   "fichier": "2026-11/187750342912.pgn",
+   "url": "https://www.chess.com/game/live/187750342912",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795337316
+  },
+  "187761814564": {
+   "fichier": "2026-11/187761814564.pgn",
+   "url": "https://www.chess.com/game/live/187761814564",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795350755
+  },
+  "daily-1065090906": {
+   "fichier": "2026-11/daily-1065090906.pgn",
+   "url": "https://www.chess.com/game/daily/1065090906",
+   "cadence": "daily",
+   "classee": true,
+   "fin": 1795441521
+  },
+  "187866457328": {
+   "fichier": "2026-11/187866457328.pgn",
+   "url": "https://www.chess.com/game/live/187866457328",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795467812
+  },
+  "187916799770": {
+   "fichier": "2026-11/187916799770.pgn",
+   "url": "https://www.chess.com/game/live/187916799770",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795531563
+  },
+  "187917095002": {
+   "fichier": "2026-11/187917095002.pgn",
+   "url": "https://www.chess.com/game/live/187917095002",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795531835
+  },
+  "187925469430": {
+   "fichier": "2026-11/187925469430.pgn",
+   "url": "https://www.chess.com/game/live/187925469430",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795539519
+  },
+  "187935457382": {
+   "fichier": "2026-11/187935457382.pgn",
+   "url": "https://www.chess.com/game/live/187935457382",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795547665
+  },
+  "187973624744": {
+   "fichier": "2026-11/187973624744.pgn",
+   "url": "https://www.chess.com/game/live/187973624744",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795599391
+  },
+  "187973904844": {
+   "fichier": "2026-11/187973904844.pgn",
+   "url": "https://www.chess.com/game/live/187973904844",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795600048
+  },
+  "187974468558": {
+   "fichier": "2026-11/187974468558.pgn",
+   "url": "https://www.chess.com/game/live/187974468558",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795600585
+  },
+  "187975004900": {
+   "fichier": "2026-11/187975004900.pgn",
+   "url": "https://www.chess.com/game/live/187975004900",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1795601042
+  },
+  "187978538990": {
+   "fichier": "2026-11/187978538990.pgn",
+   "url": "https://www.chess.com/game/live/187978538990",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1795604874
+  },
+  "187978810000": {
+   "fichier": "2026-11/187978810000.pgn",
+   "url": "https://www.chess.com/game/live/187978810000",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1795605132
+  },
+  "187984291828": {
+   "fichier": "2026-11/187984291828.pgn",
+   "url": "https://www.chess.com/game/live/187984291828",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1795610657
+  },
+  "187984540366": {
+   "fichier": "2026-11/187984540366.pgn",
+   "url": "https://www.chess.com/game/live/187984540366",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795611191
+  },
+  "187985063090": {
+   "fichier": "2026-11/187985063090.pgn",
+   "url": "https://www.chess.com/game/live/187985063090",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795611992
+  },
+  "187992116502": {
+   "fichier": "2026-11/187992116502.pgn",
+   "url": "https://www.chess.com/game/live/187992116502",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795617791
+  },
+  "187992472458": {
+   "fichier": "2026-11/187992472458.pgn",
+   "url": "https://www.chess.com/game/live/187992472458",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795618370
+  },
+  "187993048436": {
+   "fichier": "2026-11/187993048436.pgn",
+   "url": "https://www.chess.com/game/live/187993048436",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795618689
+  },
+  "188011105820": {
+   "fichier": "2026-11/188011105820.pgn",
+   "url": "https://www.chess.com/game/live/188011105820",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795635048
+  },
+  "188049437724": {
+   "fichier": "2026-11/188049437724.pgn",
+   "url": "https://www.chess.com/game/live/188049437724",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795686448
+  },
+  "188050262360": {
+   "fichier": "2026-11/188050262360.pgn",
+   "url": "https://www.chess.com/game/live/188050262360",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1795686889
+  },
+  "188060516888": {
+   "fichier": "2026-11/188060516888.pgn",
+   "url": "https://www.chess.com/game/live/188060516888",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1795697806
+  },
+  "188064852380": {
+   "fichier": "2026-11/188064852380.pgn",
+   "url": "https://www.chess.com/game/live/188064852380",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795701628
+  },
+  "188065116128": {
+   "fichier": "2026-11/188065116128.pgn",
+   "url": "https://www.chess.com/game/live/188065116128",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795702061
+  },
+  "188065657396": {
+   "fichier": "2026-11/188065657396.pgn",
+   "url": "https://www.chess.com/game/live/188065657396",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795702846
+  },
+  "188066677222": {
+   "fichier": "2026-11/188066677222.pgn",
+   "url": "https://www.chess.com/game/live/188066677222",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1795703135
+  },
+  "188067567326": {
+   "fichier": "2026-11/188067567326.pgn",
+   "url": "https://www.chess.com/game/live/188067567326",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795704180
+  },
+  "188068025872": {
+   "fichier": "2026-11/188068025872.pgn",
+   "url": "https://www.chess.com/game/live/188068025872",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795705066
+  },
+  "188095157842": {
+   "fichier": "2026-11/188095157842.pgn",
+   "url": "https://www.chess.com/game/live/188095157842",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795728740
+  },
+  "188122373348": {
+   "fichier": "2026-11/188122373348.pgn",
+   "url": "https://www.chess.com/game/live/188122373348",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1795768143
+  },
+  "188126048676": {
+   "fichier": "2026-11/188126048676.pgn",
+   "url": "https://www.chess.com/game/live/188126048676",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1795772448
+  },
+  "188127339620": {
+   "fichier": "2026-11/188127339620.pgn",
+   "url": "https://www.chess.com/game/live/188127339620",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1795773500
+  },
+  "188127567140": {
+   "fichier": "2026-11/188127567140.pgn",
+   "url": "https://www.chess.com/game/live/188127567140",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1795773739
+  },
+  "188127738824": {
+   "fichier": "2026-11/188127738824.pgn",
+   "url": "https://www.chess.com/game/live/188127738824",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795773918
+  },
+  "188127838426": {
+   "fichier": "2026-11/188127838426.pgn",
+   "url": "https://www.chess.com/game/live/188127838426",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795775049
+  },
+  "188128871128": {
+   "fichier": "2026-11/188128871128.pgn",
+   "url": "https://www.chess.com/game/live/188128871128",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1795776057
+  },
+  "188316599840": {
+   "fichier": "2026-11/188316599840.pgn",
+   "url": "https://www.chess.com/game/live/188316599840",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1795977798
+  },
+  "188327501146": {
+   "fichier": "2026-11/188327501146.pgn",
+   "url": "https://www.chess.com/game/live/188327501146",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1795988030
+  },
+  "188327716798": {
+   "fichier": "2026-11/188327716798.pgn",
+   "url": "https://www.chess.com/game/live/188327716798",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1795988707
+  },
+  "188352137598": {
+   "fichier": "2026-11/188352137598.pgn",
+   "url": "https://www.chess.com/game/live/188352137598",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796024597
+  },
+  "188352483386": {
+   "fichier": "2026-11/188352483386.pgn",
+   "url": "https://www.chess.com/game/live/188352483386",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796025296
+  },
+  "188353018262": {
+   "fichier": "2026-11/188353018262.pgn",
+   "url": "https://www.chess.com/game/live/188353018262",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796025413
+  },
+  "188353110954": {
+   "fichier": "2026-11/188353110954.pgn",
+   "url": "https://www.chess.com/game/live/188353110954",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796025999
+  },
+  "188354866112": {
+   "fichier": "2026-11/188354866112.pgn",
+   "url": "https://www.chess.com/game/live/188354866112",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796028126
+  },
+  "188355274970": {
+   "fichier": "2026-11/188355274970.pgn",
+   "url": "https://www.chess.com/game/live/188355274970",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796028411
+  },
+  "188355621282": {
+   "fichier": "2026-11/188355621282.pgn",
+   "url": "https://www.chess.com/game/live/188355621282",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796029177
+  },
+  "188356250648": {
+   "fichier": "2026-11/188356250648.pgn",
+   "url": "https://www.chess.com/game/live/188356250648",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796029616
+  },
+  "188356837564": {
+   "fichier": "2026-11/188356837564.pgn",
+   "url": "https://www.chess.com/game/live/188356837564",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796030417
+  },
+  "188361878094": {
+   "fichier": "2026-11/188361878094.pgn",
+   "url": "https://www.chess.com/game/live/188361878094",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796035883
+  },
+  "188362527534": {
+   "fichier": "2026-11/188362527534.pgn",
+   "url": "https://www.chess.com/game/live/188362527534",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796036618
+  },
+  "188367452880": {
+   "fichier": "2026-11/188367452880.pgn",
+   "url": "https://www.chess.com/game/live/188367452880",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796041167
+  },
+  "188367517756": {
+   "fichier": "2026-11/188367517756.pgn",
+   "url": "https://www.chess.com/game/live/188367517756",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796041566
+  },
+  "188391653304": {
+   "fichier": "2026-11/188391653304.pgn",
+   "url": "https://www.chess.com/game/live/188391653304",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796061762
+  },
+  "188392782102": {
+   "fichier": "2026-11/188392782102.pgn",
+   "url": "https://www.chess.com/game/live/188392782102",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796062538
+  },
+  "188393321150": {
+   "fichier": "2026-11/188393321150.pgn",
+   "url": "https://www.chess.com/game/live/188393321150",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796062884
+  },
+  "188431627358": {
+   "fichier": "2026-11/188431627358.pgn",
+   "url": "https://www.chess.com/game/live/188431627358",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796110708
+  },
+  "188449231846": {
+   "fichier": "2026-12/188449231846.pgn",
+   "url": "https://www.chess.com/game/live/188449231846",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796129422
+  },
+  "188449914826": {
+   "fichier": "2026-12/188449914826.pgn",
+   "url": "https://www.chess.com/game/live/188449914826",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796130019
+  },
+  "188451176308": {
+   "fichier": "2026-12/188451176308.pgn",
+   "url": "https://www.chess.com/game/live/188451176308",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796131297
+  },
+  "188477992118": {
+   "fichier": "2026-12/188477992118.pgn",
+   "url": "https://www.chess.com/game/live/188477992118",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796152079
+  },
+  "188512175368": {
+   "fichier": "2026-12/188512175368.pgn",
+   "url": "https://www.chess.com/game/live/188512175368",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796194921
+  },
+  "188513957712": {
+   "fichier": "2026-12/188513957712.pgn",
+   "url": "https://www.chess.com/game/live/188513957712",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796196870
+  },
+  "188514082238": {
+   "fichier": "2026-12/188514082238.pgn",
+   "url": "https://www.chess.com/game/live/188514082238",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796197176
+  },
+  "188514356114": {
+   "fichier": "2026-12/188514356114.pgn",
+   "url": "https://www.chess.com/game/live/188514356114",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796198301
+  },
+  "188515305406": {
+   "fichier": "2026-12/188515305406.pgn",
+   "url": "https://www.chess.com/game/live/188515305406",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796199050
+  },
+  "188520889164": {
+   "fichier": "2026-12/188520889164.pgn",
+   "url": "https://www.chess.com/game/live/188520889164",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796205998
+  },
+  "188522073734": {
+   "fichier": "2026-12/188522073734.pgn",
+   "url": "https://www.chess.com/game/live/188522073734",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796206492
+  },
+  "188522811980": {
+   "fichier": "2026-12/188522811980.pgn",
+   "url": "https://www.chess.com/game/live/188522811980",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796207960
+  },
+  "188523900804": {
+   "fichier": "2026-12/188523900804.pgn",
+   "url": "https://www.chess.com/game/live/188523900804",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796208417
+  },
+  "188529681012": {
+   "fichier": "2026-12/188529681012.pgn",
+   "url": "https://www.chess.com/game/live/188529681012",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796213757
+  },
+  "188529935074": {
+   "fichier": "2026-12/188529935074.pgn",
+   "url": "https://www.chess.com/game/live/188529935074",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796213965
+  },
+  "188530197838": {
+   "fichier": "2026-12/188530197838.pgn",
+   "url": "https://www.chess.com/game/live/188530197838",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796214512
+  },
+  "188530783496": {
+   "fichier": "2026-12/188530783496.pgn",
+   "url": "https://www.chess.com/game/live/188530783496",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796214936
+  },
+  "188531321600": {
+   "fichier": "2026-12/188531321600.pgn",
+   "url": "https://www.chess.com/game/live/188531321600",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796215497
+  },
+  "188533196678": {
+   "fichier": "2026-12/188533196678.pgn",
+   "url": "https://www.chess.com/game/live/188533196678",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796216784
+  },
+  "188533485764": {
+   "fichier": "2026-12/188533485764.pgn",
+   "url": "https://www.chess.com/game/live/188533485764",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796216818
+  },
+  "188533525388": {
+   "fichier": "2026-12/188533525388.pgn",
+   "url": "https://www.chess.com/game/live/188533525388",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796217733
+  },
+  "188534764288": {
+   "fichier": "2026-12/188534764288.pgn",
+   "url": "https://www.chess.com/game/live/188534764288",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796218425
+  },
+  "188535661364": {
+   "fichier": "2026-12/188535661364.pgn",
+   "url": "https://www.chess.com/game/live/188535661364",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796218721
+  },
+  "188535850488": {
+   "fichier": "2026-12/188535850488.pgn",
+   "url": "https://www.chess.com/game/live/188535850488",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796218878
+  },
+  "188536066342": {
+   "fichier": "2026-12/188536066342.pgn",
+   "url": "https://www.chess.com/game/live/188536066342",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796219453
+  },
+  "188540343230": {
+   "fichier": "2026-12/188540343230.pgn",
+   "url": "https://www.chess.com/game/live/188540343230",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796222430
+  },
+  "188573175396": {
+   "fichier": "2026-12/188573175396.pgn",
+   "url": "https://www.chess.com/game/live/188573175396",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796249241
+  },
+  "188604081848": {
+   "fichier": "2026-12/188604081848.pgn",
+   "url": "https://www.chess.com/game/live/188604081848",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796291101
+  },
+  "188604304582": {
+   "fichier": "2026-12/188604304582.pgn",
+   "url": "https://www.chess.com/game/live/188604304582",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796291224
+  },
+  "188615114202": {
+   "fichier": "2026-12/188615114202.pgn",
+   "url": "https://www.chess.com/game/live/188615114202",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796301615
+  },
+  "188615222136": {
+   "fichier": "2026-12/188615222136.pgn",
+   "url": "https://www.chess.com/game/live/188615222136",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796301764
+  },
+  "188615566726": {
+   "fichier": "2026-12/188615566726.pgn",
+   "url": "https://www.chess.com/game/live/188615566726",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796302361
+  },
+  "188616249938": {
+   "fichier": "2026-12/188616249938.pgn",
+   "url": "https://www.chess.com/game/live/188616249938",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796302589
+  },
+  "188645476904": {
+   "fichier": "2026-12/188645476904.pgn",
+   "url": "https://www.chess.com/game/live/188645476904",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796324949
+  },
+  "188646136008": {
+   "fichier": "2026-12/188646136008.pgn",
+   "url": "https://www.chess.com/game/live/188646136008",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796325420
+  },
+  "188656697550": {
+   "fichier": "2026-12/188656697550.pgn",
+   "url": "https://www.chess.com/game/live/188656697550",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796335037
+  },
+  "188657627416": {
+   "fichier": "2026-12/188657627416.pgn",
+   "url": "https://www.chess.com/game/live/188657627416",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796335992
+  },
+  "188696007266": {
+   "fichier": "2026-12/188696007266.pgn",
+   "url": "https://www.chess.com/game/live/188696007266",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796384900
+  },
+  "188733996164": {
+   "fichier": "2026-12/188733996164.pgn",
+   "url": "https://www.chess.com/game/live/188733996164",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796413564
+  },
+  "188767572944": {
+   "fichier": "2026-12/188767572944.pgn",
+   "url": "https://www.chess.com/game/live/188767572944",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796455464
+  },
+  "188792018940": {
+   "fichier": "2026-12/188792018940.pgn",
+   "url": "https://www.chess.com/game/live/188792018940",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796479436
+  },
+  "188796749346": {
+   "fichier": "2026-12/188796749346.pgn",
+   "url": "https://www.chess.com/game/live/188796749346",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796482921
+  },
+  "188810242764": {
+   "fichier": "2026-12/188810242764.pgn",
+   "url": "https://www.chess.com/game/live/188810242764",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796493813
+  },
+  "188810848140": {
+   "fichier": "2026-12/188810848140.pgn",
+   "url": "https://www.chess.com/game/live/188810848140",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796494543
+  },
+  "188811843986": {
+   "fichier": "2026-12/188811843986.pgn",
+   "url": "https://www.chess.com/game/live/188811843986",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796495292
+  },
+  "188826387256": {
+   "fichier": "2026-12/188826387256.pgn",
+   "url": "https://www.chess.com/game/live/188826387256",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796508090
+  },
+  "188827242330": {
+   "fichier": "2026-12/188827242330.pgn",
+   "url": "https://www.chess.com/game/live/188827242330",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796509153
+  },
+  "188861470174": {
+   "fichier": "2026-12/188861470174.pgn",
+   "url": "https://www.chess.com/game/live/188861470174",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796552956
+  },
+  "188867719202": {
+   "fichier": "2026-12/188867719202.pgn",
+   "url": "https://www.chess.com/game/live/188867719202",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796558771
+  },
+  "188895164418": {
+   "fichier": "2026-12/188895164418.pgn",
+   "url": "https://www.chess.com/game/live/188895164418",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796580573
+  },
+  "188901864682": {
+   "fichier": "2026-12/188901864682.pgn",
+   "url": "https://www.chess.com/game/live/188901864682",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796585927
+  },
+  "188943133608": {
+   "fichier": "2026-12/188943133608.pgn",
+   "url": "https://www.chess.com/game/live/188943133608",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796637350
+  },
+  "188943866966": {
+   "fichier": "2026-12/188943866966.pgn",
+   "url": "https://www.chess.com/game/live/188943866966",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796638235
+  },
+  "188954399628": {
+   "fichier": "2026-12/188954399628.pgn",
+   "url": "https://www.chess.com/game/live/188954399628",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796647717
+  },
+  "188955069034": {
+   "fichier": "2026-12/188955069034.pgn",
+   "url": "https://www.chess.com/game/live/188955069034",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796648189
+  },
+  "188955677348": {
+   "fichier": "2026-12/188955677348.pgn",
+   "url": "https://www.chess.com/game/live/188955677348",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796648341
+  },
+  "188955974526": {
+   "fichier": "2026-12/188955974526.pgn",
+   "url": "https://www.chess.com/game/live/188955974526",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796648479
+  },
+  "188956030916": {
+   "fichier": "2026-12/188956030916.pgn",
+   "url": "https://www.chess.com/game/live/188956030916",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796648583
+  },
+  "188956131474": {
+   "fichier": "2026-12/188956131474.pgn",
+   "url": "https://www.chess.com/game/live/188956131474",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796648703
+  },
+  "188957666264": {
+   "fichier": "2026-12/188957666264.pgn",
+   "url": "https://www.chess.com/game/live/188957666264",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796650726
+  },
+  "188960764308": {
+   "fichier": "2026-12/188960764308.pgn",
+   "url": "https://www.chess.com/game/live/188960764308",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796652997
+  },
+  "189031164576": {
+   "fichier": "2026-12/189031164576.pgn",
+   "url": "https://www.chess.com/game/live/189031164576",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796721996
+  },
+  "189042921414": {
+   "fichier": "2026-12/189042921414.pgn",
+   "url": "https://www.chess.com/game/live/189042921414",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796733309
+  },
+  "189043888158": {
+   "fichier": "2026-12/189043888158.pgn",
+   "url": "https://www.chess.com/game/live/189043888158",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796733901
+  },
+  "189044520186": {
+   "fichier": "2026-12/189044520186.pgn",
+   "url": "https://www.chess.com/game/live/189044520186",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796735090
+  },
+  "189054382422": {
+   "fichier": "2026-12/189054382422.pgn",
+   "url": "https://www.chess.com/game/live/189054382422",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796741426
+  },
+  "189054551904": {
+   "fichier": "2026-12/189054551904.pgn",
+   "url": "https://www.chess.com/game/live/189054551904",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796741556
+  },
+  "189065311218": {
+   "fichier": "2026-12/189065311218.pgn",
+   "url": "https://www.chess.com/game/live/189065311218",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796748898
+  },
+  "189065433638": {
+   "fichier": "2026-12/189065433638.pgn",
+   "url": "https://www.chess.com/game/live/189065433638",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796749478
+  },
+  "189066664368": {
+   "fichier": "2026-12/189066664368.pgn",
+   "url": "https://www.chess.com/game/live/189066664368",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796750282
+  },
+  "189067661862": {
+   "fichier": "2026-12/189067661862.pgn",
+   "url": "https://www.chess.com/game/live/189067661862",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796751083
+  },
+  "189086527878": {
+   "fichier": "2026-12/189086527878.pgn",
+   "url": "https://www.chess.com/game/live/189086527878",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796765131
+  },
+  "189087177182": {
+   "fichier": "2026-12/189087177182.pgn",
+   "url": "https://www.chess.com/game/live/189087177182",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796765899
+  },
+  "189087865518": {
+   "fichier": "2026-12/189087865518.pgn",
+   "url": "https://www.chess.com/game/live/189087865518",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796766644
+  },
+  "189134248350": {
+   "fichier": "2026-12/189134248350.pgn",
+   "url": "https://www.chess.com/game/live/189134248350",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796819761
+  },
+  "189134451954": {
+   "fichier": "2026-12/189134451954.pgn",
+   "url": "https://www.chess.com/game/live/189134451954",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796820390
+  },
+  "189135306040": {
+   "fichier": "2026-12/189135306040.pgn",
+   "url": "https://www.chess.com/game/live/189135306040",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796820991
+  },
+  "189136280078": {
+   "fichier": "2026-12/189136280078.pgn",
+   "url": "https://www.chess.com/game/live/189136280078",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796821394
+  },
+  "189136571552": {
+   "fichier": "2026-12/189136571552.pgn",
+   "url": "https://www.chess.com/game/live/189136571552",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796821622
+  },
+  "189136883782": {
+   "fichier": "2026-12/189136883782.pgn",
+   "url": "https://www.chess.com/game/live/189136883782",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796821762
+  },
+  "189137099028": {
+   "fichier": "2026-12/189137099028.pgn",
+   "url": "https://www.chess.com/game/live/189137099028",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796822386
+  },
+  "189138564590": {
+   "fichier": "2026-12/189138564590.pgn",
+   "url": "https://www.chess.com/game/live/189138564590",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796823056
+  },
+  "189138928816": {
+   "fichier": "2026-12/189138928816.pgn",
+   "url": "https://www.chess.com/game/live/189138928816",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796823683
+  },
+  "189215447540": {
+   "fichier": "2026-12/189215447540.pgn",
+   "url": "https://www.chess.com/game/live/189215447540",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796895812
+  },
+  "189215558252": {
+   "fichier": "2026-12/189215558252.pgn",
+   "url": "https://www.chess.com/game/live/189215558252",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796895955
+  },
+  "189215716238": {
+   "fichier": "2026-12/189215716238.pgn",
+   "url": "https://www.chess.com/game/live/189215716238",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796896093
+  },
+  "189225394770": {
+   "fichier": "2026-12/189225394770.pgn",
+   "url": "https://www.chess.com/game/live/189225394770",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796905176
+  },
+  "189226212422": {
+   "fichier": "2026-12/189226212422.pgn",
+   "url": "https://www.chess.com/game/live/189226212422",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796905744
+  },
+  "189227045084": {
+   "fichier": "2026-12/189227045084.pgn",
+   "url": "https://www.chess.com/game/live/189227045084",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796906345
+  },
+  "189227657730": {
+   "fichier": "2026-12/189227657730.pgn",
+   "url": "https://www.chess.com/game/live/189227657730",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796906642
+  },
+  "189228242454": {
+   "fichier": "2026-12/189228242454.pgn",
+   "url": "https://www.chess.com/game/live/189228242454",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796907366
+  },
+  "189237612386": {
+   "fichier": "2026-12/189237612386.pgn",
+   "url": "https://www.chess.com/game/live/189237612386",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796914081
+  },
+  "189238396734": {
+   "fichier": "2026-12/189238396734.pgn",
+   "url": "https://www.chess.com/game/live/189238396734",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796914579
+  },
+  "189239129846": {
+   "fichier": "2026-12/189239129846.pgn",
+   "url": "https://www.chess.com/game/live/189239129846",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796915060
+  },
+  "189241549594": {
+   "fichier": "2026-12/189241549594.pgn",
+   "url": "https://www.chess.com/game/live/189241549594",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796917214
+  },
+  "189257255680": {
+   "fichier": "2026-12/189257255680.pgn",
+   "url": "https://www.chess.com/game/live/189257255680",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796926647
+  },
+  "189260356586": {
+   "fichier": "2026-12/189260356586.pgn",
+   "url": "https://www.chess.com/game/live/189260356586",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796928791
+  },
+  "189272039160": {
+   "fichier": "2026-12/189272039160.pgn",
+   "url": "https://www.chess.com/game/live/189272039160",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796937743
+  },
+  "189302888764": {
+   "fichier": "2026-12/189302888764.pgn",
+   "url": "https://www.chess.com/game/live/189302888764",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796974160
+  },
+  "189302958512": {
+   "fichier": "2026-12/189302958512.pgn",
+   "url": "https://www.chess.com/game/live/189302958512",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796974643
+  },
+  "189305617368": {
+   "fichier": "2026-12/189305617368.pgn",
+   "url": "https://www.chess.com/game/live/189305617368",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796977544
+  },
+  "189306389116": {
+   "fichier": "2026-12/189306389116.pgn",
+   "url": "https://www.chess.com/game/live/189306389116",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796977948
+  },
+  "189310179078": {
+   "fichier": "2026-12/189310179078.pgn",
+   "url": "https://www.chess.com/game/live/189310179078",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1796981913
+  },
+  "189310619630": {
+   "fichier": "2026-12/189310619630.pgn",
+   "url": "https://www.chess.com/game/live/189310619630",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796982125
+  },
+  "189310743078": {
+   "fichier": "2026-12/189310743078.pgn",
+   "url": "https://www.chess.com/game/live/189310743078",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796982253
+  },
+  "189310906602": {
+   "fichier": "2026-12/189310906602.pgn",
+   "url": "https://www.chess.com/game/live/189310906602",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796982359
+  },
+  "189310998338": {
+   "fichier": "2026-12/189310998338.pgn",
+   "url": "https://www.chess.com/game/live/189310998338",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796982487
+  },
+  "189315692144": {
+   "fichier": "2026-12/189315692144.pgn",
+   "url": "https://www.chess.com/game/live/189315692144",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796986714
+  },
+  "189315923504": {
+   "fichier": "2026-12/189315923504.pgn",
+   "url": "https://www.chess.com/game/live/189315923504",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796986889
+  },
+  "189316112860": {
+   "fichier": "2026-12/189316112860.pgn",
+   "url": "https://www.chess.com/game/live/189316112860",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796987079
+  },
+  "189316264826": {
+   "fichier": "2026-12/189316264826.pgn",
+   "url": "https://www.chess.com/game/live/189316264826",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796987147
+  },
+  "189316750008": {
+   "fichier": "2026-12/189316750008.pgn",
+   "url": "https://www.chess.com/game/live/189316750008",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796987604
+  },
+  "189317050732": {
+   "fichier": "2026-12/189317050732.pgn",
+   "url": "https://www.chess.com/game/live/189317050732",
+   "cadence": "bullet",
+   "classee": true,
+   "fin": 1796987873
+  },
+  "189322653050": {
+   "fichier": "2026-12/189322653050.pgn",
+   "url": "https://www.chess.com/game/live/189322653050",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796992423
+  },
+  "189323106126": {
+   "fichier": "2026-12/189323106126.pgn",
+   "url": "https://www.chess.com/game/live/189323106126",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796992611
+  },
+  "189323285232": {
+   "fichier": "2026-12/189323285232.pgn",
+   "url": "https://www.chess.com/game/live/189323285232",
+   "cadence": "rapid",
+   "classee": true,
+   "fin": 1796993078
+  },
+  "189357839116": {
+   "fichier": "2026-12/189357839116.pgn",
+   "url": "https://www.chess.com/game/live/189357839116",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1797015415
+  },
+  "189358850130": {
+   "fichier": "2026-12/189358850130.pgn",
+   "url": "https://www.chess.com/game/live/189358850130",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1797016108
+  }
+ }
+}

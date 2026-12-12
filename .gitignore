@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+.venv/
+# Le binaire Stockfish n'est jamais versionné : la CI le télécharge à chaque exécution
+stockfish*/
+stockfish*.exe
+stockfish*.tar.gz
+stockfish*.zip
+# Fichiers par partie regénérés à chaque déploiement à partir de data/analysis/
+site/data/games/

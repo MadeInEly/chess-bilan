@@ -1,0 +1,15 @@
+{
+  "pseudo": "madeinelytiktok",
+  "profondeur": 18,
+  "max_parties_par_execution": 50,
+  "duree_max_minutes": 300,
+  "hash_mo_par_moteur": 128,
+  "longueur_variante": 5,
+  "seuils_perte": {
+    "excellent": 2,
+    "imprecision": 10,
+    "erreur": 20,
+    "gaffe": 30
+  },
+  "nombre_pires_moments": 60
+}

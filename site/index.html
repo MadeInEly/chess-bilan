@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Bilan de mes parties Chess.com analysées avec Stockfish.">
+  <title>Bilan d'échecs</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'><path fill='%23eed9b6' d='M0 0h8v8H0z'/><path fill='%23395f4a' d='M0 0h4v4H0zM4 4h4v4H4z'/></svg>">
+  <script>
+    // Appliqué avant le premier affichage pour éviter un flash de la mauvaise couleur.
+    try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}
+  </script>
+  <link rel="stylesheet" href="vendor/chessground/chessground.base.css">
+  <link rel="stylesheet" href="vendor/chessground/chessground.brown.css">
+  <link rel="stylesheet" href="vendor/chessground/chessground.cburnett.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <div class="cadre entete-contenu">
+      <a class="marque" href="#/">Bilan d'échecs <span id="pseudo"></span></a>
+      <button type="button" id="theme" class="bouton discret"></button>
+      <nav id="menu" aria-label="Pages">
+        <a href="#/">Tableau de bord</a>
+        <a href="#/ouvertures">Ouvertures</a>
+        <a href="#/phases">Phases de jeu</a>
+        <a href="#/parties">Parties</a>
+        <a href="#/exercices">Pires moments</a>
+      </nav>
+    </div>
+  </header>
+  <main class="cadre" id="page" tabindex="-1"><p>Chargement…</p></main>
+  <footer class="cadre pied">
+    <p id="fraicheur"></p>
+    <p>
+      Analyses faites avec <a href="https://github.com/official-stockfish/Stockfish">Stockfish</a>, moteur libre sous
+      licence <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</a>. Échiquier :
+      <a href="https://github.com/lichess-org/chessground">chessground</a> (GPL-3.0). Parties : API publique de
+      Chess.com, sans affiliation.
+    </p>
+  </footer>
+  <noscript><p class="cadre">Ce site a besoin de JavaScript pour afficher les analyses.</p></noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
