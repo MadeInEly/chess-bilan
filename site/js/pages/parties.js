@@ -1,4 +1,5 @@
 // Liste filtrable et triable de toutes les parties.
+import { boutonAnalyser } from "../analyse.js";
 import { actualiser } from "../nouvelles.js";
 import { CADENCES, RESULTATS, avancement, date, h, nombre, pluriel, pourcent } from "../outils.js";
 
@@ -64,17 +65,21 @@ export function listeParties(donnees, page) {
       etat.textContent = n
         ? `${pluriel(n, "nouvelle")} ${n > 1 ? "parties ajoutées" : "partie ajoutée"}.`
         : "Aucune nouvelle partie.";
-      avis.replaceChildren(avancement(donnees));
-      remplir();
+      redessiner();
+      analyse.rafraichir();
     } catch (erreur) {
       etat.textContent = erreur instanceof TypeError ? "Chess.com est injoignable. Vérifie ta connexion." : `${erreur.message}.`;
     } finally {
       bouton.disabled = false;
     }
   } }, "Actualiser");
-  avis.append(avancement(donnees));
+  const redessiner = () => {
+    avis.replaceChildren(avancement(donnees));
+    remplir();
+  };
+  const analyse = boutonAnalyser(donnees, redessiner);
 
-  page.replaceChildren(h("h1", {}, "Parties"), h("div.actualiser", {}, bouton, etat), avis,
+  page.replaceChildren(h("h1", {}, "Parties"), h("div.actualiser", {}, bouton, analyse.bouton, analyse.oubli, etat, analyse.etat), avis,
     h("div.filtres", {},
       menu("cadence", "Cadence", Object.entries(CADENCES).map(([c, nom]) => [c === "toutes" ? "" : c, nom])),
       menu("couleur", "Couleur", [["", "Toutes"], ["blancs", "Blancs"], ["noirs", "Noirs"]]),
@@ -86,5 +91,5 @@ export function listeParties(donnees, page) {
       h("th", {}, "Résultat"), h("th", {}, "Adversaire"), h("th.secondaire", {}, "Cadence"), h("th.secondaire", {}, "Date"),
       h("th.num.secondaire", {}, "Gaffes"), h("th.num", {}, "Précision"))), corps)),
     plus);
-  remplir();
+  redessiner();
 }

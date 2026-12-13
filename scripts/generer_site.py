@@ -237,6 +237,7 @@ def main():
     }
     resume = {
         "pseudo": config["pseudo"],
+        "depot": config["depot"],  # pour le bouton « Analyser »
         "genere_le": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "moteurs": sorted(moteurs),
         "profondeurs": sorted(profondeurs),

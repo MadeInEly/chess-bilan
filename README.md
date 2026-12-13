@@ -31,9 +31,20 @@ Les variantes (Chess960, etc.) sont ignorées : elles fausseraient les statistiq
 ## Bouton « Actualiser »
 
 Dans l'onglet **Parties**, il interroge Chess.com depuis le navigateur et ajoute les parties qui manquent, sans toucher aux
-autres. Elles apparaissent « en attente » et restent dans ce navigateur jusqu'à ce que le workflow les analyse : un site
-statique ne peut pas lancer Stockfish sur GitHub lui-même, il faudrait y exposer un jeton d'accès. D'ici là, elles ne
+autres. Elles apparaissent « en attente » et restent dans ce navigateur jusqu'à leur analyse. D'ici là, elles ne
 comptent pas dans le tableau de bord.
+
+## Bouton « Analyser »
+
+À côté d'« Actualiser », il lance le workflow sans attendre l'exécution quotidienne, suit son avancement, puis recharge les
+données. Il est réservé au propriétaire du dépôt : GitHub demande une clé d'accès, à saisir une fois par navigateur.
+
+- Le site guide la création d'une clé « fine-grained » limitée à ce dépôt, avec la seule permission **Actions : Read and
+  write**. Une telle clé peut lancer, annuler ou supprimer des exécutions, mais pas modifier le code.
+- Elle est gardée dans le navigateur (localStorage) et envoyée uniquement à `api.github.com`. Elle n'est ni dans le site ni
+  dans le dépôt. Ne la saisis pas sur un ordinateur partagé.
+- « Oublier la clé GitHub » l'efface du navigateur. Pour la révoquer vraiment, supprime-la dans les
+  [réglages GitHub](https://github.com/settings/personal-access-tokens).
 
 ## Relancer une analyse
 

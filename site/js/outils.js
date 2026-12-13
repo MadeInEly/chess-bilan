@@ -99,5 +99,5 @@ export function avancement(donnees) {
   const total = donnees.parties.length;
   if (faites === total) return "";
   return h("p.avis", {}, `${nombre(faites)} parties analysées sur ${nombre(total)}. `,
-    "Les autres attendent la prochaine analyse automatique.");
+    "Les autres attendent la prochaine analyse.");
 }

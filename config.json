@@ -1,5 +1,6 @@
 {
   "pseudo": "madeinelytiktok",
+  "depot": "MadeInEly/chess-bilan",
   "profondeur": 18,
   "max_parties_par_execution": 50,
   "duree_max_minutes": 300,

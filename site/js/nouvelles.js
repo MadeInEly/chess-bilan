@@ -60,8 +60,20 @@ function ajouter(donnees, parties) {
   return nouvelles.length;
 }
 
-/** Au chargement : remet les parties déjà récupérées dans ce navigateur. */
-export function restaurer(donnees) {
+/**
+ * Charge les données du site dans `donnees`, puis y remet les parties en attente.
+ * `version` contourne les caches après une analyse.
+ */
+export async function charger(donnees, version) {
+  const reponse = await fetch(`data/summary.json${version ? `?v=${version}` : ""}`, { cache: "no-cache" });
+  if (!reponse.ok) throw new Error(`HTTP ${reponse.status}`);
+  Object.assign(donnees, await reponse.json());
+  donnees.publiees = new Set(donnees.parties.map((p) => p.id)); // parties présentes dans le site
+  restaurer(donnees);
+}
+
+/** Remet les parties déjà récupérées dans ce navigateur. */
+function restaurer(donnees) {
   try {
     ajouter(donnees, JSON.parse(localStorage.getItem(STOCKAGE)) ?? []);
     memoriser(donnees); // oublie celles que le site contient désormais

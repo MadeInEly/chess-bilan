@@ -193,3 +193,10 @@ th.num, .num { text-align: right; font-variant-numeric: tabular-nums; white-spac
 }
 
 .actualiser { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: 12px 0 16px; }
+
+dialog { max-width: 520px; width: calc(100% - 32px); padding: 20px; color: var(--encre); background: var(--surface); border: 1px solid var(--axe); border-radius: 8px; }
+dialog::backdrop { background: rgb(0 0 0 / .5); }
+dialog ol { padding-left: 1.3em; }
+dialog li { margin-bottom: 6px; }
+dialog input { width: 100%; margin-bottom: 12px; }
+dialog .actualiser { margin: 0; }
