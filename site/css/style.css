@@ -200,3 +200,10 @@ dialog ol { padding-left: 1.3em; }
 dialog li { margin-bottom: 6px; }
 dialog input { width: 100%; margin-bottom: 12px; }
 dialog .actualiser { margin: 0; }
+
+/* Essai de coups */
+.bouton.principal { background: var(--accent); border-color: var(--accent); color: var(--accent-encre); }
+.variante { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 12px; }
+.variante .bouton { min-height: 34px; padding: 3px 9px; }
+.variante .bouton[aria-current] { background: color-mix(in srgb, var(--accent) 24%, transparent); font-weight: 600; }
+.explication .actualiser { margin: 0; }

@@ -1,5 +1,7 @@
 // Visualiseur : échiquier, navigation coup par coup, courbe d'évaluation et explications.
+// On peut aussi déplacer les pièces pour essayer d'autres coups (voir essai.js).
 import { Chessground } from "../../vendor/chessground/chessground.min.js";
+import { Essai, choisirPromotion, coupsLegaux } from "../essai.js";
 import { courbeEvaluation } from "../graphiques.js";
 import { CADENCES, CLASSES, FAUTES, RESULTATS, date, evaluation, francais, h, pendule, pourcent, suite, symbole } from "../outils.js";
 
@@ -16,6 +18,7 @@ export async function visualiseur(donnees, page, [id, coup], signal) {
   let index = Math.max(0, Math.min(dernier, Number(coup) || 0));
   let avant = false; // vrai : on montre la position d'avant la faute
   let orientation = camp ? "white" : "black";
+  let essai = null; // variante jouée à la main, ou null quand on suit la partie
 
   const echiquier = h("div.echiquier"), remplissage = h("i");
   const barre = h("div.barre-eval", { "aria-hidden": "true" }, remplissage);
@@ -26,8 +29,8 @@ export async function visualiseur(donnees, page, [id, coup], signal) {
     h("button", { type: "button", onclick: () => aller(i + 1) }, francais(p.san), symbole(p.classe)));
   const liste = h("div.coups", {}, boutons.flatMap((b, i) => (i % 2 ? [b] : [h("span", {}, `${i / 2 + 1}.`), b])));
   const fleche = (texte, nom, action) => h("button.bouton.fleche", { type: "button", title: nom, "aria-label": nom, onclick: action }, texte);
-  const debut = fleche("«", "Début", () => aller(0)), precedent = fleche("‹", "Coup précédent", () => aller(index - 1));
-  const suivant = fleche("›", "Coup suivant", () => aller(index + 1)), fin = fleche("»", "Fin", () => aller(dernier));
+  const debut = fleche("«", "Début", () => naviguer("debut")), precedent = fleche("‹", "Coup précédent", () => naviguer("precedent"));
+  const suivant = fleche("›", "Coup suivant", () => naviguer("suivant")), fin = fleche("»", "Fin", () => naviguer("fin"));
   const mesFautes = positions.flatMap((p, i) => (i % 2 === camp && FAUTES.includes(p.classe) ? [i] : []));
 
   page.replaceChildren(
@@ -45,7 +48,8 @@ export async function visualiseur(donnees, page, [id, coup], signal) {
         dernier > 0 && h("div.bloc", {}, liste),
         h("div.bloc", {}, tableauComptes()))));
 
-  const plateau = Chessground(echiquier, { viewOnly: true, orientation, coordinates: true, animation: { duration: 180 } });
+  const plateau = Chessground(echiquier, { orientation, coordinates: true, animation: { duration: 180 },
+    premovable: { enabled: false }, movable: { free: false, events: { after: deplacer } } });
 
   function tableauComptes() {
     const compter = (parite) => (classe) => positions.filter((p, i) => i && i % 2 === parite && p.classe === classe).length;
@@ -70,7 +74,7 @@ export async function visualiseur(donnees, page, [id, coup], signal) {
     const p = positions[index];
     if (!index) {
       return [h("p.titre-coup", {}, "Position de départ"),
-        h("p.note", {}, "Utilise les flèches du clavier, les boutons ou la courbe pour parcourir la partie.")];
+        h("p.note", {}, "Utilise les flèches du clavier, les boutons ou la courbe pour parcourir la partie. Déplace une pièce pour essayer un coup.")];
     }
     const prec = positions[index - 1];
     const lignes = [h("p.titre-coup", {}, symbole(p.classe),
@@ -80,12 +84,13 @@ export async function visualiseur(donnees, page, [id, coup], signal) {
       lignes.push(
         h("p", {}, "Stockfish préférait ", h("b", {}, francais(prec.meilleur)), ` (${evaluation(prec.eval)}). `,
           `Ce coup coûte ${Math.round(p.perte)} points de chances de gain.`),
-        h("p", {}, "Ligne principale : ", suite(prec.variante, index)),
-        h("button.bouton", { type: "button", "aria-pressed": String(avant), onclick: () => { avant = !avant; afficher(); } },
-          avant ? "Revenir après le coup" : "Voir la position avant le coup"));
+        h("p", {}, "Ligne principale : ", suite(prec.variante, index)));
     } else if (p.classe !== "meilleur" && prec.meilleur) {
       lignes.push(h("p.note", {}, `Meilleur coup selon Stockfish : ${francais(prec.meilleur)}.`));
     }
+    if (avant) lignes.push(h("p", {}, "Position avant ce coup : déplace une pièce pour en essayer un autre."));
+    lignes.push(h("button.bouton", { type: "button", onclick: () => { avant = !avant; afficher(); } },
+      avant ? "Revenir après le coup" : "Essayer un autre coup"));
     return lignes;
   }
 
@@ -106,28 +111,64 @@ export async function visualiseur(donnees, page, [id, coup], signal) {
   }
 
   function afficher() {
-    const montree = positions[avant ? index - 1 : index];
-    plateau.set({ fen: montree.fen, turnColor: trait(montree.fen), lastMove: cases(montree.uci), orientation,
-      check: /[+#]$/.test(montree.san ?? ""), drawable: { enabled: false, visible: true, autoShapes: formes() } });
-    remplissage.style.height = `${montree.gain}%`;
+    const montree = essai ? essai.position : positions[avant ? index - 1 : index];
+    const couleur = trait(montree.fen);
+    plateau.set({ fen: montree.fen, turnColor: couleur, lastMove: cases(montree.uci), orientation,
+      check: /[+#]$/.test(montree.san ?? ""), movable: { color: couleur, dests: coupsLegaux(montree.fen) },
+      drawable: { enabled: false, visible: true, autoShapes: essai ? essai.formes() : formes() } });
+    remplissage.style.height = `${essai ? essai.gain : montree.gain}%`;
     barre.classList.toggle("retournee", orientation === "black");
     haut.replaceChildren(...joueur(orientation === "black"));
     bas.replaceChildren(...joueur(orientation === "white"));
-    explication.replaceChildren(...expliquer());
+    explication.replaceChildren(...(essai ? essai.panneau() : expliquer()));
     courbe.placer(index);
-    debut.disabled = precedent.disabled = index === 0;
-    suivant.disabled = fin.disabled = index === dernier;
+    debut.disabled = precedent.disabled = !essai && index === 0;
+    suivant.disabled = fin.disabled = essai ? essai.i === essai.noeuds.length - 1 : index === dernier;
     boutons.forEach((b, i) => (i + 1 === index ? b.setAttribute("aria-current", "true") : b.removeAttribute("aria-current")));
     // Défile dans la liste seulement, sans déplacer la page.
     const actif = boutons[index - 1];
     liste.scrollTop = actif ? actif.offsetTop - liste.clientHeight / 2 : 0;
   }
 
+  /** Va à un coup de la partie, en quittant l'essai en cours s'il y en a un. */
   function aller(i) {
+    fermerEssai();
     index = Math.max(0, Math.min(dernier, i));
     avant = false;
     history.replaceState(null, "", `#/partie/${id}/${index}`); // lien direct vers ce coup
     afficher();
+  }
+
+  /** Les boutons et le clavier parcourent la partie, ou l'essai quand il y en a un. */
+  function naviguer(ou) {
+    const [ici, bout] = essai ? [essai.i, essai.noeuds.length - 1] : [index, dernier];
+    const cible = { debut: 0, precedent: ici - 1, suivant: ici + 1, fin: bout }[ou];
+    if (essai) essai.aller(cible);
+    else aller(cible);
+  }
+
+  function fermerEssai() {
+    essai?.fermer();
+    essai = null;
+  }
+
+  /** Une pièce a été déplacée sur l'échiquier. */
+  async function deplacer(orig, dest) {
+    const promotion = await choisirPromotion((essai ? essai.position : positions[avant ? index - 1 : index]).fen, orig, dest);
+    if (promotion === null) return afficher(); // choix annulé : la pièce revient à sa place
+    const uci = orig + dest + promotion;
+    if (!essai) {
+      const depart = avant ? index - 1 : index;
+      // C'est le coup de la partie : on avance simplement.
+      if (positions[depart + 1]?.uci === uci) return aller(depart + 1);
+      // On retrouvera cette position exacte en quittant l'essai.
+      essai = new Essai({
+        racine: positions[depart], demiCoup: depart, profondeur: partie.profondeur, seuils: donnees.seuils,
+        afficher: () => { if (!signal.aborted) afficher(); },
+        quitter: () => { fermerEssai(); afficher(); },
+      });
+    }
+    essai.jouer(uci);
   }
 
   function retourner() {
@@ -137,11 +178,13 @@ export async function visualiseur(donnees, page, [id, coup], signal) {
 
   document.addEventListener("keydown", (e) => {
     if (e.altKey || e.ctrlKey || e.metaKey) return;
-    const cible = { ArrowLeft: index - 1, ArrowRight: index + 1, Home: 0, End: dernier }[e.key];
-    if (cible === undefined) return;
+    if (document.querySelector("dialog[open]")) return;
+    const ou = { ArrowLeft: "precedent", ArrowRight: "suivant", Home: "debut", End: "fin" }[e.key];
+    if (!ou) return;
     e.preventDefault();
-    aller(cible);
+    naviguer(ou);
   }, { signal });
+  signal.addEventListener("abort", fermerEssai);
 
   afficher();
 }

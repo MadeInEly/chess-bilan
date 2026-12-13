@@ -8,3 +8,5 @@ stockfish*.tar.gz
 stockfish*.zip
 # Fichiers par partie regénérés à chaque déploiement à partir de data/analysis/
 site/data/games/
+# Moteur WebAssembly, compilé par la CI (moteur/compiler.sh)
+site/moteur/

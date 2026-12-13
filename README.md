@@ -19,6 +19,7 @@ Chaque jour à 3 h 17 UTC, le workflow [`analyse.yml`](.github/workflows/analyse
 config.json                réglages
 scripts/                   récupération, analyse, calculs, génération
 tests/                     tests des calculs
+moteur/                    compilation de Stockfish pour le navigateur
 data/games/                PGN bruts, et index.json (cadence, date de fin…)
 data/analysis/<id>.json    cache : évaluations brutes de Stockfish, une partie par fichier
 site/                      site statique (HTML, CSS, JavaScript sans framework)
@@ -45,6 +46,23 @@ données. Il est réservé au propriétaire du dépôt : GitHub demande une clé
   dans le dépôt. Ne la saisis pas sur un ordinateur partagé.
 - « Oublier la clé GitHub » l'efface du navigateur. Pour la révoquer vraiment, supprime-la dans les
   [réglages GitHub](https://github.com/settings/personal-access-tokens).
+
+## Essayer un autre coup
+
+Dans le visualiseur, déplace une pièce pour quitter la partie et jouer ta propre suite, pour les deux camps. Stockfish juge
+chaque coup avec la même profondeur et les mêmes seuils que le reste du site. « Revenir à la partie » ramène à la position de
+départ ; la partie enregistrée n'est jamais modifiée.
+
+Ici, Stockfish tourne dans le navigateur, sans serveur :
+
+- `moteur/compiler.sh` compile les sources officielles, non modifiées, avec leur cible `wasm32` (Emscripten).
+  `moteur/adaptateur.cpp` est lié à côté pour transmettre les commandes de la page. La CI vérifie que le moteur répond avant
+  de publier, et garde le résultat en cache.
+- Le réseau de neurones pèse environ 79 Mo. Il n'est téléchargé qu'après accord, une seule fois par navigateur.
+- `site/sw.js` ajoute les en-têtes d'isolation dont les threads ont besoin, ce que GitHub Pages ne permet pas de régler. La
+  page se recharge donc une fois à la première visite.
+
+Les évaluations peuvent différer un peu de celles de la partie : deux recherches de Stockfish ne sont jamais identiques.
 
 ## Relancer une analyse
 
@@ -108,8 +126,10 @@ comme activité ; si la planification s'arrête quand même, réactive-la depuis
 Ce projet est distribué sous licence [GPL-3.0](LICENSE). Il s'appuie sur :
 
 - [Stockfish](https://github.com/official-stockfish/Stockfish) (GPL-3.0), par les développeurs de Stockfish. Le binaire
-  n'est pas dans ce dépôt : il est téléchargé depuis les releases officielles à chaque analyse ;
+  n'est pas dans ce dépôt : il est téléchargé depuis les releases officielles à chaque analyse. La version pour navigateur est
+  compilée par la CI depuis les sources officielles ; tout ce qu'il faut pour la reconstruire est dans `moteur/` ;
 - [chessground](https://github.com/lichess-org/chessground) 10.5.0 (GPL-3.0), par Lichess, copié dans `site/vendor/chessground/` ;
+- [chess.js](https://github.com/jhlywa/chess.js) 1.4.0 (BSD-2-Clause), par Jeff Hlywa, copié dans `site/vendor/chess.js/` ;
 - [python-chess](https://github.com/niklasf/python-chess) (GPL-3.0), par Niklas Fiekas.
 
 Projet personnel, sans lien avec Chess.com ni Lichess.

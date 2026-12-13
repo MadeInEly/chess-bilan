@@ -17,7 +17,7 @@ on:
         default: false
   push: # un changement du site ou des scripts est publié sans lancer d'analyse
     branches: [main]
-    paths: ["site/**", "scripts/**", "config.json", ".github/workflows/analyse.yml"]
+    paths: ["site/**", "scripts/**", "moteur/**", "config.json", ".github/workflows/analyse.yml"]
 
 # Une seule exécution à la fois : deux analyses simultanées se marcheraient dessus.
 concurrency:
@@ -47,6 +47,25 @@ jobs:
 
       - name: Tests
         run: python -m unittest discover tests
+
+      # Moteur pour essayer des coups dans le navigateur. Il n'est recompilé que si Stockfish
+      # sort une nouvelle version ou si le dossier moteur/ change. En cas d'échec, le site est
+      # publié avec le moteur précédent.
+      - name: Version de Stockfish
+        id: stockfish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: echo "version=$(gh api repos/official-stockfish/Stockfish/releases/latest --jq .tag_name)" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/cache@v6
+        with:
+          path: site/moteur
+          key: moteur-${{ steps.stockfish.outputs.version }}-${{ hashFiles('moteur/*') }}
+          restore-keys: moteur-
+
+      - name: Compiler Stockfish pour le navigateur
+        continue-on-error: true
+        run: bash moteur/compiler.sh "${{ steps.stockfish.outputs.version }}"
 
       - name: Récupérer les nouvelles parties
         if: github.event_name != 'push'

@@ -1,4 +1,5 @@
 // Point d'entrée : charge les données, choisit la page selon l'adresse (#/...), gère le thème.
+import { isoler } from "./moteur.js";
 import { charger } from "./nouvelles.js";
 import { h } from "./outils.js";
 import { ouvertures, phasesDeJeu, tableauDeBord } from "./pages/bilan.js";
@@ -55,6 +56,7 @@ function installerTheme() {
 
 async function demarrer() {
   installerTheme();
+  isoler();
   try {
     await charger(donnees);
   } catch (erreur) {
