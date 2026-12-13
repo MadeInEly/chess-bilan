@@ -28,6 +28,13 @@ site/data/games/           détail par partie, regénéré à chaque déploiemen
 
 Les variantes (Chess960, etc.) sont ignorées : elles fausseraient les statistiques d'ouverture.
 
+## Bouton « Actualiser »
+
+Dans l'onglet **Parties**, il interroge Chess.com depuis le navigateur et ajoute les parties qui manquent, sans toucher aux
+autres. Elles apparaissent « en attente » et restent dans ce navigateur jusqu'à ce que le workflow les analyse : un site
+statique ne peut pas lancer Stockfish sur GitHub lui-même, il faudrait y exposer un jeton d'accès. D'ici là, elles ne
+comptent pas dans le tableau de bord.
+
 ## Relancer une analyse
 
 Onglet **Actions** → **Analyse et déploiement** → **Run workflow**. Trois réglages :

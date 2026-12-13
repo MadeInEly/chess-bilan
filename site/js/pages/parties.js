@@ -1,4 +1,5 @@
 // Liste filtrable et triable de toutes les parties.
+import { actualiser } from "../nouvelles.js";
 import { CADENCES, RESULTATS, avancement, date, h, nombre, pluriel, pourcent } from "../outils.js";
 
 const PAS = 50;
@@ -31,7 +32,7 @@ function ligne(p) {
   const adversaire = `${p.adversaire}${p.elo_adversaire ? ` (${p.elo_adversaire})` : ""}`;
   return h("tr", {},
     h("td", {}, h(`span.resultat.r-${p.resultat}`, {}, RESULTATS[p.resultat]), h("div.note", {}, p.motif)),
-    h("td", {}, p.analysee ? h("a", { href: `#/partie/${p.id}` }, adversaire) : adversaire,
+    h("td", {}, h("a", { href: p.analysee ? `#/partie/${p.id}` : p.url }, adversaire),
       h("div.note", {}, `${p.couleur === "blancs" ? "Blancs" : "Noirs"} · ${p.ouverture}`)),
     h("td.secondaire", {}, CADENCES[p.cadence]),
     h("td.secondaire", {}, date(p.fin)),
@@ -54,7 +55,26 @@ export function listeParties(donnees, page) {
     choix.map(([valeur, texte]) => h("option", { value: valeur, selected: filtres[cle] === valeur }, texte))));
   const jour = (cle, nom) => h("label", {}, nom, h("input", { type: "date", value: filtres[cle], onchange: changer(cle) }));
 
-  page.replaceChildren(h("h1", {}, "Parties"), avancement(donnees),
+  const etat = h("span.note", { role: "status" }), avis = h("div");
+  const bouton = h("button.bouton", { type: "button", onclick: async () => {
+    bouton.disabled = true;
+    etat.textContent = "Recherche de nouvelles parties sur Chess.com…";
+    try {
+      const n = await actualiser(donnees);
+      etat.textContent = n
+        ? `${pluriel(n, "nouvelle")} ${n > 1 ? "parties ajoutées" : "partie ajoutée"}.`
+        : "Aucune nouvelle partie.";
+      avis.replaceChildren(avancement(donnees));
+      remplir();
+    } catch (erreur) {
+      etat.textContent = erreur instanceof TypeError ? "Chess.com est injoignable. Vérifie ta connexion." : `${erreur.message}.`;
+    } finally {
+      bouton.disabled = false;
+    }
+  } }, "Actualiser");
+  avis.append(avancement(donnees));
+
+  page.replaceChildren(h("h1", {}, "Parties"), h("div.actualiser", {}, bouton, etat), avis,
     h("div.filtres", {},
       menu("cadence", "Cadence", Object.entries(CADENCES).map(([c, nom]) => [c === "toutes" ? "" : c, nom])),
       menu("couleur", "Couleur", [["", "Toutes"], ["blancs", "Blancs"], ["noirs", "Noirs"]]),

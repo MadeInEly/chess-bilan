@@ -1,4 +1,5 @@
 // Point d'entrée : charge les données, choisit la page selon l'adresse (#/...), gère le thème.
+import { restaurer } from "./nouvelles.js";
 import { h } from "./outils.js";
 import { ouvertures, phasesDeJeu, tableauDeBord } from "./pages/bilan.js";
 import { exercices } from "./pages/exercices.js";
@@ -57,6 +58,8 @@ async function demarrer() {
     const reponse = await fetch("data/summary.json", { cache: "no-cache" });
     if (!reponse.ok) throw new Error(`HTTP ${reponse.status}`);
     donnees = await reponse.json();
+    donnees.publiees = new Set(donnees.parties.map((p) => p.id)); // parties présentes dans le site
+    restaurer(donnees);
   } catch (erreur) {
     page.replaceChildren(h("h1", {}, "Données indisponibles"), h("p", {}, `Le fichier des analyses n'a pas pu être chargé (${erreur.message}). Recharge la page dans un instant.`));
     return;

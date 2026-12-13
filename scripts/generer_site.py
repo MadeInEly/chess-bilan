@@ -14,7 +14,7 @@ import chess.pgn
 from classement import classer, perte, phases, precision_coup, precision_partie, proba_gain
 from commun import (DOSSIER_ANALYSES, DOSSIER_PARTIES, DOSSIER_SITE_DATA, INDEX_PARTIES, ecrire_json,
                     lire_config, lire_json)
-from ouvertures import famille
+from ouvertures import FAMILLES, famille
 
 CATEGORIES = ("meilleur", "excellent", "bon", "imprecision", "erreur", "gaffe")
 FAUTES = ("imprecision", "erreur", "gaffe")
@@ -241,6 +241,8 @@ def main():
         "moteurs": sorted(moteurs),
         "profondeurs": sorted(profondeurs),
         "seuils": seuils,
+        # Pour nommer les ouvertures des parties récupérées par le bouton « Actualiser ».
+        "familles": FAMILLES,
         "bilan": {c: agreger(liste) for c, liste in par_cadence.items()},
         "ouvertures": {c: agreger_ouvertures(liste) for c, liste in par_cadence.items()},
         "elo": elo,

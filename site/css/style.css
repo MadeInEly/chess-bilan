@@ -191,3 +191,5 @@ th.num, .num { text-align: right; font-variant-numeric: tabular-nums; white-spac
   nav { flex-wrap: wrap; gap: 0 18px; overflow: visible; }
   nav a { padding-block: 6px 5px; }
 }
+
+.actualiser { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: 12px 0 16px; }
