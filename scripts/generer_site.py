@@ -1,7 +1,8 @@
 """Transforme le cache d'analyses en données pour le site.
 
 - site/data/summary.json : tous les agrégats, la liste des parties et les pires moments ;
-- site/data/games/<id>.json : le détail coup par coup, pour le visualiseur.
+- site/data/games/<id>.json : le détail coup par coup, pour le visualiseur ;
+- site/data/repertoire.json : ce que je joue dans les positions des leçons d'ouverture.
 """
 
 import sys
@@ -12,9 +13,10 @@ import chess
 import chess.pgn
 
 from classement import classer, perte, phases, precision_coup, precision_partie, proba_gain
-from commun import (DOSSIER_ANALYSES, DOSSIER_PARTIES, DOSSIER_SITE_DATA, INDEX_PARTIES, ecrire_json,
-                    lire_config, lire_json)
+from commun import (DOSSIER_ANALYSES, DOSSIER_PARTIES, DOSSIER_SITE_DATA, INDEX_PARTIES, LECONS,
+                    ecrire_json, lire_config, lire_json)
 from ouvertures import FAMILLES, famille
+from repertoire import Repertoire
 
 CATEGORIES = ("meilleur", "excellent", "bon", "imprecision", "erreur", "gaffe")
 FAUTES = ("imprecision", "erreur", "gaffe")
@@ -184,6 +186,7 @@ def main():
     seuils, pseudo = config["seuils_perte"], config["pseudo"].lower()
     index = lire_json(INDEX_PARTIES, {"parties": {}})["parties"]
     parties, exercices, moteurs, profondeurs = [], [], set(), set()
+    repertoire = Repertoire(lire_json(LECONS))
 
     # On repart d'un dossier propre : il est entièrement regénéré à chaque fois.
     for ancien in (DOSSIER_SITE_DATA / "games").glob("*.json"):
@@ -197,6 +200,7 @@ def main():
         if analyse is None:
             continue
         positions = analyse["positions"]
+        repertoire.ajouter(partie, positions)
         coups, precisions, gains = detailler(positions, seuils)
         camp = 0 if partie["couleur"] == "blancs" else 1
         comptes, par_phase = bilan_coups(coups[camp::2])
@@ -252,6 +256,7 @@ def main():
         "parties": [{c: v for c, v in p.items() if c != "phases"} for p in parties],
     }
     ecrire_json(DOSSIER_SITE_DATA / "summary.json", resume)
+    ecrire_json(DOSSIER_SITE_DATA / "repertoire.json", repertoire.resume())
     total = resume["bilan"]["toutes"]
     print(f"{total['parties']} parties, {total['analysees']} avec précision, "
           f"{len(exercices)} gaffes, précision moyenne {total['precision']}")

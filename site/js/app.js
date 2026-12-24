@@ -2,12 +2,14 @@
 import { isoler } from "./moteur.js";
 import { charger } from "./nouvelles.js";
 import { h } from "./outils.js";
+import { analyse } from "./pages/analyse.js";
+import { apprendre } from "./pages/apprendre.js";
 import { ouvertures, phasesDeJeu, tableauDeBord } from "./pages/bilan.js";
 import { exercices } from "./pages/exercices.js";
 import { visualiseur } from "./pages/partie.js";
 import { listeParties } from "./pages/parties.js";
 
-const PAGES = { "": tableauDeBord, ouvertures, phases: phasesDeJeu, parties: listeParties, partie: visualiseur, exercices };
+const PAGES = { "": tableauDeBord, ouvertures, phases: phasesDeJeu, parties: listeParties, partie: visualiseur, exercices, apprendre, analyse };
 const page = document.getElementById("page");
 const donnees = {};
 let precedente;

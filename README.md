@@ -25,6 +25,7 @@ data/analysis/<id>.json    cache : évaluations brutes de Stockfish, une partie 
 site/                      site statique (HTML, CSS, JavaScript sans framework)
 site/data/summary.json     agrégats, liste des parties et pires moments
 site/data/games/           détail par partie, regénéré à chaque déploiement (non versionné)
+site/lecons/               leçons d'ouverture
 ```
 
 Les variantes (Chess960, etc.) sont ignorées : elles fausseraient les statistiques d'ouverture.
@@ -69,6 +70,20 @@ Ici, Stockfish tourne dans le navigateur, sans serveur :
   page se recharge donc une fois à la première visite.
 
 Les évaluations peuvent différer un peu de celles de la partie : deux recherches de Stockfish ne sont jamais identiques.
+
+## Apprendre les ouvertures
+
+L'onglet « Apprendre » propose des leçons pour les Blancs et pour les Noirs : on découvre chaque ligne avec ses explications,
+puis on la rejoue de mémoire. Les lignes jouées sans faute sont retenues dans le navigateur (localStorage).
+
+Les leçons sont dans [`site/lecons/ouvertures.json`](site/lecons/ouvertures.json). Pour en ajouter une, copie une leçon
+existante : les coups sont en notation anglaise (`Nf3`), chacun de mes coups a une explication, et une ligne finit par un de mes
+coups. Les tests vérifient tout cela. `scripts/repertoire.py` les compare ensuite à mes parties (résultats, coups habituels).
+
+## Analyse libre
+
+L'onglet « Analyse » est un échiquier libre : on joue pour les deux camps depuis la position de départ, une
+position FEN ou une partie PGN, et Stockfish juge chaque coup dans le navigateur.
 
 ## Relancer une analyse
 

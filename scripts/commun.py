@@ -8,6 +8,7 @@ RACINE = Path(__file__).resolve().parent.parent
 DOSSIER_PARTIES = RACINE / "data" / "games"
 DOSSIER_ANALYSES = RACINE / "data" / "analysis"
 DOSSIER_SITE_DATA = RACINE / "site" / "data"
+LECONS = RACINE / "site" / "lecons" / "ouvertures.json"
 INDEX_PARTIES = DOSSIER_PARTIES / "index.json"
 
 

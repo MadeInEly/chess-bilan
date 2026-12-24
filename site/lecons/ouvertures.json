@@ -1,0 +1,644 @@
+[
+  {
+    "id": "italienne", "couleur": "blancs", "nom": "Partie italienne", "depart": "e4 e5 Nf3 Nc6",
+    "resume": "Sortir vite ses pièces, viser f7, roquer. La meilleure base pour jouer 1. e4.",
+    "lignes": [
+      {
+        "nom": "La ligne calme, 3… Fc5",
+        "coups": [
+          ["e4", "Prend le centre et ouvre le chemin du fou et de la dame."], ["e5"],
+          ["Nf3", "Sort une pièce en attaquant tout de suite le pion e5."], ["Nc6", "Les Noirs défendent e5."],
+          ["Bc4", "Le fou vise f7, le point le plus faible des Noirs : seul le roi le défend."], ["Bc5"],
+          ["c3", "Prépare d4 pour construire un grand centre, et donne une case de repli au fou en c2."], ["Nf6", "Attaque ton pion e4."],
+          ["d3", "Défend e4 et ouvre le fou de c1. Solide, sans risque."], ["d6"],
+          ["O-O", "Mets ton roi à l'abri avant de chercher quoi que ce soit d'autre."], ["O-O"],
+          ["Re1", "La tour soutient e4 : la poussée d4 sera plus forte."], ["a6", "Libère a7 pour leur fou, et empêche le tien d'aller en b5."],
+          ["Bb3", "Le fou évite d'avance Ca5 ou d5, et garde sa diagonale vers f7."], ["Ba7"],
+          ["h3", "Empêche Fg4, qui clouerait ton cavalier sur ta dame."]
+        ],
+        "fin": "Ensuite : amène le cavalier b1 vers le roi noir par d2, f1 et g3, puis pousse d4 quand tout est prêt."
+      },
+      {
+        "nom": "Le piège du Fegatello, 3… Cf6",
+        "coups": [
+          ["e4", "Le centre d'abord."], ["e5"],
+          ["Nf3", "Attaque e5."], ["Nc6"],
+          ["Bc4", "Vise f7."], ["Nf6", "Les Noirs laissent la case g5 libre : leur dame ne la surveille plus."],
+          ["Ng5", "Cavalier et fou attaquent f7 ensemble."], ["d5", "Le seul bon moyen de couper le fou."],
+          ["exd5", "Prends le pion."], ["Nxd5", "L'erreur classique ! Reprendre paraît naturel, mais f7 tombe."],
+          ["Nxf7", "Sacrifice : le cavalier attaque la dame et la tour, donc le roi doit le prendre."], ["Kxf7"],
+          ["Qf3+", "Échec, et la dame attaque aussi le cavalier d5."], ["Ke6", "Le roi doit sortir au centre pour garder le cavalier."],
+          ["Nc3", "Une pièce de plus sur d5, qui est cloué par ton fou."]
+        ],
+        "fin": "Tu as une pièce de moins, mais le roi noir est au milieu de l'échiquier. Roque, ouvre la colonne e avec d4, et ajoute des attaquants sur d5."
+      },
+      {
+        "nom": "La bonne défense, 5… Ca5",
+        "coups": [
+          ["e4", "Le centre."], ["e5"],
+          ["Nf3", "Attaque e5."], ["Nc6"],
+          ["Bc4", "Vise f7."], ["Nf6"],
+          ["Ng5", "Double attaque sur f7."], ["d5"],
+          ["exd5", "Prends le pion."], ["Na5", "Le bon coup : les Noirs attaquent ton fou au lieu de reprendre."],
+          ["Bb5+", "Sauve le fou avec échec."], ["c6"],
+          ["dxc6", "Prends un deuxième pion."], ["bxc6"],
+          ["Be2", "Le fou revient en sécurité et protège g4 et f3."], ["h6"],
+          ["Nf3", "Le cavalier est attaqué, il rentre."], ["e4"],
+          ["Ne5", "Saute au centre plutôt que de reculer encore."]
+        ],
+        "fin": "Tu as un pion de plus, les Noirs ont des pièces actives. Développe-toi calmement avec d4 et le petit roque : à la longue, ton pion comptera."
+      }
+    ]
+  },
+  {
+    "id": "viennoise", "couleur": "blancs", "nom": "Partie viennoise", "depart": "e4 e5 Nc3",
+    "resume": "2. Cc3 puis f4 : une attaque directe, un peu risquée mais facile à retenir.",
+    "lignes": [
+      {
+        "nom": "La réponse solide, 3… d5",
+        "coups": [
+          ["e4", "Le centre."], ["e5"],
+          ["Nc3", "Défend e4 à l'avance et laisse le pion f libre d'avancer."], ["Nf6"],
+          ["f4", "L'idée de la viennoise : attaquer e5 et ouvrir la colonne f."], ["d5", "La meilleure réponse : contre-attaquer au centre."],
+          ["fxe5", "Prends, le pion chasse le cavalier."], ["Nxe4"],
+          ["Nf3", "Développe et empêche Dh4+, l'échec qui ferait mal."], ["Be7"],
+          ["d4", "Soutient ton pion e5 et ouvre le fou c1."], ["O-O"],
+          ["Bd3", "Attaque le cavalier e4 et regarde vers h7."]
+        ],
+        "fin": "Roque, puis échange ou chasse le cavalier e4. La colonne f ouverte est faite pour ta tour."
+      },
+      {
+        "nom": "L'erreur fréquente, 3… exf4",
+        "coups": [
+          ["e4", "Le centre."], ["e5"],
+          ["Nc3", "Défend e4."], ["Nf6"],
+          ["f4", "Propose un pion."], ["exf4", "Les Noirs acceptent, et c'est une erreur ici."],
+          ["e5", "Le cavalier est attaqué et n'a plus de bonne case."], ["Ng8", "Il rentre à la maison : deux coups perdus."],
+          ["Nf3", "Développe et empêche Dh4+."], ["d6"],
+          ["d4", "Un centre énorme, et ton fou c1 attaque f4."]
+        ],
+        "fin": "Tu as plusieurs coups d'avance. Récupère f4 avec le fou, roque, et attaque avant que les Noirs ne sortent leurs pièces."
+      }
+    ]
+  },
+  {
+    "id": "contre-petrov", "couleur": "blancs", "nom": "Contre la défense Petrov", "depart": "e4 e5 Nf3 Nf6",
+    "resume": "Les Noirs copient ton coup. Prends en e5 : beaucoup de joueurs tombent dans le piège.",
+    "lignes": [
+      {
+        "nom": "Le piège, 3… Cxe4",
+        "coups": [
+          ["e4", "Le centre."], ["e5"],
+          ["Nf3", "Attaque e5."], ["Nf6", "Au lieu de défendre e5, les Noirs attaquent e4."],
+          ["Nxe5", "Prends, c'est bon."], ["Nxe4", "L'erreur : copier encore."],
+          ["Qe2", "La dame attaque le cavalier, et surtout elle fait face au roi noir sur la colonne e."], ["Nf6", "Si le cavalier s'enfuit, c'est la catastrophe."],
+          ["Nc6+", "Échec à la découverte : la dame fait échec, et le cavalier attaque la dame noire."], ["Be7"],
+          ["Nxd8", "Tu gagnes la dame contre un cavalier."]
+        ],
+        "fin": "La partie est gagnée. Échange les pièces et reste prudent."
+      },
+      {
+        "nom": "Le piège bien défendu, 4… De7",
+        "coups": [
+          ["e4", "Le centre."], ["e5"],
+          ["Nf3", "Attaque e5."], ["Nf6"],
+          ["Nxe5", "Prends le pion."], ["Nxe4"],
+          ["Qe2", "Attaque le cavalier."], ["Qe7", "La meilleure défense : la dame noire bouche la colonne."],
+          ["Qxe4", "Prends le cavalier. Le tien reste cloué, mais tu vas le défendre."], ["d6"],
+          ["d4", "Défend le cavalier e5."], ["dxe5"],
+          ["dxe5", "Reprends : tu as un pion de plus."]
+        ],
+        "fin": "Un pion d'avance et une position saine. Sors tes pièces : Cc3, Ff4, puis le grand roque."
+      },
+      {
+        "nom": "La vraie Petrov, 3… d6",
+        "coups": [
+          ["e4", "Le centre."], ["e5"],
+          ["Nf3", "Attaque e5."], ["Nf6"],
+          ["Nxe5", "Prends le pion."], ["d6", "Le bon ordre : chasser ton cavalier d'abord."],
+          ["Nf3", "Recule simplement."], ["Nxe4"],
+          ["d4", "Prends le centre."], ["d5"],
+          ["Bd3", "Développe en attaquant le cavalier e4."], ["Be7"],
+          ["O-O", "Roi en sécurité."], ["O-O"],
+          ["c4", "Attaque d5, le pion qui soutient le cavalier."]
+        ],
+        "fin": "Position équilibrée où tu as l'initiative. Mets la pression sur d5 et e4 avec Te1 et Cc3."
+      }
+    ]
+  },
+  {
+    "id": "contre-philidor", "couleur": "blancs", "nom": "Contre la défense Philidor", "depart": "e4 e5 Nf3 d6",
+    "resume": "2… d6 est solide mais passif. Ouvre le centre tout de suite avec d4.",
+    "lignes": [
+      {
+        "nom": "La ligne normale, 3… exd4",
+        "coups": [
+          ["e4", "Le centre."], ["e5"],
+          ["Nf3", "Attaque e5."], ["d6", "Défend e5, mais enferme le fou de f8."],
+          ["d4", "Attaque e5 une deuxième fois et ouvre tes pièces."], ["exd4"],
+          ["Nxd4", "Un cavalier fort au centre."], ["Nf6"],
+          ["Nc3", "Défend e4 en développant."], ["Be7"],
+          ["Bf4", "Le fou sort et surveille d6."], ["O-O"],
+          ["Qd2", "La dame soutient le fou et libère le grand roque."]
+        ],
+        "fin": "Fais le grand roque, puis lance f3, g4 et h4 contre le roi noir."
+      },
+      {
+        "nom": "L'erreur 3… Fg4 (partie de l'Opéra)",
+        "coups": [
+          ["e4", "Le centre."], ["e5"],
+          ["Nf3", "Attaque e5."], ["d6"],
+          ["d4", "Ouvre le centre."], ["Bg4", "Cloue le cavalier, mais trop tôt."],
+          ["dxe5", "Prends."], ["Bxf3", "Forcé, sinon les Noirs perdent un pion."],
+          ["Qxf3", "Reprends avec la dame, qui regarde déjà f7."], ["dxe5"],
+          ["Bc4", "Menace mat en f7."], ["Nf6", "Pare le mat."],
+          ["Qb3", "Double attaque : f7 et b7."], ["Qe7"],
+          ["Nc3", "Le coup de Morphy : développer d'abord. Prendre b7 est bon aussi, mais Db4+ échangerait les dames."]
+        ],
+        "fin": "C'est la célèbre partie jouée par Morphy à l'Opéra de Paris en 1858. Continue avec Fg5 et le grand roque : tes pièces sortent toutes avec des menaces."
+      }
+    ]
+  },
+  {
+    "id": "contre-scandinave", "couleur": "blancs", "nom": "Contre la scandinave", "depart": "e4 d5",
+    "resume": "Prends en d5, puis gagne du temps en attaquant la dame noire.",
+    "lignes": [
+      {
+        "nom": "La dame reprend, 2… Dxd5",
+        "coups": [
+          ["e4", "Le centre."], ["d5"],
+          ["exd5", "Prends, c'est le plus simple et le meilleur."], ["Qxd5", "La dame noire sort très tôt."],
+          ["Nc3", "Développe en attaquant la dame : tu gagnes un coup."], ["Qa5"],
+          ["d4", "Prends le centre."], ["Nf6"],
+          ["Nf3", "Développe."], ["c6", "Donne une case de fuite à la dame."],
+          ["Bc4", "Le fou vise f7."], ["Bf5"],
+          ["Bd2", "Prépare un saut du cavalier c3 : il découvrirait une attaque sur la dame a5."], ["e6"],
+          ["Qe2", "Libère la case d1 pour le grand roque, et prépare la poussée d5."]
+        ],
+        "fin": "Tu es mieux développé. Pousse d5 ou saute en e5 avant que les Noirs aient fini de s'organiser."
+      },
+      {
+        "nom": "Le cavalier d'abord, 2… Cf6",
+        "coups": [
+          ["e4", "Le centre."], ["d5"],
+          ["exd5", "Prends."], ["Nf6", "Les Noirs reprendront avec le cavalier."],
+          ["d4", "Ne t'accroche pas au pion d5 : prends plutôt le centre."], ["Nxd5"],
+          ["Nf3", "Développe."], ["g6"],
+          ["c4", "Chasse le cavalier du centre."], ["Nb6"],
+          ["Nc3", "Développe, d4 et c4 tiennent tout le centre."], ["Bg7"],
+          ["h3", "Empêche Fg4, qui attaquerait le défenseur de d4."], ["O-O"],
+          ["Be3", "Soutient d4."]
+        ],
+        "fin": "Tu as plus d'espace. Termine avec Dd2, Fe2 et une tour en d1."
+      }
+    ]
+  },
+  {
+    "id": "contre-caro-kann", "couleur": "blancs", "nom": "Contre la Caro-Kann", "depart": "e4 c6",
+    "resume": "La variante d'échange : un plan clair et pas de théorie à apprendre.",
+    "lignes": [
+      {
+        "nom": "La variante d'échange",
+        "coups": [
+          ["e4", "Le centre."], ["c6", "Prépare d5."],
+          ["d4", "Occupe le centre en entier. Joue-le avant Cf3."], ["d5"],
+          ["exd5", "Échange : la position devient simple à comprendre."], ["cxd5"],
+          ["Bd3", "Le fou prend la belle diagonale et empêche Ff5."], ["Nc6"],
+          ["c3", "Défend d4 et prépare Db3."], ["Nf6"],
+          ["Bf4", "Sors ce fou avant de jouer Cd2, qui l'enfermerait."], ["Bg4"],
+          ["Qb3", "Attaque b7, que le fou parti en g4 ne défend plus."], ["Qd7"],
+          ["Nd2", "Développe et garde f3 pour l'autre cavalier."], ["e6"],
+          ["Ngf3", "Toutes tes pièces mineures sont sorties."]
+        ],
+        "fin": "Roque, puis installe un cavalier en e5. Tes pièces visent naturellement le roi noir."
+      }
+    ]
+  },
+  {
+    "id": "contre-francaise", "couleur": "blancs", "nom": "Contre la française", "depart": "e4 e6",
+    "resume": "L'échange en d5 libère tes pièces et évite les longues variantes.",
+    "lignes": [
+      {
+        "nom": "La variante d'échange",
+        "coups": [
+          ["e4", "Le centre."], ["e6", "Prépare d5."],
+          ["d4", "Occupe le centre."], ["d5"],
+          ["exd5", "Échange. La position est symétrique, mais c'est à toi de jouer."], ["exd5"],
+          ["Nf3", "Développe."], ["Nf6"],
+          ["Bd3", "Vise h7."], ["Bd6"],
+          ["O-O", "Roi en sécurité."], ["O-O"],
+          ["Bg5", "Cloue le cavalier sur la dame."], ["Bg4", "Les Noirs font pareil."],
+          ["Nbd2", "Protège ton cavalier f3, pour que le clouage ne te gêne pas."], ["Nbd7"],
+          ["c3", "Soutient d4 et ouvre la case c2 à ta dame."]
+        ],
+        "fin": "Position égale. Joue Dc2 pour viser h7, puis Tfe1 pour prendre la colonne e avant les Noirs."
+      }
+    ]
+  },
+  {
+    "id": "contre-sicilienne", "couleur": "blancs", "nom": "Contre la sicilienne", "depart": "e4 c5",
+    "resume": "La variante Alapin, 2. c3 : construire un centre complet avec d4.",
+    "lignes": [
+      {
+        "nom": "Les Noirs jouent 2… d5",
+        "coups": [
+          ["e4", "Le centre."], ["c5", "Les Noirs surveillent d4."],
+          ["c3", "Prépare d4 : si les Noirs prennent, tu reprendras avec un pion."], ["d5"],
+          ["exd5", "Prends. Le cavalier ne peut pas aller en c3, mais ce n'est pas grave."], ["Qxd5"],
+          ["d4", "Le centre, comme prévu."], ["Nf6"],
+          ["Nf3", "Développe."], ["Nc6"],
+          ["Be2", "Simple : prépare le roque."], ["cxd4"],
+          ["cxd4", "Libère la case c3 pour ton cavalier."], ["e6"],
+          ["O-O", "Roi en sécurité."], ["Be7"],
+          ["Nc3", "Développe en attaquant la dame."]
+        ],
+        "fin": "Tu as un pion isolé en d4, mais des pièces plus actives. Installe un cavalier en e5 et attaque."
+      },
+      {
+        "nom": "Les Noirs jouent 2… Cf6",
+        "coups": [
+          ["e4", "Le centre."], ["c5"],
+          ["c3", "Prépare d4."], ["Nf6", "Attaque e4 : ton pion en c3 prend la place du cavalier qui le défendrait."],
+          ["e5", "Avance en chassant le cavalier."], ["Nd5"],
+          ["d4", "Le centre."], ["cxd4"],
+          ["Nf3", "Développe d'abord, le pion d4 ne s'envolera pas."], ["Nc6"],
+          ["cxd4", "Reprends : ton centre est solide."], ["d6"],
+          ["Bc4", "Attaque le cavalier d5."], ["Nb6"],
+          ["Bb5", "Cloue l'autre cavalier plutôt que de reculer."]
+        ],
+        "fin": "Roque vite et garde ton pion e5 le plus longtemps possible : il gêne tout le camp noir."
+      }
+    ]
+  },
+  {
+    "id": "contre-alekhine", "couleur": "blancs", "nom": "Contre la défense Alekhine", "depart": "e4 Nf6",
+    "resume": "1… Cf6 attaque e4. Avance le pion, ne le laisse pas en prise.",
+    "lignes": [
+      {
+        "nom": "La variante moderne",
+        "coups": [
+          ["e4", "Le centre."], ["Nf6", "Attaque e4 : les Noirs veulent t'attirer en avant."],
+          ["e5", "Avance en attaquant le cavalier. Surtout pas 2. Cf3, qui donne le pion e4."], ["Nd5"],
+          ["d4", "Soutient e5 et prend de l'espace."], ["d6"],
+          ["Nf3", "Soutient encore e5."], ["Bg4", "Cloue ton cavalier."],
+          ["Be2", "Enlève le clouage."], ["e6"],
+          ["O-O", "Roi en sécurité."], ["Be7"],
+          ["c4", "Chasse le cavalier quand tu es prêt, pas avant."], ["Nb6"],
+          ["Nc3", "Tout est développé derrière un centre fort."]
+        ],
+        "fin": "Tu as plus d'espace. Joue h3 et Fe3, et ne laisse pas les Noirs détruire ton centre."
+      }
+    ]
+  },
+  {
+    "id": "londres", "couleur": "blancs", "nom": "Système de Londres", "depart": "d4",
+    "resume": "Si tu veux changer de 1. e4 : presque les mêmes coups contre tout.",
+    "lignes": [
+      {
+        "nom": "Contre 1… d5",
+        "coups": [
+          ["d4", "Prend le centre, avec un pion déjà défendu par la dame."], ["d5"],
+          ["Bf4", "Sors ce fou avant de jouer e3, sinon il reste enfermé."], ["Nf6"],
+          ["e3", "Solide, ouvre l'autre fou."], ["c5", "Les Noirs attaquent ton centre."],
+          ["c3", "Fais une pyramide de pions : d4 est bien tenu."], ["Nc6"],
+          ["Nd2", "Développe sans gêner le pion c3."], ["e6"],
+          ["Ngf3", "Vise la case e5."], ["Bd6", "Propose d'échanger ton bon fou."],
+          ["Bg3", "Garde le fou. S'il est pris, hxg3 ouvre la colonne h pour ta tour."], ["O-O"],
+          ["Bd3", "Vise h7, devant le roi noir."]
+        ],
+        "fin": "Installe un cavalier en e5, soutiens-le par f4 et attaque le roi."
+      },
+      {
+        "nom": "Contre le fianchetto, 1… Cf6 et 2… g6",
+        "coups": [
+          ["d4", "Le centre."], ["Nf6"],
+          ["Bf4", "Le fou sort d'abord."], ["g6"],
+          ["e3", "Solide."], ["Bg7"],
+          ["Nf3", "Développe."], ["O-O"],
+          ["Be2", "En e2 plutôt qu'en d3 : le pion g6 bouche la diagonale."], ["d6"],
+          ["h3", "Donne une case de repli en h2 à ton fou, si les Noirs jouent Ch5."], ["Nbd7"],
+          ["O-O", "Roi en sécurité."]
+        ],
+        "fin": "Joue ensuite c4 et Cc3 pour gagner de l'espace à l'aile dame."
+      }
+    ]
+  },
+  {
+    "id": "contre-berger", "couleur": "noirs", "nom": "Contre 2. Dh5", "depart": "e4 e5 Qh5",
+    "resume": "Le coup du berger. Bien défendu, il te donne une belle position.",
+    "lignes": [
+      {
+        "nom": "La défense simple",
+        "coups": [
+          ["e4"], ["e5", "Prends ta part du centre."],
+          ["Qh5", "Attaque e5, et bientôt f7."], ["Nc6", "Défends e5 d'abord. Surtout pas 2… g6 : 3. Dxe5+ prendrait ensuite ta tour h8."],
+          ["Bc4", "Menace mat en f7 !"], ["g6", "Maintenant oui : tu bloques la dame et tu la chasses."],
+          ["Qf3", "Menace encore mat en f7."], ["Nf6", "Bouche la colonne f en développant une pièce."],
+          ["Ne2"], ["Bg7", "Place le fou et prépare le roque."],
+          ["d3"], ["d6", "Ouvre ton fou c8, qui pourra attaquer la dame par Fg4."]
+        ],
+        "fin": "La dame blanche est mal placée en f3. Joue Fg4 pour l'attaquer, roque, et tu es mieux développé."
+      },
+      {
+        "nom": "La dame insiste, 5. Db3",
+        "coups": [
+          ["e4"], ["e5", "Le centre."],
+          ["Qh5"], ["Nc6", "Défends e5."],
+          ["Bc4", "Menace mat en f7."], ["g6", "Chasse la dame."],
+          ["Qf3", "Menace encore mat."], ["Nf6", "Pare le mat."],
+          ["Qb3", "Attaque f7 avec deux pièces."], ["Nd4", "Contre-attaque ! Ton cavalier attaque la dame."],
+          ["Bxf7+"], ["Ke7", "Avance le roi. Le fou blanc et la dame sont tous les deux en danger."],
+          ["Qc4"], ["b5", "Attaque encore la dame : elle ne peut plus défendre le fou f7."]
+        ],
+        "fin": "Tu vas gagner le fou f7 ou mieux. Ensuite, mets ton roi à l'abri avant d'attaquer."
+      }
+    ]
+  },
+  {
+    "id": "contre-italienne", "couleur": "noirs", "nom": "Contre l'italienne", "depart": "e4 e5 Nf3 Nc6 Bc4",
+    "resume": "3… Fc5 pour jouer tranquille, 3… Cf6 si tu connais la réponse à 4. Cg5.",
+    "lignes": [
+      {
+        "nom": "La ligne calme, 3… Fc5",
+        "coups": [
+          ["e4"], ["e5", "Prends ta part du centre."],
+          ["Nf3", "Attaque e5."], ["Nc6", "Défends e5 en développant."],
+          ["Bc4", "Vise f7."], ["Bc5", "Ton fou vise f2 de la même façon. Et ta dame surveille g5 : pas de 4. Cg5."],
+          ["c3", "Prépare d4."], ["Nf6", "Développe en attaquant e4."],
+          ["d3"], ["d6", "Défends e5 et libère ton fou c8."],
+          ["O-O"], ["O-O", "Roi en sécurité."],
+          ["Re1"], ["a6", "Prépare une retraite en a7 pour ton fou."],
+          ["Bb3"], ["Ba7", "Le fou est à l'abri et garde sa diagonale."],
+          ["h3"], ["h6", "Même idée que les Blancs : empêche Fg5."]
+        ],
+        "fin": "Position égale. Joue Te8 et Fe6, et prépare d5 pour ouvrir le centre."
+      },
+      {
+        "nom": "L'attaque 4. Cg5 après 3… Cf6",
+        "coups": [
+          ["e4"], ["e5", "Le centre."],
+          ["Nf3"], ["Nc6", "Défends e5."],
+          ["Bc4"], ["Nf6", "Attaque e4, mais autorise Cg5."],
+          ["Ng5", "Deux pièces attaquent f7."], ["d5", "Coupe la diagonale du fou. C'est le coup à connaître."],
+          ["exd5"], ["Na5", "Attaque le fou. Ne reprends pas en d5 : 6. Cxf7 serait très dangereux."],
+          ["Bb5+"], ["c6", "Pare l'échec en attaquant encore le fou."],
+          ["dxc6"], ["bxc6", "Reprends : le fou est toujours attaqué."],
+          ["Be2"], ["h6", "Chasse le cavalier."],
+          ["Nf3"], ["e4", "Chasse-le encore, tu gagnes du temps à chaque coup."],
+          ["Ne5"], ["Bd6", "Attaque le cavalier en développant."]
+        ],
+        "fin": "Tu as un pion de moins, mais tes pièces sont bien plus actives. Roque et attaque le roi blanc."
+      },
+      {
+        "nom": "Les Blancs jouent Cc3 et Fg5",
+        "coups": [
+          ["e4"], ["e5", "Le centre."],
+          ["Nf3"], ["Nc6", "Défends e5."],
+          ["Bc4"], ["Bc5", "Développe et surveille f2."],
+          ["d3"], ["Nf6", "Développe."],
+          ["Nc3"], ["d6", "Défends e5 et ouvre ton fou."],
+          ["Bg5", "Cloue ton cavalier sur ta dame."], ["Na5", "Va échanger le fou c4, la meilleure pièce blanche."],
+          ["O-O"], ["Nxc4", "Échange, comme prévu."],
+          ["dxc4"], ["h6", "Demande au fou de choisir."]
+        ],
+        "fin": "Tu as la paire de fous et une position solide. Joue c6 pour empêcher Cd5, puis roque."
+      }
+    ]
+  },
+  {
+    "id": "contre-espagnole", "couleur": "noirs", "nom": "Contre l'espagnole", "depart": "e4 e5 Nf3 Nc6 Bb5",
+    "resume": "3. Fb5 fait pression sur ton cavalier. Chasse le fou avec a6.",
+    "lignes": [
+      {
+        "nom": "La défense classique",
+        "coups": [
+          ["e4"], ["e5", "Le centre."],
+          ["Nf3"], ["Nc6", "Défends e5."],
+          ["Bb5", "Attaque le défenseur de e5."], ["a6", "Demande au fou ce qu'il veut faire."],
+          ["Ba4"], ["Nf6", "Développe en attaquant e4."],
+          ["O-O", "Les Blancs laissent e4 : le reprendre leur donnerait du jeu."], ["Be7", "Prépare le roque. Solide."],
+          ["Re1", "Défend e4, et menace maintenant de prendre c6 puis e5."], ["b5", "Chasse le fou, e5 ne risque plus rien."],
+          ["Bb3"], ["d6", "Défends e5 et ouvre ton fou c8."],
+          ["c3"], ["O-O", "Roi en sécurité."]
+        ],
+        "fin": "Joue ensuite Ca5 et c5 pour prendre de l'espace à l'aile dame."
+      },
+      {
+        "nom": "Les Blancs prennent en c6",
+        "coups": [
+          ["e4"], ["e5", "Le centre."],
+          ["Nf3"], ["Nc6", "Défends e5."],
+          ["Bb5"], ["a6", "Chasse le fou."],
+          ["Bxc6"], ["dxc6", "Reprends avec le pion d : tu ouvres ta dame et ton fou."],
+          ["Nxe5", "Les Blancs croient gagner un pion."], ["Qd4", "Double attaque : le cavalier e5 et le pion e4."],
+          ["Nf3"], ["Qxe4+", "Tu récupères le pion avec échec."],
+          ["Qe2"], ["Qxe2+", "Échange les dames."],
+          ["Kxe2"], ["Bf5", "Développe en attaquant c2."]
+        ],
+        "fin": "Tu as les deux fous et une position très agréable. Fais le grand roque."
+      }
+    ]
+  },
+  {
+    "id": "contre-ecossaise", "couleur": "noirs", "nom": "Contre l'écossaise", "depart": "e4 e5 Nf3 Nc6 d4",
+    "resume": "3. d4 ouvre le centre. Prends, puis développe-toi en attaquant e4.",
+    "lignes": [
+      {
+        "nom": "La ligne principale",
+        "coups": [
+          ["e4"], ["e5", "Le centre."],
+          ["Nf3"], ["Nc6", "Défends e5."],
+          ["d4", "Ouvre le centre."], ["exd4", "Prends. Défendre par 3… d6 te laisserait passif."],
+          ["Nxd4"], ["Nf6", "Développe en attaquant e4."],
+          ["Nc3"], ["Bb4", "Cloue le cavalier : e4 est de nouveau attaqué."],
+          ["Nxc6"], ["bxc6", "Reprends vers le centre."],
+          ["Bd3"], ["d5", "Casse le centre blanc et libère tes pièces."],
+          ["exd5"], ["cxd5", "Ton pion tient le centre."],
+          ["O-O"], ["O-O", "Roi en sécurité."]
+        ],
+        "fin": "Position égale. Joue c6 pour soutenir d5, puis Tb8 et Te8 sur les colonnes ouvertes."
+      },
+      {
+        "nom": "Le gambit écossais, 4. Fc4",
+        "coups": [
+          ["e4"], ["e5", "Le centre."],
+          ["Nf3"], ["Nc6", "Défends e5."],
+          ["d4"], ["exd4", "Prends."],
+          ["Bc4", "Les Blancs laissent un pion pour attaquer."], ["Nf6", "Développe au lieu de t'accrocher au pion."],
+          ["e5"], ["d5", "Le coup clé : attaque le fou au lieu de fuir."],
+          ["Bb5"], ["Ne4", "Une belle case centrale."],
+          ["Nxd4"], ["Bd7", "Protège c6 et met fin au clouage."]
+        ],
+        "fin": "Tu es bien placé. Joue Fc5 et roque, ton cavalier e4 est très fort."
+      }
+    ]
+  },
+  {
+    "id": "petrov", "couleur": "noirs", "nom": "Défense Petrov", "depart": "e4 e5 Nf3 Nf6",
+    "resume": "Solide, à condition de connaître un seul coup : 3… d6.",
+    "lignes": [
+      {
+        "nom": "Les Blancs prennent, 3. Cxe5",
+        "coups": [
+          ["e4"], ["e5", "Le centre."],
+          ["Nf3"], ["Nf6", "Contre-attaque e4 au lieu de défendre e5."],
+          ["Nxe5"], ["d6", "Chasse le cavalier d'abord ! 3… Cxe4 tout de suite perd au moins un pion après 4. De2."],
+          ["Nf3"], ["Nxe4", "Maintenant tu peux reprendre le pion."],
+          ["d4"], ["d5", "Soutient ton cavalier."],
+          ["Bd3"], ["Be7", "Prépare le roque et bouche la colonne e."],
+          ["O-O"], ["O-O", "Roi en sécurité."],
+          ["c4"], ["c6", "Soutiens d5 : ton cavalier garde sa belle case."]
+        ],
+        "fin": "Les Blancs ont un petit avantage d'espace, mais ta position est solide. Termine avec Cf6 ou Ff5, Cd7 et Te8."
+      },
+      {
+        "nom": "Les Blancs poussent, 3. d4",
+        "coups": [
+          ["e4"], ["e5", "Le centre."],
+          ["Nf3"], ["Nf6", "Attaque e4."],
+          ["d4"], ["Nxe4", "Prends : ici, c'est bon."],
+          ["Bd3"], ["d5", "Défends ton cavalier et prends ta place au centre."],
+          ["Nxe5"], ["Nd7", "Propose tout de suite d'échanger le cavalier fort des Blancs."],
+          ["O-O"], ["Nxe5", "Échange."],
+          ["dxe5"], ["Nc5", "Attaque le fou d3 et quitte une case où ton cavalier serait vite chassé."]
+        ],
+        "fin": "Position équilibrée. Prends le fou en d3 si l'occasion se présente, puis joue Fe7 et roque."
+      }
+    ]
+  },
+  {
+    "id": "scandinave", "couleur": "noirs", "nom": "Défense scandinave", "depart": "e4 d5",
+    "resume": "Tu choisis la position dès le premier coup, et le plan est toujours le même.",
+    "lignes": [
+      {
+        "nom": "La ligne principale, 3… Da5",
+        "coups": [
+          ["e4"], ["d5", "Attaque e4 tout de suite."],
+          ["exd5"], ["Qxd5", "Reprends avec la dame."],
+          ["Nc3", "Attaque ta dame."], ["Qa5", "Bonne case : la dame est active et difficile à attaquer."],
+          ["d4"], ["Nf6", "Développe."],
+          ["Nf3"], ["c6", "Donne à ta dame un chemin de retour et surveille d5 et b5."],
+          ["Bc4"], ["Bf5", "Sors le fou avant de jouer e6, sinon il reste enfermé."],
+          ["Bd2", "Prépare un saut du cavalier qui attaquerait ta dame."], ["e6", "Solide : la structure c6 et e6 tient bien."]
+        ],
+        "fin": "Joue Cbd7 et Fe7, puis roque. Si le cavalier saute en d5, ramène ta dame en d8."
+      },
+      {
+        "nom": "Les Blancs avancent, 2. e5",
+        "coups": [
+          ["e4"], ["d5", "Attaque e4."],
+          ["e5", "Les Blancs évitent l'échange."], ["Bf5", "Le fou sort avant e6 : il ne sera pas enfermé derrière tes pions."],
+          ["d4"], ["e6", "Consolide d5."],
+          ["Nf3"], ["c5", "Attaque la base du centre blanc."],
+          ["c3"], ["Nc6", "Ajoute de la pression sur d4."],
+          ["Be2"], ["cxd4", "Échange : le pion d4 devient une cible fixe."],
+          ["cxd4"], ["Nge7", "Ce cavalier ira en c8 puis b6, ou soutiendra f5."]
+        ],
+        "fin": "Position très confortable. Continue la pression sur d4 avec Db6."
+      }
+    ]
+  },
+  {
+    "id": "francaise", "couleur": "noirs", "nom": "Défense française", "depart": "e4 e6",
+    "resume": "Un mur solide, puis une contre-attaque avec c5.",
+    "lignes": [
+      {
+        "nom": "La variante d'avance, 3. e5",
+        "coups": [
+          ["e4"], ["e6", "Prépare d5."],
+          ["d4"], ["d5", "Attaque e4."],
+          ["e5", "Les Blancs gagnent de l'espace."], ["c5", "Attaque d4, la base de leur chaîne de pions."],
+          ["c3"], ["Nc6", "Deuxième attaquant sur d4."],
+          ["Nf3"], ["Qb6", "Troisième attaquant sur d4, et la dame regarde b2."],
+          ["Be2"], ["cxd4", "Échange pour fixer le pion d4."],
+          ["cxd4"], ["Nh6", "Par ce bord, le cavalier va en f5 attaquer encore d4."],
+          ["Nc3"], ["Nf5", "Un attaquant de plus : ta dame et tes deux cavaliers visent d4."]
+        ],
+        "fin": "Les Blancs sont occupés à défendre d4. Continue avec Fd7 et Fe7, puis roque."
+      },
+      {
+        "nom": "La variante d'échange",
+        "coups": [
+          ["e4"], ["e6", "Prépare d5."],
+          ["d4"], ["d5", "Attaque e4."],
+          ["exd5"], ["exd5", "Reprends : ton fou c8 est libre, le défaut habituel de la française a disparu."],
+          ["Nf3"], ["Nf6", "Développe."],
+          ["Bd3"], ["Bd6", "Développe sur la bonne diagonale."],
+          ["O-O"], ["O-O", "Roi en sécurité."],
+          ["Bg5"], ["Bg4", "Cloue aussi : la symétrie te va très bien."]
+        ],
+        "fin": "Position égale. Développe Cbd7 et c6, puis dispute la colonne e avec tes tours."
+      },
+      {
+        "nom": "La ligne classique, 3. Cc3",
+        "coups": [
+          ["e4"], ["e6", "Prépare d5."],
+          ["d4"], ["d5", "Attaque e4."],
+          ["Nc3", "Défend e4."], ["Nf6", "Attaque e4 encore une fois."],
+          ["Bg5", "Cloue ton cavalier."], ["Be7", "Enlève le clouage."],
+          ["e5"], ["Nfd7", "Recule vers d7, d'où tu soutiendras c5."],
+          ["Bxe7"], ["Qxe7", "Reprends avec la dame."],
+          ["f4"], ["O-O", "Roi en sécurité avant d'ouvrir le jeu."],
+          ["Nf3"], ["c5", "Toujours la même idée : attaquer d4."]
+        ],
+        "fin": "Joue Cc6 et échange en d4. Plus tard, f6 attaquera aussi e5."
+      }
+    ]
+  },
+  {
+    "id": "gambit-dame-refuse", "couleur": "noirs", "nom": "Contre le gambit de la dame", "depart": "d4 d5 c4",
+    "resume": "Refuse le pion avec e6 : la défense la plus solide contre 2. c4.",
+    "lignes": [
+      {
+        "nom": "La défense orthodoxe",
+        "coups": [
+          ["d4"], ["d5", "Prends ta part du centre."],
+          ["c4", "Les Blancs attaquent d5."], ["e6", "Défends d5 avec un pion."],
+          ["Nc3"], ["Nf6", "Défends encore d5 en développant."],
+          ["Bg5"], ["Be7", "Enlève le clouage."],
+          ["e3"], ["O-O", "Roi en sécurité."],
+          ["Nf3"], ["Nbd7", "Développe sans bloquer ton pion c."],
+          ["Rc1"], ["c6", "Tiens d5 solidement."],
+          ["Bd3"], ["dxc4", "Prends maintenant : le fou doit bouger une deuxième fois."],
+          ["Bxc4"], ["Nd5", "Propose des échanges, ils soulagent ta position un peu serrée."]
+        ],
+        "fin": "Après les échanges, prépare e5 pour libérer ton fou c8."
+      },
+      {
+        "nom": "Le piège de l'éléphant",
+        "coups": [
+          ["d4"], ["d5", "Le centre."],
+          ["c4"], ["e6", "Défends d5."],
+          ["Nc3"], ["Nf6", "Développe."],
+          ["Bg5"], ["Nbd7", "Développe, et tend un piège."],
+          ["cxd5"], ["exd5", "Reprends. Le pion d5 a l'air gratuit, car ton cavalier f6 semble cloué."],
+          ["Nxd5", "Les Blancs tombent dedans."], ["Nxd5", "Le clouage était faux ! Tu laisses ta dame exprès."],
+          ["Bxd8"], ["Bb4+", "Échec : la dame blanche est la seule à pouvoir s'interposer."],
+          ["Qd2"], ["Bxd2+", "Récupère la dame."],
+          ["Kxd2"], ["Kxd8", "Reprends le fou : tu as gagné une pièce."]
+        ],
+        "fin": "Tu as un cavalier contre un pion. Échange les pièces et gagne la finale."
+      }
+    ]
+  },
+  {
+    "id": "contre-londres", "couleur": "noirs", "nom": "Contre le système de Londres", "depart": "d4 d5 Bf4",
+    "resume": "Les Blancs jouent toujours pareil : attaque leur centre avec c5.",
+    "lignes": [
+      {
+        "nom": "Le plan solide",
+        "coups": [
+          ["d4"], ["d5", "Le centre."],
+          ["Bf4"], ["Nf6", "Développe."],
+          ["e3"], ["c5", "Attaque d4. Joue-le avant Cc6, qui bloquerait ton pion c."],
+          ["c3"], ["Nc6", "Développe derrière ton pion, avec pression sur d4."],
+          ["Nd2"], ["e6", "Soutiens d5 et c5."],
+          ["Ngf3"], ["Bd6", "Propose d'échanger leur meilleur fou."],
+          ["Bg3"], ["O-O", "Roi en sécurité."],
+          ["Bd3"], ["b6", "Tiens c5 et prépare Fb7."]
+        ],
+        "fin": "Joue Fb7 et surveille la case e5, où les Blancs veulent poser un cavalier."
+      }
+    ]
+  }
+]

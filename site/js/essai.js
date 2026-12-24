@@ -1,5 +1,6 @@
 // Essai de coups dans le visualiseur : une variante jouée à la main à partir d'une position de
 // la partie, évaluée par Stockfish. La partie elle-même n'est jamais modifiée.
+// La page d'analyse libre utilise la même classe, à partir d'une position quelconque.
 import { Chess } from "../vendor/chess.js/chess.js";
 import { Annulee, annuler, demarrer, etatMoteur, evaluer, pret } from "./moteur.js";
 import { CLASSES, evaluation, francais, h, nombre, suite, symbole } from "./outils.js";
@@ -44,12 +45,14 @@ export function choisirPromotion(fen, orig, dest) {
 /**
  * Une variante qui part de `racine` (position de la partie, déjà évaluée).
  * `demiCoup` est le numéro de la racine ; `afficher` redessine la page ; `quitter` ramène à la partie.
+ * Avec `libre`, il n'y a pas de partie : la racine est évaluée comme le reste, et `coups` peut déjà contenir une suite.
  */
 export class Essai {
-  constructor({ racine, demiCoup, profondeur, seuils, afficher, quitter }) {
-    Object.assign(this, { demiCoup, profondeur, seuils, afficher, quitter });
-    this.noeuds = [{ ...racine, gain: probaGain(racine.eval) }];
+  constructor({ racine, demiCoup, profondeur, seuils, afficher, quitter, libre = false, coups = [] }) {
+    Object.assign(this, { demiCoup, profondeur, seuils, afficher, quitter, libre });
+    this.noeuds = [{ ...racine, gain: racine.eval && probaGain(racine.eval) }];
     this.i = 0;
+    coups.forEach((uci) => this.ajouter(uci));
     this.ferme = false;
     this.erreur = "";
     this.telechargement = null; // taille en Mo si Stockfish attend l'accord de l'utilisateur
@@ -60,23 +63,27 @@ export class Essai {
 
   /** Dernière probabilité de gain connue, pour la barre d'évaluation. */
   get gain() {
-    return this.noeuds.slice(0, this.i + 1).findLast((n) => n.gain !== undefined).gain;
+    return this.noeuds.slice(0, this.i + 1).findLast((n) => n.gain !== undefined)?.gain ?? 50;
   }
 
-  /** Joue un coup à la place de ce qui suivait dans la variante. */
-  jouer(uci) {
+  /** Ajoute un coup à la place de ce qui suivait dans la variante. */
+  ajouter(uci) {
     const jeu = new Chess(this.position.fen);
     const coup = jeu.move({ from: uci.slice(0, 2), to: uci.slice(2, 4), promotion: uci[4] });
     this.noeuds = [...this.noeuds.slice(0, this.i + 1), { fen: jeu.fen(), uci: coup.lan, san: coup.san }];
     this.i++;
+  }
+
+  jouer(uci) {
+    this.ajouter(uci);
     this.afficher();
     this.evaluer();
   }
 
   /** Va au coup n de la variante ; avant le premier, on revient à la partie. */
   aller(n) {
-    if (n < 1) return this.quitter();
-    this.i = Math.min(n, this.noeuds.length - 1);
+    if (n < 1 && !this.libre) return this.quitter();
+    this.i = Math.max(0, Math.min(n, this.noeuds.length - 1));
     this.afficher();
   }
 
@@ -110,14 +117,20 @@ export class Essai {
       }
       // Le coup précédent doit être évalué d'abord : la perte se mesure par rapport à lui.
       const branche = this.noeuds;
-      for (let k = 1; k < branche.length; k++) {
+      for (let k = 0; k < branche.length; k++) {
         const noeud = branche[k], precedent = branche[k - 1];
-        if (noeud.classe) continue;
+        if (k ? noeud.classe : noeud.eval) continue;
+        if (!this.noeuds.includes(noeud)) return; // coup remplacé entre-temps
+        this.progres.textContent = branche.length > 3 ? `Stockfish analyse les coups : ${k} sur ${branche.length - 1}` : "Stockfish réfléchit…";
         const resultat = await evaluer(noeud.fen, this.profondeur, (info) => {
           if (noeud === this.position) this.progres.textContent = `Stockfish réfléchit : ${evaluation(info.eval)}, profondeur ${info.profondeur} sur ${this.profondeur}`;
         });
         if (this.ferme) return;
         Object.assign(noeud, resultat, { gain: probaGain(resultat.eval) });
+        if (!k) {
+          this.afficher();
+          continue;
+        }
         const sens = precedent.fen.split(" ")[1] === "w" ? 1 : -1;
         const estMeilleur = noeud.uci === precedent.meilleur_uci;
         noeud.perte = estMeilleur ? 0 : Math.max(0, sens * (precedent.gain - noeud.gain));
@@ -130,6 +143,27 @@ export class Essai {
       this.erreur = erreur.message;
       this.afficher();
     }
+  }
+
+  /** Ce qu'on attend de Stockfish : un accord pour le télécharger, un nouvel essai, ou sa réponse. */
+  attente() {
+    if (this.erreur) {
+      return [h("p", {}, `${this.erreur}.`), h("button.bouton", { type: "button", onclick: () => this.evaluer(true) }, "Réessayer")];
+    }
+    if (this.telechargement) {
+      return [h("p", {}, `Pour juger tes coups, le site doit télécharger Stockfish : ${nombre(this.telechargement)} Mo, une seule fois sur cet appareil.`),
+        h("button.bouton.principal", { type: "button", onclick: () => this.evaluer(true) }, "Télécharger Stockfish")];
+    }
+    return [h("p", {}, this.progres)];
+  }
+
+  /** Panneau de la position de départ d'une analyse libre. */
+  panneauRacine() {
+    const { eval: valeur, variante } = this.position;
+    const enCours = this.erreur || this.telechargement || this.progres.textContent;
+    return [h("p.titre-coup", {}, this.demiCoup % 2 ? "Aux Noirs de jouer" : "Aux Blancs de jouer", valeur && h("span.score", {}, evaluation(valeur))),
+      ...(valeur || !enCours ? [h("p", {}, "Déplace une pièce pour commencer.")] : this.attente()),
+      variante?.length && h("p", {}, "Suite attendue : ", suite(variante, this.demiCoup + 1))].filter(Boolean);
   }
 
   /** Pastille et flèche à dessiner sur l'échiquier. */
@@ -145,10 +179,11 @@ export class Essai {
 
   /** Contenu du panneau d'explication. */
   panneau() {
+    if (!this.i) return this.panneauRacine();
     const noeud = this.position, precedent = this.noeuds[this.i - 1];
     const numero = this.demiCoup + this.i;
     const texte = suite([noeud.san], numero);
-    const lignes = [h("p.note", {}, "Ton essai, la partie n'est pas modifiée")];
+    const lignes = this.libre ? [] : [h("p.note", {}, "Ton essai, la partie n'est pas modifiée")];
     if (noeud.classe) {
       lignes.push(h("p.titre-coup", {}, symbole(noeud.classe), h("span", {}, `${texte} : ${CLASSES[noeud.classe].nom.toLowerCase()}`),
         h("span.score", {}, noeud.san.endsWith("#") ? "échec et mat" : evaluation(noeud.eval))));
@@ -158,22 +193,14 @@ export class Essai {
       }
       if (noeud.variante?.length) lignes.push(h("p", {}, "Suite attendue : ", suite(noeud.variante, numero + 1)));
     } else {
-      lignes.push(h("p.titre-coup", {}, texte));
-      if (this.erreur) {
-        lignes.push(h("p", {}, `${this.erreur}.`), h("button.bouton", { type: "button", onclick: () => this.evaluer(true) }, "Réessayer"));
-      } else if (this.telechargement) {
-        lignes.push(h("p", {}, `Pour juger tes coups, le site doit télécharger Stockfish : ${nombre(this.telechargement)} Mo, une seule fois sur cet appareil.`),
-          h("button.bouton.principal", { type: "button", onclick: () => this.evaluer(true) }, "Télécharger Stockfish"));
-      } else {
-        lignes.push(h("p", {}, this.progres));
-      }
+      lignes.push(h("p.titre-coup", {}, texte), ...this.attente());
     }
     lignes.push(
-      this.noeuds.length > 2 && h("div.variante", {}, this.noeuds.slice(1).map((n, k) =>
+      !this.libre && this.noeuds.length > 2 && h("div.variante", {}, this.noeuds.slice(1).map((n, k) =>
         h("button.bouton", { type: "button", "aria-current": k + 1 === this.i && "true", onclick: () => this.aller(k + 1) },
           k === 0 || (this.demiCoup + k + 1) % 2 ? suite([n.san], this.demiCoup + k + 1) : francais(n.san)))),
       h("div.actualiser", {},
-        h("button.bouton", { type: "button", onclick: () => this.quitter() }, "Revenir à la partie"),
+        !this.libre && h("button.bouton", { type: "button", onclick: () => this.quitter() }, "Revenir à la partie"),
         noeud.meilleur_uci && h("button.bouton", { type: "button", onclick: () => this.jouer(noeud.meilleur_uci) }, "Jouer la réponse de Stockfish")));
     return lignes.filter(Boolean);
   }

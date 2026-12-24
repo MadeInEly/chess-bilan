@@ -67,7 +67,7 @@ nav a[aria-current] { color: var(--encre); font-weight: 600; border-color: var(-
 .pied p { margin-bottom: 4px; }
 
 /* Commandes */
-.bouton, select, input {
+.bouton, select, input, textarea {
   font: inherit; color: var(--encre); background: var(--surface);
   border: 1px solid var(--axe); border-radius: 6px; padding: 7px 12px; min-height: 40px;
 }
@@ -76,7 +76,7 @@ nav a[aria-current] { color: var(--encre); font-weight: 600; border-color: var(-
 .bouton:disabled { opacity: .45; cursor: default; }
 .bouton.discret { border-color: transparent; background: none; color: var(--encre-2); font-size: .9rem; }
 .choix { display: flex; flex-wrap: wrap; gap: 6px; margin: 16px 0; }
-.navigation .bouton[aria-pressed="true"], .choix .bouton[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-encre); }
+.navigation .bouton[aria-pressed="true"], .choix .bouton[aria-pressed="true"], .choix .bouton[aria-current] { background: var(--accent); border-color: var(--accent); color: var(--accent-encre); }
 .filtres { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0; }
 .filtres label { display: grid; gap: 2px; font-size: .85rem; color: var(--encre-2); }
 
@@ -198,7 +198,7 @@ dialog { max-width: 520px; width: calc(100% - 32px); padding: 20px; color: var(-
 dialog::backdrop { background: rgb(0 0 0 / .5); }
 dialog ol { padding-left: 1.3em; }
 dialog li { margin-bottom: 6px; }
-dialog input { width: 100%; margin-bottom: 12px; }
+dialog input, dialog textarea { width: 100%; margin-bottom: 12px; }
 dialog .actualiser { margin: 0; }
 
 /* Essai de coups */
@@ -207,3 +207,15 @@ dialog .actualiser { margin: 0; }
 .variante .bouton { min-height: 34px; padding: 3px 9px; }
 .variante .bouton[aria-current] { background: color-mix(in srgb, var(--accent) 24%, transparent); font-weight: 600; }
 .explication .actualiser { margin: 0; }
+
+/* Leçons d'ouverture */
+.lecons { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 16px; }
+.lecons .bloc { margin: 0; }
+.lecons p { margin-bottom: 8px; }
+.lecons p:last-child { margin: 0; }
+.acquis { color: var(--accent); font-weight: 600; }
+.lignes { list-style: none; margin: 8px 0 0; padding: 0; }
+.lignes li { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; }
+.lignes a[aria-current] { color: var(--encre); font-weight: 600; text-decoration: none; }
+.coups button:disabled { cursor: default; }
+.coups button:disabled:hover { background: none; }
