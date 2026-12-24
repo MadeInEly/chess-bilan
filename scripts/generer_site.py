@@ -2,6 +2,7 @@
 
 - site/data/summary.json : tous les agrégats, la liste des parties et les pires moments ;
 - site/data/games/<id>.json : le détail coup par coup, pour le visualiseur ;
+- site/data/gaffes.json : toutes mes gaffes, pour la page de révision ;
 - site/data/repertoire.json : ce que je joue dans les positions des leçons d'ouverture.
 """
 
@@ -154,14 +155,8 @@ def agreger_ouvertures(parties):
 
 
 def exercice(partie, positions, coups, i):
-    """Fiche d'une gaffe : position, coup joué, coup attendu, coups légaux pour l'échiquier."""
+    """Fiche d'une gaffe : position, coup joué, coup attendu, évaluations."""
     avant, apres = positions[i - 1], positions[i]
-    plateau = chess.Board(avant["fen"])
-    legaux = defaultdict(list)
-    for coup in plateau.legal_moves:
-        arrivee = chess.square_name(coup.to_square)
-        if arrivee not in legaux[chess.square_name(coup.from_square)]:
-            legaux[chess.square_name(coup.from_square)].append(arrivee)
     return {
         "partie": partie["id"],
         "demi_coup": i,
@@ -177,7 +172,6 @@ def exercice(partie, positions, coups, i):
         "punition": apres.get("variante", []),
         "eval_avant": avant["eval"],
         "eval_apres": apres["eval"],
-        "legaux": legaux,
     }
 
 
@@ -229,6 +223,9 @@ def main():
             **{c: v for c, v in partie.items() if c != "phases"},
             "profondeur": analyse["profondeur"], "moteur": analyse["moteur"], "positions": detail,
         })
+
+    # Des plus récentes aux plus anciennes : la révision commence par mes fautes actuelles.
+    ecrire_json(DOSSIER_SITE_DATA / "gaffes.json", exercices)
 
     # À perte égale, on montre d'abord les gaffes les plus récentes (tri stable).
     exercices.sort(key=lambda e: -e["perte"])

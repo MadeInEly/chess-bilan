@@ -208,6 +208,12 @@ dialog .actualiser { margin: 0; }
 .variante .bouton[aria-current] { background: color-mix(in srgb, var(--accent) 24%, transparent); font-weight: 600; }
 .explication .actualiser { margin: 0; }
 
+/* Révision */
+.pas { display: flex; gap: 4px; margin: 8px 0 12px; }
+.pas i { flex: 1; height: 8px; border-radius: 4px; background: var(--grille); }
+.pas .reussi { background: var(--meilleur); } .pas .rate { background: var(--erreur); }
+.pas .ici { background: var(--encre-2); }
+
 /* Leçons d'ouverture */
 .lecons { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 16px; }
 .lecons .bloc { margin: 0; }

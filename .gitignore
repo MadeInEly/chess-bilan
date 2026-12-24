@@ -9,5 +9,6 @@ stockfish*.zip
 # Fichiers regénérés à chaque déploiement à partir de data/analysis/
 site/data/games/
 site/data/repertoire.json
+site/data/gaffes.json
 # Moteur WebAssembly, compilé par la CI (moteur/compiler.sh)
 site/moteur/

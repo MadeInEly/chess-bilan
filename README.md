@@ -71,6 +71,15 @@ Ici, Stockfish tourne dans le navigateur, sans serveur :
 
 Les évaluations peuvent différer un peu de celles de la partie : deux recherches de Stockfish ne sont jamais identiques.
 
+## Réviser ses gaffes
+
+L'onglet « Révision » reprend toutes mes gaffes, par séries de 10. Une position réussie du premier coup revient après 3, 7, 21
+puis 60 jours ; une position ratée revient une fois dans la même série, puis le lendemain. Les séries commencent par ce qui est à
+revoir, puis ajoutent des gaffes jamais vues, les plus récentes d'abord.
+
+Un autre coup que celui de Stockfish est accepté s'il est presque aussi bon : Stockfish le vérifie dans le navigateur. Les
+progrès sont gardés dans le navigateur (localStorage), donc séparément sur chaque appareil.
+
 ## Apprendre les ouvertures
 
 L'onglet « Apprendre » propose des leçons pour les Blancs et pour les Noirs : on découvre chaque ligne avec ses explications,

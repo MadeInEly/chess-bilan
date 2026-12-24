@@ -8,8 +8,9 @@ import { ouvertures, phasesDeJeu, tableauDeBord } from "./pages/bilan.js";
 import { exercices } from "./pages/exercices.js";
 import { visualiseur } from "./pages/partie.js";
 import { listeParties } from "./pages/parties.js";
+import { revision } from "./pages/revision.js";
 
-const PAGES = { "": tableauDeBord, ouvertures, phases: phasesDeJeu, parties: listeParties, partie: visualiseur, exercices, apprendre, analyse };
+const PAGES = { "": tableauDeBord, ouvertures, phases: phasesDeJeu, parties: listeParties, partie: visualiseur, exercices, revision, apprendre, analyse };
 const page = document.getElementById("page");
 const donnees = {};
 let precedente;
