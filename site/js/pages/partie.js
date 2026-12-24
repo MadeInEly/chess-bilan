@@ -18,6 +18,7 @@ export async function visualiseur(donnees, page, [id, coup], signal) {
   let index = Math.max(0, Math.min(dernier, Number(coup) || 0));
   let avant = false; // vrai : on montre la position d'avant la faute
   let orientation = camp ? "white" : "black";
+  let conseil = false; // vrai : on montre mon meilleur coup (bouton « Meilleur coup »)
   let essai = null; // variante jouée à la main, ou null quand on suit la partie
 
   const echiquier = h("div.echiquier"), remplissage = h("i");
@@ -31,6 +32,7 @@ export async function visualiseur(donnees, page, [id, coup], signal) {
   const fleche = (texte, nom, action) => h("button.bouton.fleche", { type: "button", title: nom, "aria-label": nom, onclick: action }, texte);
   const debut = fleche("«", "Début", () => naviguer("debut")), precedent = fleche("‹", "Coup précédent", () => naviguer("precedent"));
   const suivant = fleche("›", "Coup suivant", () => naviguer("suivant")), fin = fleche("»", "Fin", () => naviguer("fin"));
+  const boutonConseil = h("button.bouton", { type: "button", onclick: () => { conseil = !conseil; avant = false; afficher(); } }, "Meilleur coup");
   const mesFautes = positions.flatMap((p, i) => (i % 2 === camp && FAUTES.includes(p.classe) ? [i] : []));
 
   page.replaceChildren(
@@ -39,7 +41,7 @@ export async function visualiseur(donnees, page, [id, coup], signal) {
       h("a", { href: partie.url }, "voir sur Chess.com")),
     h("div.partie", {},
       h("div", {}, haut, h("div.avec-barre", {}, barre, echiquier), bas,
-        h("div.navigation", {}, debut, precedent, suivant, fin,
+        h("div.navigation", {}, debut, precedent, suivant, fin, boutonConseil,
           h("button.bouton", { type: "button", onclick: retourner }, "Retourner"),
           h("button.bouton", { type: "button", disabled: !mesFautes.length,
             onclick: () => aller(mesFautes.find((i) => i > index) ?? mesFautes[0]) }, "Ma faute suivante"))),
@@ -94,6 +96,47 @@ export async function visualiseur(donnees, page, [id, coup], signal) {
     return lignes;
   }
 
+  /**
+   * Position où chercher mon meilleur coup : la dernière où c'était à moi de jouer. C'est donc la position
+   * affichée, ou celle d'avant si je viens de jouer. Renvoie son rang dans la partie ou dans l'essai,
+   * ou -1 s'il n'y en a pas (encore).
+   */
+  function rangConseil() {
+    const noeuds = essai ? essai.noeuds : positions;
+    for (let k = essai ? essai.i : index; k >= 0; k--) {
+      if (trait(noeuds[k].fen) !== (camp ? "white" : "black")) continue;
+      if (essai && k > 0 && !noeuds[k].classe) return -1; // Stockfish n'a pas fini
+      if (noeuds[k].meilleur_uci) return k; // absent si la partie est finie : on remonte à mon coup d'avant
+    }
+    return -1;
+  }
+
+  /** Panneau du bouton « Meilleur coup ». `joue` : le coup réellement joué dans cette position, s'il y en a un. */
+  function conseiller(rang, position, joue) {
+    const numero = (essai ? essai.demiCoup : 0) + rang + 1;
+    const lignes = [h("p.note", {}, "Ce que tu pouvais jouer ici, selon Stockfish"),
+      h("p.titre-coup", {}, symbole("meilleur"), h("span", {}, suite([position.meilleur], numero)),
+        h("span.score", {}, position.meilleur.endsWith("#") ? "échec et mat" : evaluation(position.eval)))];
+    if (joue?.uci === position.meilleur_uci) {
+      lignes.push(h("p", {}, essai ? "C'est le coup de ton essai." : "C'est le coup que tu as joué, bravo !"));
+    } else if (joue?.classe) {
+      lignes.push(h("p", {}, essai ? "Dans ton essai, tu as joué " : "Dans la partie, tu as joué ", h("b", {}, francais(joue.san)),
+        ` (${CLASSES[joue.classe].nom.toLowerCase()})`, joue.perte >= 1 ? `, ce qui coûte ${Math.round(joue.perte)} points de chances de gain.` : "."));
+    }
+    if (position.variante?.length > 1) lignes.push(h("p", {}, "Suite attendue : ", suite(position.variante, numero)));
+    lignes.push(h("div.actualiser", {},
+      h("button.bouton", { type: "button", onclick: () => jouerDepuis(rang, position.meilleur_uci) }, "Jouer ce coup"),
+      h("button.bouton", { type: "button", onclick: () => { conseil = false; afficher(); } }, "Fermer")));
+    return lignes;
+  }
+
+  /** Flèche verte : mon meilleur coup. Flèche rouge : le coup joué, s'il est différent. */
+  function formesConseil(position, joue) {
+    const fleches = [[position.meilleur_uci, "green"]];
+    if (joue && joue.uci !== position.meilleur_uci) fleches.unshift([joue.uci, "red"]);
+    return fleches.map(([uci, brush]) => ({ orig: uci.slice(0, 2), dest: uci.slice(2, 4), brush }));
+  }
+
   /** Flèche verte : coup de Stockfish. Flèche rouge : coup joué. Pastille : classement. */
   function formes() {
     if (!index) return [];
@@ -110,17 +153,27 @@ export async function visualiseur(donnees, page, [id, coup], signal) {
     return resultat;
   }
 
+  /** Rang de la position affichée, dans l'essai s'il y en a un, sinon dans la partie. */
+  function rangMontre() {
+    if (conseil) return rangConseil();
+    return essai ? essai.i : avant ? index - 1 : index;
+  }
+
   function afficher() {
-    const montree = essai ? essai.position : positions[avant ? index - 1 : index];
+    const rang = rangConseil(), noeuds = essai ? essai.noeuds : positions;
+    if (rang < 0) conseil = false;
+    const montree = noeuds[rangMontre()], joue = noeuds[rang + 1];
     const couleur = trait(montree.fen);
     plateau.set({ fen: montree.fen, turnColor: couleur, lastMove: cases(montree.uci), orientation,
       check: /[+#]$/.test(montree.san ?? ""), movable: { color: couleur, dests: coupsLegaux(montree.fen) },
-      drawable: { enabled: false, visible: true, autoShapes: essai ? essai.formes() : formes() } });
-    remplissage.style.height = `${essai ? essai.gain : montree.gain}%`;
+      drawable: { enabled: false, visible: true, autoShapes: conseil ? formesConseil(montree, joue) : essai ? essai.formes() : formes() } });
+    remplissage.style.height = `${essai && !conseil ? essai.gain : montree.gain}%`;
     barre.classList.toggle("retournee", orientation === "black");
     haut.replaceChildren(...joueur(orientation === "black"));
     bas.replaceChildren(...joueur(orientation === "white"));
-    explication.replaceChildren(...(essai ? essai.panneau() : expliquer()));
+    explication.replaceChildren(...(conseil ? conseiller(rang, montree, joue) : essai ? essai.panneau() : expliquer()));
+    boutonConseil.disabled = rang < 0;
+    boutonConseil.setAttribute("aria-pressed", conseil);
     courbe.placer(index);
     debut.disabled = precedent.disabled = !essai && index === 0;
     suivant.disabled = fin.disabled = essai ? essai.i === essai.noeuds.length - 1 : index === dernier;
@@ -142,6 +195,7 @@ export async function visualiseur(donnees, page, [id, coup], signal) {
   /** Les boutons et le clavier parcourent la partie, ou l'essai quand il y en a un. */
   function naviguer(ou) {
     const [ici, bout] = essai ? [essai.i, essai.noeuds.length - 1] : [index, dernier];
+    conseil = false;
     const cible = { debut: 0, precedent: ici - 1, suivant: ici + 1, fin: bout }[ou];
     if (essai) essai.aller(cible);
     else aller(cible);
@@ -150,20 +204,28 @@ export async function visualiseur(donnees, page, [id, coup], signal) {
   function fermerEssai() {
     essai?.fermer();
     essai = null;
+    conseil = false;
   }
 
   /** Une pièce a été déplacée sur l'échiquier. */
   async function deplacer(orig, dest) {
-    const promotion = await choisirPromotion((essai ? essai.position : positions[avant ? index - 1 : index]).fen, orig, dest);
+    const rang = rangMontre();
+    const promotion = await choisirPromotion((essai ? essai.noeuds : positions)[rang].fen, orig, dest);
     if (promotion === null) return afficher(); // choix annulé : la pièce revient à sa place
-    const uci = orig + dest + promotion;
-    if (!essai) {
-      const depart = avant ? index - 1 : index;
+    jouerDepuis(rang, orig + dest + promotion);
+  }
+
+  /** Joue un coup à partir d'une position de l'essai en cours, ou de la partie (ce qui commence un essai). */
+  function jouerDepuis(rang, uci) {
+    conseil = false;
+    if (essai) {
+      essai.i = rang;
+    } else {
       // C'est le coup de la partie : on avance simplement.
-      if (positions[depart + 1]?.uci === uci) return aller(depart + 1);
+      if (positions[rang + 1]?.uci === uci) return aller(rang + 1);
       // On retrouvera cette position exacte en quittant l'essai.
       essai = new Essai({
-        racine: positions[depart], demiCoup: depart, profondeur: partie.profondeur, seuils: donnees.seuils,
+        racine: positions[rang], demiCoup: rang, profondeur: partie.profondeur, seuils: donnees.seuils,
         afficher: () => { if (!signal.aborted) afficher(); },
         quitter: () => { fermerEssai(); afficher(); },
       });

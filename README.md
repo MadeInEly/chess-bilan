@@ -47,6 +47,12 @@ données. Il est réservé au propriétaire du dépôt : GitHub demande une clé
 - « Oublier la clé GitHub » l'efface du navigateur. Pour la révoquer vraiment, supprime-la dans les
   [réglages GitHub](https://github.com/settings/personal-access-tokens).
 
+## Voir le meilleur coup
+
+Dans le visualiseur, « Meilleur coup » montre ce que tu pouvais jouer : à la place du coup affiché si c'est le tien, ou dans
+la position affichée si c'est à toi de jouer. Pour les coups de la partie, la réponse vient de l'analyse déjà enregistrée :
+rien n'est téléchargé.
+
 ## Essayer un autre coup
 
 Dans le visualiseur, déplace une pièce pour quitter la partie et jouer ta propre suite, pour les deux camps. Stockfish juge
