@@ -5327,6 +5327,20 @@
    "cadence": "rapid",
    "classee": true,
    "fin": 1798120762
+  },
+  "190781210986": {
+   "fichier": "2026-12/190781210986.pgn",
+   "url": "https://www.chess.com/game/live/190781210986",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1798217804
+  },
+  "190847180246": {
+   "fichier": "2026-12/190847180246.pgn",
+   "url": "https://www.chess.com/game/live/190847180246",
+   "cadence": "blitz",
+   "classee": true,
+   "fin": 1798278653
   }
  }
 }
